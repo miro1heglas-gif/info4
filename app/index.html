@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#000000">
+<meta name="wz-build" content="20261128-0120">
+<meta name="application-name" content="Info4">
+<meta name="apple-mobile-web-app-title" content="Info4">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="ikony/ikona.svg" type="image/svg+xml">
+<link rel="icon" href="ikony/ikona-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="ikony/apple-touch-icon.png">
+<title>Info4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap">
+<style>
+/* Info4 – obal: pri prvom spustení výber verzie, potom celá obrazovka patrí vybranej verzii (pôvodná alebo Info3).
+   Prepína sa vo Viac › Nastavenia › Verzia aplikácie v oboch verziách; voľba sa pamätá v prehliadači. */
+html, body { margin: 0; height: 100%; background: #121616; }
+#v { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; background: #121616; }
+#ch { position: fixed; inset: 0; overflow-y: auto; background: #F3F3F3; color: #1A2020; font: 16px/1.45 'Source Sans 3', 'Segoe UI', system-ui, sans-serif; }
+#ch[data-dark] { background: #0E1313; color: #E6ECEC; }
+#ch .in { max-width: 480px; margin: 0 auto; padding: 28px 18px 32px; display: flex; flex-direction: column; gap: 14px; min-height: 100%; box-sizing: border-box; }
+#ch .hd { display: flex; align-items: center; gap: 12px; }
+#ch .hd img { width: 52px; height: 52px; }
+#ch h1 { margin: 0; font-size: 26px; font-weight: 800; line-height: 1.1; }
+#ch .sub { margin: 2px 0 0; font-size: 15px; color: #5B6566; }
+#ch[data-dark] .sub, #ch[data-dark] .note, #ch[data-dark] .opt .d { color: #9AA7A7; }
+#ch h2 { outline: none; margin: 10px 0 0; font-size: 20px; font-weight: 700; }
+#ch .opt { display: block; width: 100%; text-align: left; border: 1px solid #DCE3E3; border-top: 3px solid #009999; border-radius: 14px; background: #fff; color: inherit; padding: 14px 16px; font: inherit; cursor: pointer; box-shadow: 0 1px 3px rgba(35,31,32,.12); }
+#ch[data-dark] .opt { background: #182020; border-color: #2B3535; border-top-color: #009999; }
+#ch .opt:focus-visible { outline: 3px solid #007A7A; outline-offset: 2px; }
+#ch .opt .t { display: flex; align-items: center; gap: 8px; font-size: 19px; font-weight: 700; }
+#ch .opt .t span { margin-left: auto; color: #008080; font-size: 22px; }
+#ch .opt .d { display: block; margin-top: 2px; font-size: 14px; color: #4E4E4E; font-weight: 600; }
+#ch .opt ul { margin: 8px 0 0; padding-left: 20px; font-size: 15px; }
+#ch .opt li + li { margin-top: 2px; }
+#ch .note { font-size: 14px; color: #5B6566; margin: 0; }
+#pill { position: fixed; left: 50%; top: 10px; transform: translate(-50%, -80px); z-index: 5; background: #1F2323; color: #fff; font: 700 14px/1 'Source Sans 3', system-ui, sans-serif; padding: 10px 14px; border-radius: 20px; box-shadow: 0 6px 18px rgba(0,0,0,.3); border-left: 3px solid #009999; transition: transform .25s ease; pointer-events: none; white-space: nowrap; }
+#pill.on { transform: translate(-50%, 0); }
+@media (prefers-reduced-motion: reduce) { #pill { transition: none; } }
+</style>
+</head>
+<body>
+<iframe id="v" title="Info4" hidden></iframe>
+<div id="ch" hidden role="dialog" aria-modal="true" aria-labelledby="ch-t"><div class="in">
+  <div class="hd"><img src="ikony/ikona.svg" alt=""><div><h1>Info4</h1><p class="sub">Mobilná aplikácia Info Designer · Wertyz</p></div></div>
+  <h2 id="ch-t" tabindex="-1">Ktorú verziu chcete používať?</h2>
+  <button class="opt" type="button" data-app="povodna"><span class="t">Pôvodná<span aria-hidden="true">›</span></span><span class="d">Pôvodná mobilná aplikácia (verzia 55)</span><ul><li>Domov, Playlisty, Miesta, AI asistent, Viac</li><li>Vlastné ukážkové údaje a účty Admin, Director, Worker, Partner</li><li>Päť jazykov rozhrania</li></ul></button>
+  <button class="opt" type="button" data-app="info3"><span class="t">Info3<span aria-hidden="true">›</span></span><span class="d">Kompromis s desktopom Info Designer B</span><ul><li>Dáta, roly a oprávnenia desktopu</li><li>Prepnutie playlistu na čas, stav doručenia, záznam aktivít</li><li>Telefón na prevádzku, tvorba obsahu v počítači</li></ul></button>
+  <p class="note">Verziu zmeníte kedykoľvek vo <b>Viac › Nastavenia › Verzia aplikácie</b>. Medzi verziami sa údaje nezdieľajú, zdieľa sa len vzhľad (svetlý, tmavý).</p>
+  <p class="note" style="margin-top:auto">Info4 · verzia 1</p>
+</div></div>
+<div id="pill" role="status" aria-live="polite"></div>
+<script>
+(function () {
+  var KEY = 'wz_info4_app', SRC = { povodna: 'povodna/Main.dc.html', info3: 'info3/index.html' }, NAME = { povodna: 'Pôvodná aplikácia', info3: 'Info3' };
+  var fr = document.getElementById('v'), ch = document.getElementById('ch'), pill = document.getElementById('pill'), cur = null, pt = 0;
+  var ls = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
+  function stored() { var h = (location.hash || '').slice(1); if (SRC[h]) return h; var v = ls(KEY); return SRC[v] ? v : null; }
+  function note(t) { pill.textContent = t; pill.classList.add('on'); clearTimeout(pt); pt = setTimeout(function () { pill.classList.remove('on'); }, 1800); }
+  function show(v, said) {
+    if (!SRC[v]) return; ls(KEY, v); ch.hidden = true; fr.hidden = false;
+    if (cur !== v) { cur = v; fr.src = SRC[v]; fr.title = 'Info4 – ' + NAME[v]; document.title = 'Info4 – ' + NAME[v]; if (said) note('Prepnuté: ' + NAME[v]); }
+    if ((location.hash || '').slice(1) !== v) { try { history.replaceState(null, '', '#' + v); } catch (e) { } }
+    try { fr.focus(); } catch (e) { }
+  }
+  function choose() {
+    var t = ls('wz_m_theme'); var dark = t === 'dark' || (t !== 'light' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+    if (dark) ch.setAttribute('data-dark', ''); fr.hidden = true; ch.hidden = false; var h = document.getElementById('ch-t'); if (h) h.focus();
+  }
+  [].forEach.call(ch.querySelectorAll('.opt'), function (b) { b.addEventListener('click', function () { show(b.getAttribute('data-app'), false); }); });
+  window.addEventListener('message', function (e) { var d = e.data; if (e.source === fr.contentWindow && d && SRC[d.wzApp]) show(d.wzApp, true); });
+  window.addEventListener('hashchange', function () { var h = (location.hash || '').slice(1); if (SRC[h] && h !== cur) show(h, true); });
+  var first = stored(); if (first) show(first, false); else choose();
+})();
+</script>
+<script>
+/* Info4 – kontrola novej verzie (aplikácia otvorená v prehliadači telefónu alebo pridaná na plochu).
+   Pri otvorení a pri každom návrate do karty sa porovná čas zostavenia s app/version.json na serveri. Ak je na serveri novšia,
+   súbory oboch verzií sa stiahnu nanovo a stránka sa načíta ešte raz (najviac dva pokusy, potom oznam s tlačidlom Načítať).
+   V claude.ai a zo súboru sa kontrola nespúšťa. */
+(function () {
+  var BUILD = '20261128-0120', loc = window.location, KEY = 'wz_info4_upd';
+  if (!/^https?:$/.test(loc.protocol) || /claude|anthropic/i.test(loc.hostname) || !window.fetch) return;
+  var base = loc.href.split('#')[0].split('?')[0].replace(/[^\/]*$/, '');
+  var FILES = ['', 'index.html', 'manifest.json', 'info3/index.html', 'povodna/Main.dc.html', 'povodna/i18n.js', 'povodna/Slide.dc.html', 'povodna/support.js'];
+  function note() {
+    if (document.getElementById('wz-upd')) return;
+    var d = document.createElement('div'); d.id = 'wz-upd'; d.setAttribute('role', 'status');
+    d.style.cssText = 'position:fixed;left:8px;right:8px;top:8px;z-index:99999;display:flex;align-items:center;gap:10px;padding:10px 10px 10px 14px;border-radius:12px;background:#231F20;color:#fff;border-left:3px solid #009999;font:600 15px/1.3 system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.35)';
+    var s = document.createElement('span'); s.style.cssText = 'flex:1;min-width:0'; s.textContent = 'Je dostupná nová verzia aplikácie Info4.';
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = 'Načítať';
+    b.style.cssText = 'flex:none;min-height:44px;padding:0 16px;border-radius:10px;border:0;background:#008080;color:#fff;font:700 15px system-ui,sans-serif';
+    b.onclick = function () { try { sessionStorage.removeItem(KEY); } catch (e) { } refresh(function () { loc.replace(base + '?v=' + Date.now() + loc.hash); }); };
+    d.appendChild(s); d.appendChild(b); (document.body || document.documentElement).appendChild(d);
+  }
+  function refresh(then) { var one = function (u) { return fetch(base + u, { cache: 'reload' }).catch(function () { }); }; Promise.all(FILES.map(one)).then(then, then); }
+  function update(b) {
+    var st = null; try { st = JSON.parse(sessionStorage.getItem(KEY) || 'null'); } catch (e) { }
+    var n = st && st.b === b ? st.n : 0; if (n >= 2) { note(); return; }
+    try { sessionStorage.setItem(KEY, JSON.stringify({ b: b, n: n + 1 })); } catch (e) { note(); return; }
+    refresh(function () { if (n === 0) loc.reload(); else loc.replace(base + '?v=' + encodeURIComponent(b) + loc.hash); });
+  }
+  var busy = false, last = 0;
+  function check(force) {
+    var now = Date.now(); if (busy || (!force && now - last < 20000) || navigator.onLine === false) return; busy = true; last = now;
+    fetch(base + 'version.json?t=' + now, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      busy = false; if (!j || !j.b) return;
+      if (String(j.b) <= BUILD) { try { sessionStorage.removeItem(KEY); } catch (e) { } var o = document.getElementById('wz-upd'); if (o) o.remove(); return; }
+      update(String(j.b));
+    }).catch(function () { busy = false; });
+  }
+  window.WZ_CHECK = function () { check(true); };
+  setTimeout(function () { check(true); }, 1500);
+  window.addEventListener('pageshow', function (e) { if (e.persisted) check(true); });
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(false); });
+  window.addEventListener('online', function () { check(false); });
+})();
+</script>
+</body>
+</html>

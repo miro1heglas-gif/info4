@@ -1,0 +1,1022 @@
+# ===== množné čísla (sk, cs, pl, en, de) =====
+snímka|snímky|snímok ||| snímek|snímky|snímků ||| slajd|slajdy|slajdów ||| slide|slides|slides ||| Folie|Folien|Folien
+miesto|miesta|miest ||| místo|místa|míst ||| miejsce|miejsca|miejsc ||| place|places|places ||| Standort|Standorte|Standorte
+mieste|miestach|miestach ||| místě|místech|místech ||| miejscu|miejscach|miejscach ||| place|places|places ||| Standort|Standorten|Standorten
+zmena|zmeny|zmien ||| změna|změny|změn ||| zmiana|zmiany|zmian ||| change|changes|changes ||| Änderung|Änderungen|Änderungen
+ďalšie|ďalšie|ďalších ||| další|další|dalších ||| kolejne|kolejne|kolejnych ||| more|more|more ||| weiterer|weitere|weitere
+playlist čaká na schválenie|playlisty čakajú na schválenie|playlistov čaká na schválenie ||| playlist čeká na schválení|playlisty čekají na schválení|playlistů čeká na schválení ||| playlista czeka na zatwierdzenie|playlisty czekają na zatwierdzenie|playlist czeka na zatwierdzenie ||| playlist is waiting for approval|playlists are waiting for approval|playlists are waiting for approval ||| Playlist wartet auf Freigabe|Playlists warten auf Freigabe|Playlists warten auf Freigabe
+miesto má expirovaný playlist|miesta majú expirovaný playlist|miest má expirovaný playlist ||| místo má expirovaný playlist|místa mají expirovaný playlist|míst má expirovaný playlist ||| miejsce ma wygasłą playlistę|miejsca mają wygasłą playlistę|miejsc ma wygasłą playlistę ||| place has an expired playlist|places have an expired playlist|places have an expired playlist ||| Standort hat eine abgelaufene Playlist|Standorte haben eine abgelaufene Playlist|Standorte haben eine abgelaufene Playlist
+# ===== navigácia a hlavičky =====
+Domov ||| Domů ||| Start ||| Home ||| Start
+Playlisty ||| Playlisty ||| Playlisty ||| Playlists ||| Playlists
+Miesta ||| Místa ||| Miejsca ||| Places ||| Standorte
+Galéria ||| Galerie ||| Galeria ||| Gallery ||| Galerie
+Viac ||| Více ||| Więcej ||| More ||| Mehr
+Hlavná navigácia ||| Hlavní navigace ||| Nawigacja główna ||| Main navigation ||| Hauptnavigation
+Späť ||| Zpět ||| Wstecz ||| Back ||| Zurück
+Zavrieť ||| Zavřít ||| Zamknij ||| Close ||| Schließen
+Hotovo ||| Hotovo ||| Gotowe ||| Done ||| Fertig
+Schvaľovanie ||| Schvalování ||| Zatwierdzanie ||| Approvals ||| Freigabe
+Schválenie zmien ||| Schválení změn ||| Zatwierdzenie zmian ||| Approve changes ||| Änderungen freigeben
+Nastavenia ||| Nastavení ||| Ustawienia ||| Settings ||| Einstellungen
+AI asistent ||| AI asistent ||| Asystent AI ||| AI assistant ||| KI-Assistent
+Náhľad ||| Náhled ||| Podgląd ||| Preview ||| Vorschau
+Náhľad playlistu ||| Náhled playlistu ||| Podgląd playlisty ||| Playlist preview ||| Playlist-Vorschau
+Upraviť snímku ||| Upravit snímek ||| Edytuj slajd ||| Edit slide ||| Folie bearbeiten
+Upraviť text ||| Upravit text ||| Edytuj tekst ||| Edit text ||| Text bearbeiten
+Schvaľovanie – čaká {0} ||| Schvalování – čeká {0} ||| Zatwierdzanie – czeka {0} ||| Approvals – {0} waiting ||| Freigabe – {0} offen
+Zavrieť upozornenie ||| Zavřít upozornění ||| Zamknij powiadomienie ||| Dismiss notification ||| Benachrichtigung schließen
+teraz ||| teď ||| teraz ||| now ||| jetzt
+# ===== domov =====
+Dobrý deň, Miroslav ||| Dobrý den, Miroslave ||| Dzień dobry, Miroslav ||| Hello, Miroslav ||| Guten Tag, Miroslav
+Pondelok #. {0w} ||| Pondělí #. {0} ||| Poniedziałek, # {0} ||| Monday, # {0} ||| Montag, #. {0}
+Pondelok # ||| Pondělí # ||| Poniedziałek # ||| Monday # ||| Montag #
+Utorok #. {0w} ||| Úterý #. {0} ||| Wtorek, # {0} ||| Tuesday, # {0} ||| Dienstag, #. {0}
+Utorok # ||| Úterý # ||| Wtorek # ||| Tuesday # ||| Dienstag #
+Streda #. {0w} ||| Středa #. {0} ||| Środa, # {0} ||| Wednesday, # {0} ||| Mittwoch, #. {0}
+Streda # ||| Středa # ||| Środa # ||| Wednesday # ||| Mittwoch #
+Štvrtok #. {0w} ||| Čtvrtek #. {0} ||| Czwartek, # {0} ||| Thursday, # {0} ||| Donnerstag, #. {0}
+Štvrtok # ||| Čtvrtek # ||| Czwartek # ||| Thursday # ||| Donnerstag #
+Piatok #. {0w} ||| Pátek #. {0} ||| Piątek, # {0} ||| Friday, # {0} ||| Freitag, #. {0}
+Piatok # ||| Pátek # ||| Piątek # ||| Friday # ||| Freitag #
+Sobota #. {0w} ||| Sobota #. {0} ||| Sobota, # {0} ||| Saturday, # {0} ||| Samstag, #. {0}
+Sobota # ||| Sobota # ||| Sobota # ||| Saturday # ||| Samstag #
+Nedeľa #. {0w} ||| Neděle #. {0} ||| Niedziela, # {0} ||| Sunday, # {0} ||| Sonntag, #. {0}
+Nedeľa # ||| Neděle # ||| Niedziela # ||| Sunday # ||| Sonntag #
+januára ||| ledna ||| stycznia ||| January ||| Januar
+februára ||| února ||| lutego ||| February ||| Februar
+marca ||| března ||| marca ||| March ||| März
+apríla ||| dubna ||| kwietnia ||| April ||| April
+mája ||| května ||| maja ||| May ||| Mai
+júna ||| června ||| czerwca ||| June ||| Juni
+júla ||| července ||| lipca ||| July ||| Juli
+augusta ||| srpna ||| sierpnia ||| August ||| August
+septembra ||| září ||| września ||| September ||| September
+októbra ||| října ||| października ||| October ||| Oktober
+novembra ||| listopadu ||| listopada ||| November ||| November
+decembra ||| prosince ||| grudnia ||| December ||| Dezember
+Nová rýchla správa ||| Nová rychlá zpráva ||| Nowa szybka wiadomość ||| New quick message ||| Neue Schnellmeldung
+Na displejoch do pár sekúnd ||| Na displejích během pár sekund ||| Na wyświetlaczach w kilka sekund ||| On the displays within seconds ||| In wenigen Sekunden auf den Displays
+Práve zobrazené správy ||| Právě zobrazené zprávy ||| Aktualnie wyświetlane wiadomości ||| Messages on display now ||| Aktuell angezeigte Meldungen
+Zrušiť ||| Zrušit ||| Anuluj ||| Cancel ||| Abbrechen
+Čaká na schválenie ||| Čeká na schválení ||| Czeka na zatwierdzenie ||| Waiting for approval ||| Wartet auf Freigabe
+Čo sa teraz prehráva ||| Co se právě přehrává ||| Co jest teraz odtwarzane ||| Now playing ||| Was gerade läuft
+Zmeniť ||| Změnit ||| Zmień ||| Change ||| Ändern
+Dočasne ||| Dočasně ||| Tymczasowo ||| Temporary ||| Vorübergehend
+z ||| z ||| z ||| of ||| von
+online ||| online ||| online ||| online ||| online
+offline ||| offline ||| offline ||| offline ||| offline
+offline {0} ||| offline {0} ||| offline {0} ||| offline {0} ||| offline {0}
+od včera 22:10 ||| od včerejška 22:10 ||| od wczoraj 22:10 ||| since yesterday 22:10 ||| seit gestern 22:10
+od dnes 11:05 ||| od dneška 11:05 ||| od dziś 11:05 ||| since today 11:05 ||| seit heute 11:05
+Zobraziť ||| Zobrazit ||| Pokaż ||| Show ||| Anzeigen
+História správ ||| Historie zpráv ||| Historia wiadomości ||| Message history ||| Meldungsverlauf
+Poslať znova ||| Poslat znovu ||| Wyślij ponownie ||| Send again ||| Erneut senden
+Výstraha ||| Výstraha ||| Ostrzeżenie ||| Warning ||| Warnung
+Oznam ||| Oznámení ||| Komunikat ||| Notice ||| Hinweis
+horný pás ||| horní pruh ||| górny pasek ||| top bar ||| oberer Streifen
+dolný pás ||| dolní pruh ||| dolny pasek ||| bottom bar ||| unterer Streifen
+celá obrazovka ||| celá obrazovka ||| cały ekran ||| full screen ||| ganzer Bildschirm
+do # ||| do # ||| do # ||| until # ||| bis #
+Včera # ||| Včera # ||| Wczoraj # ||| Yesterday # ||| Gestern #
+včera # ||| včera # ||| wczoraj # ||| yesterday # ||| gestern #
+Dnes # ||| Dnes # ||| Dziś # ||| Today # ||| Heute #
+dnes # ||| dnes # ||| dziś # ||| today # ||| heute #
+pred # h ||| před # h ||| # godz. temu ||| # h ago ||| vor # Std.
+pred # min ||| před # min ||| # min temu ||| # min ago ||| vor # Min.
+pred # s ||| před # s ||| # s temu ||| # s ago ||| vor # Sek.
+pred # dňami ||| před # dny ||| # dni temu ||| # days ago ||| vor # Tagen
+do zrušenia ||| do zrušení ||| do odwołania ||| until cancelled ||| bis auf Widerruf
+do odvolania ||| do odvolání ||| do odwołania ||| until further notice ||| bis auf Widerruf
+Všetky miesta ||| Všechna místa ||| Wszystkie miejsca ||| All places ||| Alle Standorte
+zrušená ||| zrušena ||| anulowana ||| cancelled ||| abgebrochen
+Správa je zrušená a z displejov zmizne do pár sekúnd. ||| Zpráva je zrušena a z displejů zmizí během pár sekund. ||| Wiadomość została anulowana i zniknie z wyświetlaczy w kilka sekund. ||| The message is cancelled and will disappear from the displays within seconds. ||| Die Meldung ist abgebrochen und verschwindet in wenigen Sekunden von den Displays.
+{0} a {1} ďalšie ||| {0} a {1} další ||| {0} i {1} kolejne ||| {0} and {1} more ||| {0} und {1} weitere
+{0} a {1} ďalších ||| {0} a {1} dalších ||| {0} i {1} kolejnych ||| {0} and {1} more ||| {0} und {1} weitere
+# ===== upozornenie o doručení =====
+Playlist je na zariadení ||| Playlist je na zařízení ||| Playlista jest na urządzeniu ||| Playlist is on the device ||| Playlist ist auf dem Gerät
+„{0}“ sa už prehráva: {1}. ||| „{0}“ se už přehrává: {1}. ||| „{0}” jest już odtwarzana: {1}. ||| “{0}” is now playing: {1}. ||| „{0}“ wird jetzt abgespielt: {1}.
+# ===== playlisty =====
+Hľadať playlist ||| Hledat playlist ||| Szukaj playlisty ||| Search playlists ||| Playlist suchen
+Všetko ||| Vše ||| Wszystko ||| All ||| Alle
+Nahratý ||| Nahraný ||| Wgrana ||| Uploaded ||| Hochgeladen
+Expirovaný ||| Expirovaný ||| Wygasła ||| Expired ||| Abgelaufen
+Nenahratý ||| Nenahraný ||| Niewgrana ||| Not uploaded ||| Nicht hochgeladen
+Dotykový ||| Dotykový ||| Dotykowa ||| Touch ||| Touch
+Neodoslané zmeny ||| Neodeslané změny ||| Niewysłane zmiany ||| Unsent changes ||| Nicht gesendete Änderungen
+nikde sa neprehráva ||| nikde se nepřehrává ||| nigdzie nie jest odtwarzana ||| not playing anywhere ||| läuft nirgends
+Nič sa nenašlo. Skúste zmeniť filter alebo hľadaný text. ||| Nic se nenašlo. Zkuste změnit filtr nebo hledaný text. ||| Nic nie znaleziono. Zmień filtr lub szukany tekst. ||| Nothing found. Try changing the filter or the search text. ||| Nichts gefunden. Ändern Sie den Filter oder den Suchtext.
+Nový playlist ||| Nový playlist ||| Nowa playlista ||| New playlist ||| Neue Playlist
+Nový playlist – pre aké zariadenie ||| Nový playlist – pro jaké zařízení ||| Nowa playlista – dla jakiego urządzenia ||| New playlist – for which device ||| Neue Playlist – für welches Gerät
+Playlist sa potom dá upravovať a prehrávať len na tomto type zariadenia. ||| Playlist se pak dá upravovat a přehrávat jen na tomto typu zařízení. ||| Playlistę można potem edytować i odtwarzać tylko na tym typie urządzenia. ||| The playlist can then be edited and played only on this type of device. ||| Die Playlist kann danach nur auf diesem Gerätetyp bearbeitet und abgespielt werden.
+Fotky, texty a odchody ||| Fotky, texty a odjezdy ||| Zdjęcia, teksty i odjazdy ||| Photos, texts and departures ||| Fotos, Texte und Abfahrten
+Texty a odchody na LED tabuli ||| Texty a odjezdy na LED tabuli ||| Teksty i odjazdy na tablicy LED ||| Texts and departures on an LED display ||| Texte und Abfahrten auf der LED-Anzeige
+Tri displeje pod sebou – čas a dátum, odchody, e-papier ||| Tři displeje pod sebou – čas a datum, odjezdy, e-papír ||| Trzy wyświetlacze jeden pod drugim – czas i data, odjazdy, e-papier ||| Three displays stacked – time and date, departures, e-paper ||| Drei Displays übereinander – Uhrzeit und Datum, Abfahrten, E-Paper
+Playlist pre „{0}“ je vytvorený. ||| Playlist pro „{0}“ je vytvořen. ||| Playlista dla „{0}” została utworzona. ||| The playlist for “{0}” has been created. ||| Die Playlist für „{0}“ wurde erstellt.
+Plán ešte nie je nastavený ||| Plán ještě není nastaven ||| Harmonogram nie jest jeszcze ustawiony ||| No schedule set yet ||| Noch kein Zeitplan festgelegt
+Po–Pi 6:00–22:00 · bez obmedzenia dátumu ||| Po–Pá 6:00–22:00 · bez omezení data ||| Pn–Pt 6:00–22:00 · bez ograniczenia dat ||| Mon–Fri 6:00–22:00 · no date limit ||| Mo–Fr 6:00–22:00 · ohne Datumsgrenze
+Po–Pi 6:00–22:00 · do 31. 12. ||| Po–Pá 6:00–22:00 · do 31. 12. ||| Pn–Pt 6:00–22:00 · do 31.12. ||| Mon–Fri 6:00–22:00 · until 31 Dec ||| Mo–Fr 6:00–22:00 · bis 31.12.
+Platnosť skončila 31. 8. ||| Platnost skončila 31. 8. ||| Ważność wygasła 31.08. ||| Expired on 31 Aug ||| Abgelaufen am 31.08.
+Platnosť skončila 30. 10. ||| Platnost skončila 30. 10. ||| Ważność wygasła 30.10. ||| Expired on 30 Oct ||| Abgelaufen am 30.10.
+Platnosť skončila 1. 11. ||| Platnost skončila 1. 11. ||| Ważność wygasła 1.11. ||| Expired on 1 Nov ||| Abgelaufen am 1.11.
+Platnosť od 1. 12. 2026 ||| Platnost od 1. 12. 2026 ||| Ważna od 1.12.2026 ||| Valid from 1 Dec 2026 ||| Gültig ab 1.12.2026
+# ===== zariadenia =====
+Displej 55″ na šírku ||| Displej 55″ na šířku ||| Wyświetlacz 55″ poziomy ||| 55″ landscape display ||| 55″-Display im Querformat
+Displej 55″ ||| Displej 55″ ||| Wyświetlacz 55″ ||| 55″ display ||| 55″-Display
+Kiosk 32″ na výšku ||| Kiosk 32″ na výšku ||| Kiosk 32″ pionowy ||| 32″ portrait kiosk ||| 32″-Kiosk im Hochformat
+Kiosk 32″ ||| Kiosk 32″ ||| Kiosk 32″ ||| 32″ kiosk ||| 32″-Kiosk
+LED tabuľa 192 × 64 – zastávka ||| LED tabule 192 × 64 – zastávka ||| Tablica LED 192 × 64 – przystanek ||| LED display 192 × 64 – stop ||| LED-Anzeige 192 × 64 – Haltestelle
+LED čelná tabuľa vozidla 288 × 48 ||| Čelní LED tabule vozidla 288 × 48 ||| Czołowa tablica LED pojazdu 288 × 48 ||| Vehicle front LED display 288 × 48 ||| LED-Frontanzeige Fahrzeug 288 × 48
+LED vozidlo 288 × 48 ||| LED vozidlo 288 × 48 ||| LED pojazd 288 × 48 ||| Vehicle LED 288 × 48 ||| Fahrzeug-LED 288 × 48
+Označník: LED čas a dátum + LED odchody + e-papier ||| Označník: LED čas a datum + LED odjezdy + e-papír ||| Słupek: LED czas i data + LED odjazdy + e-papier ||| Stop totem: LED time and date + LED departures + e-paper ||| Stele: LED Uhrzeit und Datum + LED Abfahrten + E-Paper
+Označník LED + e-papier ||| Označník LED + e-papír ||| Słupek LED + e-papier ||| Stop totem LED + e-paper ||| Stele LED + E-Paper
+LED čas a dátum ||| LED čas a datum ||| LED czas i data ||| LED time and date ||| LED Uhrzeit und Datum
+LED odchody ||| LED odjezdy ||| LED odjazdy ||| LED departures ||| LED Abfahrten
+e-papier 31,5″ ||| e-papír 31,5″ ||| e-papier 31,5″ ||| 31.5″ e-paper ||| E-Paper 31,5″
+Bez zariadenia ||| Bez zařízení ||| Bez urządzenia ||| No device ||| Ohne Gerät
+# ===== detail playlistu =====
+Spustiť náhľad playlistu ||| Spustit náhled playlistu ||| Uruchom podgląd playlisty ||| Start playlist preview ||| Playlist-Vorschau starten
+Vytvorený pre zariadenie ||| Vytvořen pro zařízení ||| Utworzona dla urządzenia ||| Created for device ||| Erstellt für Gerät
+Upravovať a prehrávať sa dá len na tomto type zariadenia. ||| Upravovat a přehrávat se dá jen na tomto typu zařízení. ||| Edytować i odtwarzać można tylko na tym typie urządzenia. ||| It can be edited and played only on this type of device. ||| Bearbeiten und Abspielen ist nur auf diesem Gerätetyp möglich.
+Kde sa prehráva ||| Kde se přehrává ||| Gdzie jest odtwarzana ||| Where it plays ||| Wo sie läuft
+Prepnúť na mieste ||| Přepnout na místě ||| Przełącz w miejscu ||| Switch at a place ||| Am Standort umschalten
+Zatiaľ sa neprehráva na žiadnom mieste. ||| Zatím se nepřehrává na žádném místě. ||| Na razie nie jest odtwarzana w żadnym miejscu. ||| It is not playing at any place yet. ||| Sie läuft noch an keinem Standort.
+Snímky ||| Snímky ||| Slajdy ||| Slides ||| Folien
+Upraviť poradie ||| Upravit pořadí ||| Zmień kolejność ||| Edit order ||| Reihenfolge ändern
+Posunúť vyššie ||| Posunout výš ||| Przesuń wyżej ||| Move up ||| Nach oben
+Posunúť nižšie ||| Posunout níž ||| Przesuń niżej ||| Move down ||| Nach unten
+Zmazať snímku ||| Smazat snímek ||| Usuń slajd ||| Delete slide ||| Folie löschen
+Potvrdiť zmazanie snímky ||| Potvrdit smazání snímku ||| Potwierdź usunięcie slajdu ||| Confirm deleting the slide ||| Löschen der Folie bestätigen
+Potvrdiť zmazanie ||| Potvrdit smazání ||| Potwierdź usunięcie ||| Confirm delete ||| Löschen bestätigen
+Ťuknite na kôš ešte raz a snímka sa zmaže. ||| Klepněte na koš ještě jednou a snímek se smaže. ||| Dotknij kosza jeszcze raz, a slajd zostanie usunięty. ||| Tap the bin once more to delete the slide. ||| Tippen Sie noch einmal auf den Papierkorb, um die Folie zu löschen.
+Ťuknite ešte raz a snímka sa zmaže. ||| Klepněte ještě jednou a snímek se smaže. ||| Dotknij jeszcze raz, a slajd zostanie usunięty. ||| Tap once more to delete the slide. ||| Tippen Sie noch einmal, um die Folie zu löschen.
+Snímka je zmazaná. ||| Snímek je smazán. ||| Slajd został usunięty. ||| The slide has been deleted. ||| Die Folie wurde gelöscht.
+Pridať fotku ||| Přidat fotku ||| Dodaj zdjęcie ||| Add photo ||| Foto hinzufügen
+Pridať snímku ||| Přidat snímek ||| Dodaj slajd ||| Add slide ||| Folie hinzufügen
+Pridať text ||| Přidat text ||| Dodaj tekst ||| Add text ||| Text hinzufügen
+Vziať späť ||| Vzít zpět ||| Wycofaj ||| Withdraw ||| Zurückziehen
+Otvoriť schválenie ||| Otevřít schválení ||| Otwórz zatwierdzanie ||| Open approval ||| Freigabe öffnen
+Odoslať na schválenie ||| Odeslat ke schválení ||| Wyślij do zatwierdzenia ||| Send for approval ||| Zur Freigabe senden
+Nahrať na zariadenia ||| Nahrát na zařízení ||| Wgraj na urządzenia ||| Upload to devices ||| Auf Geräte hochladen
+Predĺžiť platnosť ||| Prodloužit platnost ||| Przedłuż ważność ||| Extend validity ||| Gültigkeit verlängern
+Prehrať na mieste… ||| Přehrát na místě… ||| Odtwórz w miejscu… ||| Play at a place… ||| Am Standort abspielen…
+Playlist sa nahráva na {0}. ||| Playlist se nahrává na {0}. ||| Playlista jest wgrywana na {0}. ||| The playlist is being uploaded to {0}. ||| Die Playlist wird auf {0} hochgeladen.
+Platnosť je predĺžená do 31. 12. ||| Platnost je prodloužena do 31. 12. ||| Ważność przedłużono do 31.12. ||| Validity extended until 31 Dec. ||| Gültigkeit bis 31.12. verlängert.
+Playlist ste odoslali na schválenie, preto sa nedá upravovať. Ak chcete niečo zmeniť, vezmite ho späť. ||| Playlist jste odeslali ke schválení, proto se nedá upravovat. Chcete-li něco změnit, vezměte ho zpět. ||| Playlista została wysłana do zatwierdzenia, dlatego nie można jej edytować. Aby coś zmienić, wycofaj ją. ||| You sent the playlist for approval, so it cannot be edited. To change something, withdraw it. ||| Sie haben die Playlist zur Freigabe gesendet, daher kann sie nicht bearbeitet werden. Ziehen Sie sie zurück, um etwas zu ändern.
+Playlist čaká na schválenie, preto sa nedá upravovať. ||| Playlist čeká na schválení, proto se nedá upravovat. ||| Playlista czeka na zatwierdzenie, dlatego nie można jej edytować. ||| The playlist is waiting for approval, so it cannot be edited. ||| Die Playlist wartet auf Freigabe und kann daher nicht bearbeitet werden.
+Odoslané na schválenie. Dáme vám vedieť, keď ho niekto schváli. ||| Odesláno ke schválení. Dáme vám vědět, až ho někdo schválí. ||| Wysłano do zatwierdzenia. Damy znać, gdy ktoś ją zatwierdzi. ||| Sent for approval. We will let you know when someone approves it. ||| Zur Freigabe gesendet. Wir informieren Sie, sobald jemand sie freigibt.
+Vzaté späť. Playlist môžete znova upravovať. ||| Vzato zpět. Playlist můžete znovu upravovat. ||| Wycofano. Playlistę można znów edytować. ||| Withdrawn. You can edit the playlist again. ||| Zurückgezogen. Sie können die Playlist wieder bearbeiten.
+Playlist zatiaľ nemá žiadnu snímku. Pridajte snímku zo zoznamu. ||| Playlist zatím nemá žádný snímek. Přidejte snímek ze seznamu. ||| Playlista nie ma jeszcze żadnego slajdu. Dodaj slajd z listy. ||| The playlist has no slides yet. Add a slide from the list. ||| Die Playlist hat noch keine Folie. Fügen Sie eine Folie aus der Liste hinzu.
+Playlist zatiaľ nemá žiadnu snímku. Pridajte text alebo snímku zo zoznamu. ||| Playlist zatím nemá žádný snímek. Přidejte text nebo snímek ze seznamu. ||| Playlista nie ma jeszcze żadnego slajdu. Dodaj tekst lub slajd z listy. ||| The playlist has no slides yet. Add a text or a slide from the list. ||| Die Playlist hat noch keine Folie. Fügen Sie einen Text oder eine Folie aus der Liste hinzu.
+Playlist zatiaľ nemá žiadnu snímku. Pridajte fotku alebo snímku zo zoznamu. ||| Playlist zatím nemá žádný snímek. Přidejte fotku nebo snímek ze seznamu. ||| Playlista nie ma jeszcze żadnego slajdu. Dodaj zdjęcie lub slajd z listy. ||| The playlist has no slides yet. Add a photo or a slide from the list. ||| Die Playlist hat noch keine Folie. Fügen Sie ein Foto oder eine Folie aus der Liste hinzu.
+Upraviť: {0} ||| Upravit: {0} ||| Edytuj: {0} ||| Edit: {0} ||| Bearbeiten: {0}
+Text ||| Text ||| Tekst ||| Text ||| Text
+Fotka ||| Fotka ||| Zdjęcie ||| Photo ||| Foto
+Odchody ||| Odjezdy ||| Odjazdy ||| Departures ||| Abfahrten
+Čas a dátum ||| Čas a datum ||| Czas i data ||| Time and date ||| Uhrzeit und Datum
+# ===== zoznam snímok =====
+Zoznam snímok ||| Seznam snímků ||| Lista slajdów ||| Slide list ||| Folienliste
+Pre zariadenie: {0} ||| Pro zařízení: {0} ||| Dla urządzenia: {0} ||| For device: {0} ||| Für Gerät: {0}
+Ponúkajú sa len snímky vytvorené pre toto zariadenie. Ťuknutím sa snímka pridá na koniec playlistu. ||| Nabízejí se jen snímky vytvořené pro toto zařízení. Klepnutím se snímek přidá na konec playlistu. ||| Dostępne są tylko slajdy utworzone dla tego urządzenia. Dotknięcie dodaje slajd na koniec playlisty. ||| Only slides created for this device are offered. Tap a slide to add it to the end of the playlist. ||| Es werden nur Folien für dieses Gerät angeboten. Tippen Sie auf eine Folie, um sie ans Ende der Playlist anzufügen.
+Hľadať snímku ||| Hledat snímek ||| Szukaj slajdu ||| Search slides ||| Folie suchen
+z playlistu: {0} ||| z playlistu: {0} ||| z playlisty: {0} ||| from playlist: {0} ||| aus Playlist: {0}
+samostatná snímka ||| samostatný snímek ||| samodzielny slajd ||| standalone slide ||| eigenständige Folie
+Pridať snímku {0} ||| Přidat snímek {0} ||| Dodaj slajd {0} ||| Add slide {0} ||| Folie {0} hinzufügen
+Snímka „{0}“ je pridaná na koniec playlistu. ||| Snímek „{0}“ je přidán na konec playlistu. ||| Slajd „{0}” dodano na koniec playlisty. ||| Slide “{0}” has been added to the end of the playlist. ||| Folie „{0}“ wurde ans Ende der Playlist angefügt.
+Žiadna snímka nezodpovedá hľadaniu. ||| Žádný snímek neodpovídá hledání. ||| Żaden slajd nie pasuje do wyszukiwania. ||| No slide matches the search. ||| Keine Folie entspricht der Suche.
+Pre toto zariadenie zatiaľ nie je v zozname žiadna ďalšia snímka. ||| Pro toto zařízení zatím není v seznamu žádný další snímek. ||| Dla tego urządzenia nie ma na liście kolejnych slajdów. ||| There are no more slides for this device in the list yet. ||| Für dieses Gerät gibt es in der Liste noch keine weitere Folie.
+# ===== editor snímky =====
+Názov snímky ||| Název snímku ||| Nazwa slajdu ||| Slide name ||| Folienname
+Text snímky ||| Text snímku ||| Tekst slajdu ||| Slide text ||| Folientext
+Zobrazené linky ||| Zobrazené linky ||| Wyświetlane linie ||| Lines shown ||| Angezeigte Linien
+Text na LED tabuli ||| Text na LED tabuli ||| Tekst na tablicy LED ||| Text on the LED display ||| Text auf der LED-Anzeige
+{0} znakov ||| {0} znaků ||| {0} znaków ||| {0} characters ||| {0} Zeichen
+dlhší text po tabuli beží ||| delší text po tabuli běží ||| dłuższy tekst przewija się po tablicy ||| longer text scrolls across the display ||| längerer Text läuft über die Anzeige
+dlhší text sa zalomí do riadkov ||| delší text se zalomí do řádků ||| dłuższy tekst zawija się do wierszy ||| longer text wraps into lines ||| längerer Text wird umgebrochen
+Obrázok ||| Obrázek ||| Obraz ||| Image ||| Bild
+Z galérie ||| Z galerie ||| Z galerii ||| From the gallery ||| Aus der Galerie
+bez obrázka ||| bez obrázku ||| bez obrazu ||| no image ||| ohne Bild
+Farba pozadia ||| Barva pozadí ||| Kolor tła ||| Background colour ||| Hintergrundfarbe
+Pozadie: {0} ||| Pozadí: {0} ||| Tło: {0} ||| Background: {0} ||| Hintergrund: {0}
+Tyrkysová ||| Tyrkysová ||| Turkusowy ||| Teal ||| Türkis
+Tmavá tyrkysová ||| Tmavě tyrkysová ||| Ciemny turkus ||| Dark teal ||| Dunkeltürkis
+Tmavomodrá ||| Tmavě modrá ||| Granatowy ||| Navy ||| Dunkelblau
+Modrá ||| Modrá ||| Niebieski ||| Blue ||| Blau
+Fialová ||| Fialová ||| Fioletowy ||| Purple ||| Violett
+Oranžová ||| Oranžová ||| Pomarańczowy ||| Orange ||| Orange
+Červená ||| Červená ||| Czerwony ||| Red ||| Rot
+Čierna ||| Černá ||| Czarny ||| Black ||| Schwarz
+Zelená ||| Zelená ||| Zielony ||| Green ||| Grün
+Biela ||| Bílá ||| Biały ||| White ||| Weiß
+Azúrová ||| Azurová ||| Błękitny ||| Cyan ||| Cyan
+Predvolená (jantárová) ||| Výchozí (jantarová) ||| Domyślny (bursztynowy) ||| Default (amber) ||| Standard (Bernstein)
+Veľkosť písma ||| Velikost písma ||| Rozmiar czcionki ||| Font size ||| Schriftgröße
+Zarovnanie ||| Zarovnání ||| Wyrównanie ||| Alignment ||| Ausrichtung
+Vľavo ||| Vlevo ||| Do lewej ||| Left ||| Links
+Stred ||| Střed ||| Środek ||| Centre ||| Mitte
+Vpravo ||| Vpravo ||| Do prawej ||| Right ||| Rechts
+Farba textu ||| Barva textu ||| Kolor tekstu ||| Text colour ||| Textfarbe
+Text: {0} ||| Text: {0} ||| Tekst: {0} ||| Text: {0} ||| Text: {0}
+Pole (pozadie za textom) ||| Pole (pozadí za textem) ||| Pole (tło za tekstem) ||| Field (background behind the text) ||| Feld (Hintergrund hinter dem Text)
+Pole za číslom linky ||| Pole za číslem linky ||| Pole za numerem linii ||| Field behind the line number ||| Feld hinter der Liniennummer
+Bez farby (čierne) ||| Bez barvy (černé) ||| Bez koloru (czarne) ||| No colour (black) ||| Ohne Farbe (schwarz)
+Oranžové pole ||| Oranžové pole ||| Pomarańczowe pole ||| Orange field ||| Oranges Feld
+Červené pole ||| Červené pole ||| Czerwone pole ||| Red field ||| Rotes Feld
+Zelené pole ||| Zelené pole ||| Zielone pole ||| Green field ||| Grünes Feld
+Modré pole ||| Modré pole ||| Niebieskie pole ||| Blue field ||| Blaues Feld
+Žlté pole ||| Žluté pole ||| Żółte pole ||| Yellow field ||| Gelbes Feld
+S poľom je text tmavý na farebnom podklade. Bez poľa je pozadie čierne. ||| S polem je text tmavý na barevném podkladu. Bez pole je pozadí černé. ||| Z polem tekst jest ciemny na kolorowym tle. Bez pola tło jest czarne. ||| With a field the text is dark on a coloured background. Without a field the background is black. ||| Mit Feld ist der Text dunkel auf farbigem Grund. Ohne Feld ist der Hintergrund schwarz.
+Číslo linky je vždy tmavé na farebnom poli. ||| Číslo linky je vždy tmavé na barevném poli. ||| Numer linii jest zawsze ciemny na kolorowym polu. ||| The line number is always dark on a coloured field. ||| Die Liniennummer ist immer dunkel auf farbigem Feld.
+Trvanie zobrazenia ||| Doba zobrazení ||| Czas wyświetlania ||| Display duration ||| Anzeigedauer
+Skrátiť o 5 sekúnd ||| Zkrátit o 5 sekund ||| Skróć o 5 sekund ||| Shorten by 5 seconds ||| Um 5 Sekunden kürzen
+Predĺžiť o 5 sekúnd ||| Prodloužit o 5 sekund ||| Wydłuż o 5 sekund ||| Extend by 5 seconds ||| Um 5 Sekunden verlängern
+Čo sa má zobraziť ||| Co se má zobrazit ||| Co ma być wyświetlane ||| What to show ||| Was angezeigt werden soll
+Dátum ||| Datum ||| Data ||| Date ||| Datum
+Sekundy ||| Sekundy ||| Sekundy ||| Seconds ||| Sekunden
+Deň v týždni ||| Den v týdnu ||| Dzień tygodnia ||| Day of the week ||| Wochentag
+Rok ||| Rok ||| Rok ||| Year ||| Jahr
+Tento displej zobrazuje len čas a dátum. ||| Tento displej zobrazuje jen čas a datum. ||| Ten wyświetlacz pokazuje tylko czas i datę. ||| This display shows only the time and date. ||| Dieses Display zeigt nur Uhrzeit und Datum.
+Nová snímka ||| Nový snímek ||| Nowy slajd ||| New slide ||| Neue Folie
+Nový text ||| Nový text ||| Nowy tekst ||| New text ||| Neuer Text
+Nová fotka ||| Nová fotka ||| Nowe zdjęcie ||| New photo ||| Neues Foto
+Fotka z telefónu ||| Fotka z telefonu ||| Zdjęcie z telefonu ||| Photo from phone ||| Foto vom Telefon
+Nový spot ||| Nový spot ||| Nowy spot ||| New spot ||| Neuer Spot
+# ===== zmeny v playliste =====
+Pridaná snímka „{0}“ ||| Přidán snímek „{0}“ ||| Dodano slajd „{0}” ||| Added slide “{0}” ||| Folie „{0}“ hinzugefügt
+Pridaná snímka „{0}“ ({1}) ||| Přidán snímek „{0}“ ({1}) ||| Dodano slajd „{0}” ({1}) ||| Added slide “{0}” ({1}) ||| Folie „{0}“ hinzugefügt ({1})
+Pridaná snímka „{0}“ (zo zoznamu snímok) ||| Přidán snímek „{0}“ (ze seznamu snímků) ||| Dodano slajd „{0}” (z listy slajdów) ||| Added slide “{0}” (from the slide list) ||| Folie „{0}“ hinzugefügt (aus der Folienliste)
+Upravená snímka „{0}“ ||| Upraven snímek „{0}“ ||| Zmieniono slajd „{0}” ||| Edited slide “{0}” ||| Folie „{0}“ bearbeitet
+Zmazaná snímka „{0}“ ||| Smazán snímek „{0}“ ||| Usunięto slajd „{0}” ||| Deleted slide “{0}” ||| Folie „{0}“ gelöscht
+Pridaný text „{0}“ ||| Přidán text „{0}“ ||| Dodano tekst „{0}” ||| Added text “{0}” ||| Text „{0}“ hinzugefügt
+Pridaný text „{0}“ ({1}) ||| Přidán text „{0}“ ({1}) ||| Dodano tekst „{0}” ({1}) ||| Added text “{0}” ({1}) ||| Text „{0}“ hinzugefügt ({1})
+Trvanie textu „{0}“: {1} ||| Doba textu „{0}“: {1} ||| Czas tekstu „{0}”: {1} ||| Duration of text “{0}”: {1} ||| Dauer des Textes „{0}“: {1}
+Upravený text snímky „{0}“ ({1}) ||| Upraven text snímku „{0}“ ({1}) ||| Zmieniono tekst slajdu „{0}” ({1}) ||| Edited text of slide “{0}” ({1}) ||| Text der Folie „{0}“ bearbeitet ({1})
+začiatok o 19:00 ||| začátek v 19:00 ||| początek o 19:00 ||| starts at 19:00 ||| Beginn um 19:00
+oranžové pole ||| oranžové pole ||| pomarańczowe pole ||| orange field ||| oranges Feld
+linka 25 ||| linka 25 ||| linia 25 ||| line 25 ||| Linie 25
+Zmenené poradie snímok ||| Změněno pořadí snímků ||| Zmieniono kolejność slajdów ||| Slide order changed ||| Reihenfolge der Folien geändert
+Úpravy v playliste ||| Úpravy v playlistu ||| Zmiany w playliście ||| Changes in the playlist ||| Änderungen in der Playlist
+# ===== schvaľovanie =====
+Čaká ||| Čeká ||| Czeka ||| Waiting ||| Offen
+Schválené ||| Schváleno ||| Zatwierdzone ||| Approved ||| Freigegeben
+Vrátené ||| Vráceno ||| Zwrócone ||| Returned ||| Zurückgegeben
+Zamietnuté ||| Zamítnuto ||| Odrzucone ||| Rejected ||| Abgelehnt
+Čaká ({0}) ||| Čeká ({0}) ||| Czeka ({0}) ||| Waiting ({0}) ||| Offen ({0})
+Vybavené ({0}) ||| Vyřízené ({0}) ||| Załatwione ({0}) ||| Done ({0}) ||| Erledigt ({0})
+Odoslané vami ||| Odesláno vámi ||| Wysłane przez Ciebie ||| Sent by you ||| Von Ihnen gesendet
+Všetko je vybavené. Nič nečaká na schválenie. ||| Vše je vyřízeno. Nic nečeká na schválení. ||| Wszystko załatwione. Nic nie czeka na zatwierdzenie. ||| All done. Nothing is waiting for approval. ||| Alles erledigt. Nichts wartet auf Freigabe.
+Zatiaľ tu nie je nič vybavené. ||| Zatím tu není nic vyřízeno. ||| Nie ma tu jeszcze nic załatwionego. ||| Nothing has been handled here yet. ||| Hier ist noch nichts erledigt.
+Nič nečaká na schválenie ||| Nic nečeká na schválení ||| Nic nie czeka na zatwierdzenie ||| Nothing is waiting for approval ||| Nichts wartet auf Freigabe
+Náhľad snímok ||| Náhled snímků ||| Podgląd slajdów ||| Slide preview ||| Folienvorschau
+Zmeny v playliste ||| Změny v playlistu ||| Zmiany w playliście ||| Changes in the playlist ||| Änderungen in der Playlist
+Kde sa nahrá ||| Kam se nahraje ||| Gdzie zostanie wgrana ||| Where it will be uploaded ||| Wohin sie hochgeladen wird
+Zatiaľ žiadne miesto ||| Zatím žádné místo ||| Na razie żadne miejsce ||| No place yet ||| Noch kein Standort
+Platnosť: {0} ||| Platnost: {0} ||| Ważność: {0} ||| Validity: {0} ||| Gültigkeit: {0}
+ihneď po schválení ||| ihned po schválení ||| od razu po zatwierdzeniu ||| immediately after approval ||| sofort nach Freigabe
+ihneď po schválení, do 30. 11. ||| ihned po schválení, do 30. 11. ||| od razu po zatwierdzeniu, do 30.11. ||| immediately after approval, until 30 Nov ||| sofort nach Freigabe, bis 30.11.
+ihneď po schválení, len dnes ||| ihned po schválení, jen dnes ||| od razu po zatwierdzeniu, tylko dziś ||| immediately after approval, today only ||| sofort nach Freigabe, nur heute
+od 1. 12. 2026 ||| od 1. 12. 2026 ||| od 1.12.2026 ||| from 1 Dec 2026 ||| ab 1.12.2026
+od 28. 10. ||| od 28. 10. ||| od 28.10. ||| from 28 Oct ||| ab 28.10.
+Komentár (nepovinný) ||| Komentář (nepovinný) ||| Komentarz (opcjonalny) ||| Comment (optional) ||| Kommentar (optional)
+Napr. Vyzerá dobre, schvaľujem. ||| Např. Vypadá dobře, schvaluji. ||| Np. Wygląda dobrze, zatwierdzam. ||| E.g. Looks good, approved. ||| Z. B. Sieht gut aus, freigegeben.
+Výsledok ||| Výsledek ||| Wynik ||| Result ||| Ergebnis
+Schváliť a zverejniť ||| Schválit a zveřejnit ||| Zatwierdź i opublikuj ||| Approve and publish ||| Freigeben und veröffentlichen
+Vrátiť na úpravu ||| Vrátit k úpravě ||| Zwróć do poprawy ||| Return for changes ||| Zur Überarbeitung zurückgeben
+Zamietnuť ||| Zamítnout ||| Odrzuć ||| Reject ||| Ablehnen
+Schválil Miroslav Heglas · teraz. Playlist sa nahráva na {0}. ||| Schválil Miroslav Heglas · teď. Playlist se nahrává na {0}. ||| Zatwierdził Miroslav Heglas · teraz. Playlista jest wgrywana na {0}. ||| Approved by Miroslav Heglas · now. The playlist is being uploaded to {0}. ||| Freigegeben von Miroslav Heglas · jetzt. Die Playlist wird auf {0} hochgeladen.
+Schválil Miroslav Heglas · 29. 10. Playlist bol nahratý na 1 miesto. ||| Schválil Miroslav Heglas · 29. 10. Playlist byl nahrán na 1 místo. ||| Zatwierdził Miroslav Heglas · 29.10. Playlistę wgrano na 1 miejsce. ||| Approved by Miroslav Heglas · 29 Oct. The playlist was uploaded to 1 place. ||| Freigegeben von Miroslav Heglas · 29.10. Die Playlist wurde auf 1 Standort hochgeladen.
+Vrátil na úpravu Miroslav Heglas · teraz. ||| Vrátil k úpravě Miroslav Heglas · teď. ||| Zwrócił do poprawy Miroslav Heglas · teraz. ||| Returned for changes by Miroslav Heglas · now. ||| Zur Überarbeitung zurückgegeben von Miroslav Heglas · jetzt.
+Vrátil na úpravu Miroslav Heglas · 27. 10. ||| Vrátil k úpravě Miroslav Heglas · 27. 10. ||| Zwrócił do poprawy Miroslav Heglas · 27.10. ||| Returned for changes by Miroslav Heglas · 27 Oct. ||| Zur Überarbeitung zurückgegeben von Miroslav Heglas · 27.10.
+Zamietol Miroslav Heglas · teraz. ||| Zamítl Miroslav Heglas · teď. ||| Odrzucił Miroslav Heglas · teraz. ||| Rejected by Miroslav Heglas · now. ||| Abgelehnt von Miroslav Heglas · jetzt.
+Schválené a zverejnené: {0} ||| Schváleno a zveřejněno: {0} ||| Zatwierdzono i opublikowano: {0} ||| Approved and published: {0} ||| Freigegeben und veröffentlicht: {0}
+Vrátené autorovi na úpravu: {0} ||| Vráceno autorovi k úpravě: {0} ||| Zwrócono autorowi do poprawy: {0} ||| Returned to the author for changes: {0} ||| An den Autor zur Überarbeitung zurückgegeben: {0}
+Zamietnuté: {0} ||| Zamítnuto: {0} ||| Odrzucono: {0} ||| Rejected: {0} ||| Abgelehnt: {0}
+# ===== galéria =====
+# MB z # GB ||| # MB z # GB ||| # MB z # GB ||| # MB of # GB ||| # MB von # GB
+# GB z # GB ||| # GB z # GB ||| # GB z # GB ||| # GB of # GB ||| # GB von # GB
+Obrázky ||| Obrázky ||| Obrazy ||| Images ||| Bilder
+Videá ||| Videa ||| Wideo ||| Videos ||| Videos
+Zvuky ||| Zvuky ||| Dźwięki ||| Sounds ||| Töne
+Zvuk ||| Zvuk ||| Dźwięk ||| Sound ||| Ton
+Video ||| Video ||| Wideo ||| Video ||| Video
+Nepoužité ||| Nepoužité ||| Nieużywane ||| Unused ||| Unbenutzt
+V tomto filtri nie je žiadny súbor. ||| V tomto filtru není žádný soubor. ||| W tym filtrze nie ma żadnego pliku. ||| There is no file in this filter. ||| In diesem Filter gibt es keine Datei.
+Nahrať súbor ||| Nahrát soubor ||| Wgraj plik ||| Upload file ||| Datei hochladen
+Detail súboru {0} ||| Detail souboru {0} ||| Szczegóły pliku {0} ||| File details {0} ||| Dateidetails {0}
+Detail súboru ||| Detail souboru ||| Szczegóły pliku ||| File details ||| Dateidetails
+Typ ||| Typ ||| Typ ||| Type ||| Typ
+Veľkosť ||| Velikost ||| Rozmiar ||| Size ||| Größe
+Priečinok ||| Složka ||| Folder ||| Folder ||| Ordner
+Použité ||| Použito ||| Użycie ||| Used ||| Verwendet
+Použité v ||| Použito v ||| Używane w ||| Used in ||| Verwendet in
+Reklamy ||| Reklamy ||| Reklamy ||| Adverts ||| Werbung
+Oznamy ||| Oznámení ||| Komunikaty ||| Notices ||| Hinweise
+Sezónne ||| Sezónní ||| Sezonowe ||| Seasonal ||| Saisonal
+Zvukové hlásenia ||| Zvuková hlášení ||| Komunikaty głosowe ||| Audio announcements ||| Tonansagen
+Z telefónu ||| Z telefonu ||| Z telefonu ||| From phone ||| Vom Telefon
+Súbor sa používa, preto sa nedá zmazať. Najprv ho odstráňte z playlistov. ||| Soubor se používá, proto se nedá smazat. Nejdřív ho odstraňte z playlistů. ||| Plik jest używany, dlatego nie można go usunąć. Najpierw usuń go z playlist. ||| The file is in use, so it cannot be deleted. Remove it from the playlists first. ||| Die Datei wird verwendet und kann daher nicht gelöscht werden. Entfernen Sie sie zuerst aus den Playlists.
+Zmazať súbor ||| Smazat soubor ||| Usuń plik ||| Delete file ||| Datei löschen
+Pridať do playlistu ||| Přidat do playlistu ||| Dodaj do playlisty ||| Add to playlist ||| Zur Playlist hinzufügen
+Súbor „{0}“ sa pridá ako nová snímka na koniec playlistu. Ponúkajú sa len playlisty pre displeje. ||| Soubor „{0}“ se přidá jako nový snímek na konec playlistu. Nabízejí se jen playlisty pro displeje. ||| Plik „{0}” zostanie dodany jako nowy slajd na koniec playlisty. Dostępne są tylko playlisty dla wyświetlaczy. ||| File “{0}” will be added as a new slide at the end of the playlist. Only playlists for displays are offered. ||| Die Datei „{0}“ wird als neue Folie ans Ende der Playlist angefügt. Es werden nur Playlists für Displays angeboten.
+Pridané do playlistu „{0}“. Nezabudnite ho odoslať na schválenie. ||| Přidáno do playlistu „{0}“. Nezapomeňte ho odeslat ke schválení. ||| Dodano do playlisty „{0}”. Nie zapomnij wysłać jej do zatwierdzenia. ||| Added to playlist “{0}”. Do not forget to send it for approval. ||| Zur Playlist „{0}“ hinzugefügt. Vergessen Sie nicht, sie zur Freigabe zu senden.
+Súbor „{0}“ je zmazaný. ||| Soubor „{0}“ je smazán. ||| Plik „{0}” został usunięty. ||| File “{0}” has been deleted. ||| Die Datei „{0}“ wurde gelöscht.
+Súbor „{0}“ je nahratý do galérie. ||| Soubor „{0}“ je nahrán do galerie. ||| Plik „{0}” wgrano do galerii. ||| File “{0}” has been uploaded to the gallery. ||| Die Datei „{0}“ wurde in die Galerie hochgeladen.
+Nahrať do galérie ||| Nahrát do galerie ||| Wgraj do galerii ||| Upload to the gallery ||| In die Galerie hochladen
+Odfotiť ||| Vyfotit ||| Zrób zdjęcie ||| Take a photo ||| Foto aufnehmen
+Otvorí fotoaparát telefónu ||| Otevře fotoaparát telefonu ||| Otwiera aparat telefonu ||| Opens the phone camera ||| Öffnet die Telefonkamera
+Z fotiek v telefóne ||| Z fotek v telefonu ||| Ze zdjęć w telefonie ||| From photos on the phone ||| Aus Fotos auf dem Telefon
+Vyberte hotovú fotku ||| Vyberte hotovou fotku ||| Wybierz gotowe zdjęcie ||| Choose an existing photo ||| Vorhandenes Foto wählen
+Zo súborov ||| Ze souborů ||| Z plików ||| From files ||| Aus Dateien
+Video z telefónu ||| Video z telefonu ||| Wideo z telefonu ||| Video from the phone ||| Video vom Telefon
+Obrázky a videá už nahraté v systéme ||| Obrázky a videa už nahraná v systému ||| Obrazy i wideo już wgrane do systemu ||| Images and videos already uploaded to the system ||| Bereits ins System hochgeladene Bilder und Videos
+Vybrať z galérie ||| Vybrat z galerie ||| Wybierz z galerii ||| Choose from the gallery ||| Aus der Galerie wählen
+Vybrať {0} ||| Vybrat {0} ||| Wybierz {0} ||| Choose {0} ||| {0} wählen
+Fotka je pridaná na koniec playlistu. Upravte popis a trvanie. ||| Fotka je přidána na konec playlistu. Upravte popis a dobu. ||| Zdjęcie dodano na koniec playlisty. Popraw opis i czas. ||| The photo has been added to the end of the playlist. Edit the caption and duration. ||| Das Foto wurde ans Ende der Playlist angefügt. Bearbeiten Sie Beschriftung und Dauer.
+Obrázok je zmenený na „{0}“. ||| Obrázek je změněn na „{0}“. ||| Obraz zmieniono na „{0}”. ||| The image has been changed to “{0}”. ||| Das Bild wurde auf „{0}“ geändert.
+# ===== miesta =====
+Hľadať miesto ||| Hledat místo ||| Szukaj miejsca ||| Search places ||| Standort suchen
+Všetky ||| Vše ||| Wszystkie ||| All ||| Alle
+Aktívne ||| Aktivní ||| Aktywne ||| Active ||| Aktiv
+Aktívny ||| Aktivní ||| Aktywna ||| Active ||| Aktiv
+Expirované ||| Expirované ||| Wygasłe ||| Expired ||| Abgelaufen
+Nenahraté ||| Nenahrané ||| Niewgrane ||| Not uploaded ||| Nicht hochgeladen
+Offline ||| Offline ||| Offline ||| Offline ||| Offline
+Miesto zatiaľ nemá zariadenie ||| Místo zatím nemá zařízení ||| Miejsce nie ma jeszcze urządzenia ||| The place has no device yet ||| Der Standort hat noch kein Gerät
+Bez playlistu ||| Bez playlistu ||| Bez playlisty ||| No playlist ||| Ohne Playlist
+Vrátiť pôvodný ||| Vrátit původní ||| Przywróć pierwotną ||| Restore original ||| Ursprüngliche wiederherstellen
+Prepnúť ||| Přepnout ||| Przełącz ||| Switch ||| Umschalten
+Nič sa nenašlo. ||| Nic se nenašlo. ||| Nic nie znaleziono. ||| Nothing found. ||| Nichts gefunden.
+Zobrazených {0} z {1} miest ||| Zobrazeno {0} z {1} míst ||| Wyświetlono {0} z {1} miejsc ||| Showing {0} of {1} places ||| {0} von {1} Standorten angezeigt
+{0}: vrátený pôvodný playlist. ||| {0}: vrácen původní playlist. ||| {0}: przywrócono pierwotną playlistę. ||| {0}: original playlist restored. ||| {0}: ursprüngliche Playlist wiederhergestellt.
+# ===== viac, nastavenia, AI =====
+Odhlásiť sa ||| Odhlásit se ||| Wyloguj się ||| Sign out ||| Abmelden
+Schvaľovateľ ||| Schvalovatel ||| Zatwierdzający ||| Approver ||| Freigeber
+Návrh textu rýchlej správy a kontrola pred odoslaním ||| Návrh textu rychlé zprávy a kontrola před odesláním ||| Propozycja tekstu szybkiej wiadomości i kontrola przed wysłaniem ||| Quick message text suggestions and a check before sending ||| Textvorschläge für Schnellmeldungen und Prüfung vor dem Senden
+Upozornenia a úložisko ||| Upozornění a úložiště ||| Powiadomienia i pamięć ||| Notifications and storage ||| Benachrichtigungen und Speicher
+Jazyk: {0} ||| Jazyk: {0} ||| Język: {0} ||| Language: {0} ||| Sprache: {0}
+Jazyk aplikácie ||| Jazyk aplikace ||| Język aplikacji ||| App language ||| App-Sprache
+Zmení sa jazyk tlačidiel, nadpisov a hlásení. Obsah playlistov a názvy miest ostávajú tak, ako ste ich napísali. ||| Změní se jazyk tlačítek, nadpisů a hlášení. Obsah playlistů a názvy míst zůstávají tak, jak jste je napsali. ||| Zmieni się język przycisków, nagłówków i komunikatów. Treść playlist i nazwy miejsc pozostają takie, jak je wpisano. ||| The language of buttons, headings and messages changes. Playlist content and place names stay as you wrote them. ||| Die Sprache von Schaltflächen, Überschriften und Meldungen ändert sich. Playlist-Inhalte und Standortnamen bleiben so, wie Sie sie eingegeben haben.
+Prototyp: odhlásenie nie je zapojené. ||| Prototyp: odhlášení není zapojeno. ||| Prototyp: wylogowanie nie jest podłączone. ||| Prototype: sign-out is not connected. ||| Prototyp: Abmelden ist nicht angebunden.
+Upozornenia v telefóne ||| Upozornění v telefonu ||| Powiadomienia w telefonie ||| Phone notifications ||| Benachrichtigungen auf dem Telefon
+Keď niekto odošle playlist na schválenie ||| Když někdo odešle playlist ke schválení ||| Gdy ktoś wyśle playlistę do zatwierdzenia ||| When someone sends a playlist for approval ||| Wenn jemand eine Playlist zur Freigabe sendet
+Keď sa playlist poslaný z telefónu nahrá na zariadenie ||| Když se playlist poslaný z telefonu nahraje na zařízení ||| Gdy playlista wysłana z telefonu zostanie wgrana na urządzenie ||| When a playlist sent from the phone is uploaded to the device ||| Wenn eine vom Telefon gesendete Playlist auf das Gerät hochgeladen wurde
+Miesto je offline ||| Místo je offline ||| Miejsce jest offline ||| Place is offline ||| Standort ist offline
+Keď zariadenie na mieste prestane odpovedať ||| Když zařízení na místě přestane odpovídat ||| Gdy urządzenie w miejscu przestanie odpowiadać ||| When the device at a place stops responding ||| Wenn das Gerät am Standort nicht mehr antwortet
+Playlist čoskoro expiruje ||| Playlist brzy expiruje ||| Playlista wkrótce wygaśnie ||| Playlist expires soon ||| Playlist läuft bald ab
+3 dni pred koncom platnosti ||| 3 dny před koncem platnosti ||| 3 dni przed końcem ważności ||| 3 days before it expires ||| 3 Tage vor Ablauf
+Potvrdenie rýchlej správy ||| Potvrzení rychlé zprávy ||| Potwierdzenie szybkiej wiadomości ||| Quick message confirmation ||| Bestätigung der Schnellmeldung
+Po odoslaní alebo zrušení správy ||| Po odeslání nebo zrušení zprávy ||| Po wysłaniu lub anulowaniu wiadomości ||| After a message is sent or cancelled ||| Nach dem Senden oder Abbrechen einer Meldung
+Úložisko ||| Úložiště ||| Pamięć ||| Storage ||| Speicher
+Cloudové úložisko ||| Cloudové úložiště ||| Pamięć w chmurze ||| Cloud storage ||| Cloud-Speicher
+Návrh textu správy ||| Návrh textu zprávy ||| Propozycja tekstu wiadomości ||| Message text suggestions ||| Textvorschlag für Meldungen
+AI navrhne stručný text správy podľa situácie (meškanie, odklon…). ||| AI navrhne stručný text zprávy podle situace (zpoždění, odklon…). ||| AI zaproponuje krótki tekst wiadomości zależnie od sytuacji (opóźnienie, objazd…). ||| AI suggests a short message text for the situation (delay, diversion…). ||| Die KI schlägt je nach Lage einen kurzen Meldungstext vor (Verspätung, Umleitung …).
+Kontrola pred odoslaním ||| Kontrola před odesláním ||| Kontrola przed wysłaniem ||| Check before sending ||| Prüfung vor dem Senden
+AI upozorní na preklepy, nečitateľné farby a chýbajúce údaje. ||| AI upozorní na překlepy, nečitelné barvy a chybějící údaje. ||| AI zwróci uwagę na literówki, nieczytelne kolory i brakujące dane. ||| AI points out typos, unreadable colours and missing data. ||| Die KI weist auf Tippfehler, unlesbare Farben und fehlende Angaben hin.
+Navrhnúť text rýchlej správy ||| Navrhnout text rychlé zprávy ||| Zaproponuj tekst szybkiej wiadomości ||| Suggest a quick message text ||| Text für Schnellmeldung vorschlagen
+Čo sa stalo ||| Co se stalo ||| Co się stało ||| What happened ||| Was ist passiert
+Meškanie ||| Zpoždění ||| Opóźnienie ||| Delay ||| Verspätung
+Odklon ||| Odklon ||| Objazd ||| Diversion ||| Umleitung
+Výluka ||| Výluka ||| Wyłączenie ruchu ||| Service suspension ||| Betriebsunterbrechung
+Zatvorená zastávka ||| Zavřená zastávka ||| Zamknięty przystanek ||| Closed stop ||| Gesperrte Haltestelle
+Navrhnúť text ||| Navrhnout text ||| Zaproponuj tekst ||| Suggest text ||| Text vorschlagen
+Pripravujem návrhy… ||| Připravuji návrhy… ||| Przygotowuję propozycje… ||| Preparing suggestions… ||| Vorschläge werden erstellt …
+Návrhy ||| Návrhy ||| Propozycje ||| Suggestions ||| Vorschläge
+Použiť ||| Použít ||| Użyj ||| Use ||| Verwenden
+Tlačidlo Použiť otvorí rýchlu správu s týmto textom. Pred odoslaním ho môžete upraviť. ||| Tlačítko Použít otevře rychlou zprávu s tímto textem. Před odesláním ho můžete upravit. ||| Przycisk Użyj otwiera szybką wiadomość z tym tekstem. Przed wysłaniem można go poprawić. ||| The Use button opens a quick message with this text. You can edit it before sending. ||| Die Schaltfläche Verwenden öffnet eine Schnellmeldung mit diesem Text. Vor dem Senden können Sie ihn bearbeiten.
+Linka 5 mešká približne 10 minút. Ďakujeme za trpezlivosť. ||| Linka 5 má zpoždění asi 10 minut. Děkujeme za trpělivost. ||| Linia 5 jest opóźniona o około 10 minut. Dziękujemy za cierpliwość. ||| Line 5 is running about 10 minutes late. Thank you for your patience. ||| Linie 5 hat etwa 10 Minuten Verspätung. Vielen Dank für Ihre Geduld.
+Spoje linky 5 majú meškanie do 10 minút. ||| Spoje linky 5 mají zpoždění do 10 minut. ||| Kursy linii 5 są opóźnione do 10 minut. ||| Services on line 5 are delayed by up to 10 minutes. ||| Fahrten der Linie 5 haben bis zu 10 Minuten Verspätung.
+Meškanie linky 5: asi 10 minút. Sledujte odchody na tabuli. ||| Zpoždění linky 5: asi 10 minut. Sledujte odjezdy na tabuli. ||| Opóźnienie linii 5: około 10 minut. Sprawdzaj odjazdy na tablicy. ||| Line 5 delay: about 10 minutes. Watch the departure board. ||| Verspätung Linie 5: etwa 10 Minuten. Bitte Abfahrtsanzeige beachten.
+Linka 5 je dnes odklonená cez Bulvár. ||| Linka 5 je dnes odkloněna přes Bulvár. ||| Linia 5 kursuje dziś objazdem przez Bulvár. ||| Line 5 is diverted via Bulvár today. ||| Linie 5 wird heute über Bulvár umgeleitet.
+Odklon linky 5: zastávka Mostná sa neobsluhuje, použite Bulvár. ||| Odklon linky 5: zastávka Mostná se neobsluhuje, použijte Bulvár. ||| Objazd linii 5: przystanek Mostná nie jest obsługiwany, skorzystaj z przystanku Bulvár. ||| Line 5 diversion: Mostná stop is not served, please use Bulvár. ||| Umleitung Linie 5: Haltestelle Mostná wird nicht bedient, bitte Bulvár nutzen.
+Linka 5 dnes nejde cez Mostnú. Nastúpte na zastávke Bulvár. ||| Linka 5 dnes nejede přes Mostnou. Nastupte na zastávce Bulvár. ||| Linia 5 nie jedzie dziś przez Mostną. Wsiadaj na przystanku Bulvár. ||| Line 5 does not run via Mostná today. Board at the Bulvár stop. ||| Linie 5 fährt heute nicht über Mostná. Bitte an der Haltestelle Bulvár einsteigen.
+Električky T1 a T2 dnes nepremávajú, nahrádza ich autobus. ||| Tramvaje T1 a T2 dnes nejezdí, nahrazuje je autobus. ||| Tramwaje T1 i T2 dziś nie kursują, zastępuje je autobus. ||| Trams T1 and T2 are not running today; a bus replaces them. ||| Die Straßenbahnen T1 und T2 fahren heute nicht, es verkehrt ein Ersatzbus.
+Výluka električiek T1 a T2. Náhradná doprava odchádza zo zastávky Bulvár. ||| Výluka tramvají T1 a T2. Náhradní doprava odjíždí ze zastávky Bulvár. ||| Wyłączenie tramwajów T1 i T2. Komunikacja zastępcza odjeżdża z przystanku Bulvár. ||| Trams T1 and T2 suspended. Replacement service departs from the Bulvár stop. ||| Betriebsunterbrechung der Straßenbahnen T1 und T2. Der Ersatzverkehr fährt ab Haltestelle Bulvár.
+T1 a T2 dnes nejazdia. Použite náhradný autobus. ||| T1 a T2 dnes nejezdí. Použijte náhradní autobus. ||| T1 i T2 dziś nie kursują. Skorzystaj z autobusu zastępczego. ||| T1 and T2 are not running today. Please use the replacement bus. ||| T1 und T2 fahren heute nicht. Bitte den Ersatzbus nutzen.
+Zastávka Mostná je dočasne zatvorená. Použite zastávku Bulvár. ||| Zastávka Mostná je dočasně zavřená. Použijte zastávku Bulvár. ||| Przystanek Mostná jest tymczasowo zamknięty. Skorzystaj z przystanku Bulvár. ||| Mostná stop is temporarily closed. Please use the Bulvár stop. ||| Die Haltestelle Mostná ist vorübergehend gesperrt. Bitte die Haltestelle Bulvár nutzen.
+Mostná: zastávka je presunutá o 50 m v smere jazdy. ||| Mostná: zastávka je přesunuta o 50 m ve směru jízdy. ||| Mostná: przystanek przeniesiono o 50 m w kierunku jazdy. ||| Mostná: the stop has been moved 50 m in the direction of travel. ||| Mostná: Die Haltestelle wurde 50 m in Fahrtrichtung verlegt.
+Zastávka Mostná sa dnes neobsluhuje. ||| Zastávka Mostná se dnes neobsluhuje. ||| Przystanek Mostná nie jest dziś obsługiwany. ||| Mostná stop is not served today. ||| Die Haltestelle Mostná wird heute nicht bedient.
+Spoje majú meškanie do 10 minút. ||| Spoje mají zpoždění do 10 minut. ||| Kursy są opóźnione do 10 minut. ||| Services are delayed by up to 10 minutes. ||| Die Fahrten haben bis zu 10 Minuten Verspätung.
+Električky T1 a T2 nepremávajú, nahrádza ich autobus. ||| Tramvaje T1 a T2 nejezdí, nahrazuje je autobus. ||| Tramwaje T1 i T2 nie kursują, zastępuje je autobus. ||| Trams T1 and T2 are not running; a bus replaces them. ||| Die Straßenbahnen T1 und T2 fahren nicht, es verkehrt ein Ersatzbus.
+Dnes je doprava pre deti zadarmo. ||| Dnes je doprava pro děti zdarma. ||| Dziś przejazdy dla dzieci są bezpłatne. ||| Travel is free for children today. ||| Heute fahren Kinder kostenlos.
+# ===== náhľad =====
+Playlist nemá žiadne snímky. ||| Playlist nemá žádné snímky. ||| Playlista nie ma żadnych slajdów. ||| The playlist has no slides. ||| Die Playlist hat keine Folien.
+Tri displeje sa prehrávajú súčasne ||| Tři displeje se přehrávají současně ||| Trzy wyświetlacze odtwarzają jednocześnie ||| The three displays play at the same time ||| Die drei Displays laufen gleichzeitig
+Predchádzajúca snímka ||| Předchozí snímek ||| Poprzedni slajd ||| Previous slide ||| Vorherige Folie
+Nasledujúca snímka ||| Následující snímek ||| Następny slajd ||| Next slide ||| Nächste Folie
+Pozastaviť ||| Pozastavit ||| Wstrzymaj ||| Pause ||| Pausieren
+Prehrať ||| Přehrát ||| Odtwórz ||| Play ||| Abspielen
+# ===== rýchla správa =====
+Text správy ||| Text zprávy ||| Tekst wiadomości ||| Message text ||| Meldungstext
+Odklon linky ||| Odklon linky ||| Objazd linii ||| Line diversion ||| Linienumleitung
+Bezplatná doprava ||| Bezplatná doprava ||| Bezpłatne przejazdy ||| Free travel ||| Kostenlose Fahrt
+Kam sa pošle ||| Kam se pošle ||| Dokąd zostanie wysłana ||| Where it will be sent ||| Wohin sie gesendet wird
+Vybrať ||| Vybrat ||| Wybierz ||| Choose ||| Wählen
+Všetky miesta ({0}) ||| Všechna místa ({0}) ||| Wszystkie miejsca ({0}) ||| All places ({0}) ||| Alle Standorte ({0})
+Každé miesto, ktoré má zariadenie ||| Každé místo, které má zařízení ||| Każde miejsce, które ma urządzenie ||| Every place that has a device ||| Jeder Standort mit einem Gerät
+Nie je vybrané žiadne miesto ||| Není vybráno žádné místo ||| Nie wybrano żadnego miejsca ||| No place selected ||| Kein Standort ausgewählt
+Vyberte aspoň jedno miesto ||| Vyberte aspoň jedno místo ||| Wybierz co najmniej jedno miejsce ||| Choose at least one place ||| Wählen Sie mindestens einen Standort
+Vyberte miesto ||| Vyberte místo ||| Wybierz miejsce ||| Choose a place ||| Standort wählen
+Priorita ||| Priorita ||| Priorytet ||| Priority ||| Priorität
+Kde na obrazovke ||| Kde na obrazovce ||| Gdzie na ekranie ||| Where on the screen ||| Wo auf dem Bildschirm
+Horný pás ||| Horní pruh ||| Górny pasek ||| Top bar ||| Oberer Streifen
+Dolný pás ||| Dolní pruh ||| Dolny pasek ||| Bottom bar ||| Unterer Streifen
+Celá obrazovka ||| Celá obrazovka ||| Cały ekran ||| Full screen ||| Ganzer Bildschirm
+Ako dlho ||| Jak dlouho ||| Jak długo ||| How long ||| Wie lange
+15 minút ||| 15 minut ||| 15 minut ||| 15 minutes ||| 15 Minuten
+1 hodinu ||| 1 hodinu ||| 1 godzinę ||| 1 hour ||| 1 Stunde
+Do konca dňa ||| Do konce dne ||| Do końca dnia ||| Until the end of the day ||| Bis Tagesende
+Do zrušenia ||| Do zrušení ||| Do odwołania ||| Until cancelled ||| Bis auf Widerruf
+Odoslať na {0} ||| Odeslat na {0} ||| Wyślij na {0} ||| Send to {0} ||| An {0} senden
+Správa je odoslaná na {0} a zobrazí sa do pár sekúnd. ||| Zpráva je odeslána na {0} a zobrazí se během pár sekund. ||| Wiadomość wysłano na {0} i pojawi się w kilka sekund. ||| The message has been sent to {0} and will appear within seconds. ||| Die Meldung wurde an {0} gesendet und erscheint in wenigen Sekunden.
+Kam poslať ||| Kam poslat ||| Dokąd wysłać ||| Where to send ||| Wohin senden
+Späť na správu ||| Zpět na zprávu ||| Wróć do wiadomości ||| Back to the message ||| Zurück zur Meldung
+Žiadne miesto nezodpovedá hľadaniu. ||| Žádné místo neodpovídá hledání. ||| Żadne miejsce nie pasuje do wyszukiwania. ||| No place matches the search. ||| Kein Standort entspricht der Suche.
+# ===== prepnutie playlistu =====
+Prepnúť playlist ||| Přepnout playlist ||| Przełącz playlistę ||| Switch playlist ||| Playlist umschalten
+Čo prehrávať ||| Co přehrávat ||| Co odtwarzać ||| What to play ||| Was abspielen
+Kde prehrávať ||| Kde přehrávat ||| Gdzie odtwarzać ||| Where to play ||| Wo abspielen
+Miesto: {0} ||| Místo: {0} ||| Miejsce: {0} ||| Place: {0} ||| Standort: {0}
+Playlist: {0} ||| Playlist: {0} ||| Playlista: {0} ||| Playlist: {0} ||| Playlist: {0}
+Playlist ||| Playlist ||| Playlista ||| Playlist ||| Playlist
+Kde ||| Kde ||| Gdzie ||| Where ||| Wo
+Po skončení sa vráti pôvodný plán prehrávania. ||| Po skončení se vrátí původní plán přehrávání. ||| Po zakończeniu wróci pierwotny harmonogram odtwarzania. ||| Afterwards the original playback schedule returns. ||| Danach gilt wieder der ursprüngliche Wiedergabeplan.
+Ponúkajú sa len playlisty pre zariadenie {0}. ||| Nabízejí se jen playlisty pro zařízení {0}. ||| Dostępne są tylko playlisty dla urządzenia {0}. ||| Only playlists for the device {0} are offered. ||| Es werden nur Playlists für das Gerät {0} angeboten.
+Ponúkajú sa len miesta so zariadením {0}. ||| Nabízejí se jen místa se zařízením {0}. ||| Dostępne są tylko miejsca z urządzeniem {0}. ||| Only places with the device {0} are offered. ||| Es werden nur Standorte mit dem Gerät {0} angeboten.
+Ako dlho sa má prehrávať ||| Jak dlouho se má přehrávat ||| Jak długo ma być odtwarzana ||| How long it should play ||| Wie lange sie laufen soll
+Len dnes ||| Jen dnes ||| Tylko dziś ||| Today only ||| Nur heute
+do 23:59, potom sa vráti pôvodný plán ||| do 23:59, pak se vrátí původní plán ||| do 23:59, potem wróci pierwotny harmonogram ||| until 23:59, then the original schedule returns ||| bis 23:59, danach gilt wieder der ursprüngliche Plan
+Na 1 hodinu ||| Na 1 hodinu ||| Na 1 godzinę ||| For 1 hour ||| Für 1 Stunde
+Na 4 hodiny ||| Na 4 hodiny ||| Na 4 godziny ||| For 4 hours ||| Für 4 Stunden
+Do odvolania ||| Do odvolání ||| Do odwołania ||| Until further notice ||| Bis auf Widerruf
+kým ho nevrátite ručne ||| dokud ho nevrátíte ručně ||| dopóki nie przywrócisz jej ręcznie ||| until you restore it manually ||| bis Sie sie manuell zurücksetzen
+Ďalej ||| Dále ||| Dalej ||| Next ||| Weiter
+Použiť na {0} ||| Použít na {0} ||| Zastosuj w {0} ||| Apply at {0} ||| An {0} anwenden
+Odoslané – „{0}“ sa prepne na {1} do {2}. ||| Odesláno – „{0}“ se přepne na {1} do {2}. ||| Wysłano – „{0}” przełączy się w {1} do {2}. ||| Sent – “{0}” will switch at {1} until {2}. ||| Gesendet – „{0}“ wird an {1} bis {2} umgeschaltet.
+odvolania ||| odvolání ||| odwołania ||| further notice ||| auf Widerruf
+# ===== úprava playlistu z Domova a z Miest =====
+Upraviť playlist ||| Upravit playlist ||| Edytuj playlistę ||| Edit playlist ||| Playlist bearbeiten
+Upraviť playlist: {0} ||| Upravit playlist: {0} ||| Edytuj playlistę: {0} ||| Edit playlist: {0} ||| Playlist bearbeiten: {0}
+Prepnúť playlist na mieste: {0} ||| Přepnout playlist na místě: {0} ||| Przełącz playlistę w miejscu: {0} ||| Switch playlist at place: {0} ||| Playlist am Standort umschalten: {0}
+Zmeny sa prejavia na všetkých # miestach, kde sa playlist prehráva. ||| Změny se projeví na všech # místech, kde se playlist přehrává. ||| Zmiany będą widoczne we wszystkich # miejscach, w których playlista jest odtwarzana. ||| Changes apply at all # places where the playlist plays. ||| Änderungen gelten an allen # Standorten, an denen die Playlist läuft.
+# ===== história správ vo Viac =====
+Skončené a zrušené rýchle správy, poslať znova ||| Skončené a zrušené rychlé zprávy, poslat znovu ||| Zakończone i anulowane szybkie wiadomości, wyślij ponownie ||| Ended and cancelled quick messages, send again ||| Beendete und abgebrochene Schnellmeldungen, erneut senden
+Rýchle správy, ktoré už skončili alebo boli zrušené. Správu môžete poslať znova – pred odoslaním ju ešte upravíte. ||| Rychlé zprávy, které už skončily nebo byly zrušeny. Zprávu můžete poslat znovu – před odesláním ji ještě upravíte. ||| Szybkie wiadomości, które już się zakończyły lub zostały anulowane. Wiadomość można wysłać ponownie – przed wysłaniem można ją jeszcze poprawić. ||| Quick messages that have ended or were cancelled. You can send a message again – and edit it before sending. ||| Schnellmeldungen, die bereits beendet oder abgebrochen wurden. Sie können eine Meldung erneut senden – und sie vor dem Senden noch bearbeiten.
+V histórii zatiaľ nie je žiadna rýchla správa. ||| V historii zatím není žádná rychlá zpráva. ||| W historii nie ma jeszcze żadnej szybkiej wiadomości. ||| There is no quick message in the history yet. ||| Im Verlauf gibt es noch keine Schnellmeldung.
+Poslať znova: {0} ||| Poslat znovu: {0} ||| Wyślij ponownie: {0} ||| Send again: {0} ||| Erneut senden: {0}
+# ===== šablóny rýchlej správy =====
+Viac ({0}) ||| Více ({0}) ||| Więcej ({0}) ||| More ({0}) ||| Mehr ({0})
+Menej ||| Méně ||| Mniej ||| Less ||| Weniger
+Šablóny ||| Šablony ||| Szablony ||| Templates ||| Vorlagen
+Napíšte text správy ||| Napište text zprávy ||| Wpisz tekst wiadomości ||| Type the message text ||| Meldungstext eingeben
+Napíšte text alebo vyberte šablónu ||| Napište text nebo vyberte šablonu ||| Wpisz tekst lub wybierz szablon ||| Type a text or choose a template ||| Text eingeben oder Vorlage wählen
+Mimoriadna udalosť ||| Mimořádná událost ||| Zdarzenie nadzwyczajne ||| Incident ||| Störung
+Nový cestovný poriadok ||| Nový jízdní řád ||| Nowy rozkład jazdy ||| New timetable ||| Neuer Fahrplan
+Náhradná doprava ||| Náhradní doprava ||| Komunikacja zastępcza ||| Replacement service ||| Ersatzverkehr
+Pre technickú poruchu je premávka obmedzená. Sledujte pokyny personálu. ||| Kvůli technické poruše je provoz omezen. Řiďte se pokyny personálu. ||| Z powodu awarii technicznej ruch jest ograniczony. Postępuj zgodnie z poleceniami personelu. ||| Services are limited due to a technical fault. Please follow staff instructions. ||| Wegen einer technischen Störung ist der Betrieb eingeschränkt. Bitte folgen Sie den Anweisungen des Personals.
+Od pondelka platí nový cestovný poriadok. ||| Od pondělí platí nový jízdní řád. ||| Od poniedziałku obowiązuje nowy rozkład jazdy. ||| A new timetable applies from Monday. ||| Ab Montag gilt ein neuer Fahrplan.
+Náhradná doprava odchádza zo zastávky Bulvár. ||| Náhradní doprava odjíždí ze zastávky Bulvár. ||| Komunikacja zastępcza odjeżdża z przystanku Bulvár. ||| The replacement service departs from the Bulvár stop. ||| Der Ersatzverkehr fährt ab der Haltestelle Bulvár.
+# ===== zmazanie textu rýchlej správy =====
+Zmazať ||| Smazat ||| Usuń ||| Delete ||| Löschen
+Zmazať text správy ||| Smazat text zprávy ||| Wyczyść tekst wiadomości ||| Clear the message text ||| Meldungstext löschen
+Zmazať text ||| Smazat text ||| Wyczyść tekst ||| Clear text ||| Text löschen
+# ===== zmazanie šablón =====
+Upraviť šablóny ||| Upravit šablony ||| Edytuj szablony ||| Edit templates ||| Vorlagen bearbeiten
+Ukončiť úpravu šablón ||| Ukončit úpravu šablon ||| Zakończ edycję szablonów ||| Finish editing templates ||| Vorlagenbearbeitung beenden
+Úprava šablón ||| Úprava šablon ||| Edycja szablonów ||| Editing templates ||| Vorlagen bearbeiten
+Zmazať šablónu: {0} ||| Smazat šablonu: {0} ||| Usuń szablon: {0} ||| Delete template: {0} ||| Vorlage löschen: {0}
+Potvrdiť zmazanie šablóny: {0} ||| Potvrdit smazání šablony: {0} ||| Potwierdź usunięcie szablonu: {0} ||| Confirm deleting template: {0} ||| Löschen der Vorlage bestätigen: {0}
+Šablóna „{0}“ je zmazaná. ||| Šablona „{0}“ je smazána. ||| Szablon „{0}” został usunięty. ||| Template “{0}” has been deleted. ||| Vorlage „{0}“ wurde gelöscht.
+Pôvodné šablóny sú obnovené. ||| Původní šablony jsou obnoveny. ||| Przywrócono pierwotne szablony. ||| The original templates have been restored. ||| Die ursprünglichen Vorlagen wurden wiederhergestellt.
+Obnoviť pôvodné šablóny ||| Obnovit původní šablony ||| Przywróć pierwotne szablony ||| Restore original templates ||| Ursprüngliche Vorlagen wiederherstellen
+Všetky šablóny sú zmazané. ||| Všechny šablony jsou smazány. ||| Wszystkie szablony zostały usunięte. ||| All templates have been deleted. ||| Alle Vorlagen wurden gelöscht.
+Všetky šablóny sú zmazané. Obnovíte ich cez Upraviť. ||| Všechny šablony jsou smazány. Obnovíte je přes Upravit. ||| Wszystkie szablony zostały usunięte. Przywrócisz je przez Edytuj. ||| All templates have been deleted. Restore them via Edit. ||| Alle Vorlagen wurden gelöscht. Über Bearbeiten stellen Sie sie wieder her.
+Zmazať šablónu {0} ||| Smazat šablonu {0} ||| Usuń szablon {0} ||| Delete template {0} ||| Vorlage {0} löschen
+
+Upraviť ||| Upravit ||| Edytuj ||| Edit ||| Bearbeiten
+Výpadok ||| Výpadek ||| Awaria ||| Outage ||| Ausfall
+Info ||| Info ||| Info ||| Info ||| Info
+Podujatie ||| Akce ||| Wydarzenie ||| Event ||| Veranstaltung
+Linka 5 je dnes odklonená. Zastávka je dočasne presunutá. ||| Linka 5 je dnes odkloněna. Zastávka je dočasně přesunuta. ||| Linia 5 kursuje dziś objazdem. Przystanek jest tymczasowo przeniesiony. ||| Line 5 is diverted today. The stop has been temporarily moved. ||| Linie 5 wird heute umgeleitet. Die Haltestelle ist vorübergehend verlegt.
+Dnes od 18:00 je Hlavná ulica uzavretá pre podujatie. Spoje idú obchádzkou. ||| Dnes od 18:00 je Hlavní ulice uzavřena kvůli akci. Spoje jedou objížďkou. ||| Dziś od 18:00 ulica Hlavná jest zamknięta z powodu wydarzenia. Kursy jadą objazdem. ||| From 18:00 today, Hlavná Street is closed for an event. Services run on a detour. ||| Heute ab 18:00 ist die Hlavná-Straße wegen einer Veranstaltung gesperrt. Die Fahrten nutzen eine Umleitung.
+32″ kiosk – dotyk, reproduktor, APEX, 4 HW tlačidlá ||| 32″ kiosk – dotyk, reproduktor, APEX, 4 HW tlačítka ||| 32″ kiosk – dotyk, głośnik, APEX, 4 przyciski sprzętowe ||| 32″ kiosk – touch, speaker, APEX, 4 hardware buttons ||| 32″ Kiosk – Touch, Lautsprecher, APEX, 4 Hardware-Tasten
+31″ nedotykový ||| 31″ nedotykový ||| 31″ niedotykowy ||| 31″ non-touch ||| 31″ ohne Touch
+55″ nedotykový na šírku ||| 55″ nedotykový na šířku ||| 55″ niedotykowy w poziomie ||| 55″ non-touch landscape ||| 55″ ohne Touch, Querformat
+LED tabuľa 192 × 64 – zastávka (odchody) ||| LED tabule 192 × 64 – zastávka (odjezdy) ||| Tablica LED 192 × 64 – przystanek (odjazdy) ||| LED display 192 × 64 – stop (departures) ||| LED-Anzeige 192 × 64 – Haltestelle (Abfahrten)
+Vozidlo: LED čelná tabuľa 288 × 48 ||| Vozidlo: LED čelní tabule 288 × 48 ||| Pojazd: czołowa tablica LED 288 × 48 ||| Vehicle: LED front display 288 × 48 ||| Fahrzeug: LED-Frontanzeige 288 × 48
+32″ kiosk ||| 32″ kiosk ||| Kiosk 32″ ||| 32″ kiosk ||| 32″-Kiosk
+55″ nedotykový ||| 55″ nedotykový ||| 55″ niedotykowy ||| 55″ non-touch ||| 55″ ohne Touch
+LED tabuľa 192 × 64 ||| LED tabule 192 × 64 ||| Tablica LED 192 × 64 ||| LED display 192 × 64 ||| LED-Anzeige 192 × 64
+Vozidlo: LED 288 × 48 ||| Vozidlo: LED 288 × 48 ||| Pojazd: LED 288 × 48 ||| Vehicle: LED 288 × 48 ||| Fahrzeug: LED 288 × 48
+# ===== v27: účty a roly, zverejnenie, prepnutie na viac miest, hlásenia, vzhľad =====
+Dobrý deň, Jana ||| Dobrý den, Jano ||| Dzień dobry, Jana ||| Hello, Jana ||| Guten Tag, Jana
+Dobrý deň, Peter ||| Dobrý den, Petře ||| Dzień dobry, Peter ||| Hello, Peter ||| Guten Tag, Peter
+Dobrý deň ||| Dobrý den ||| Dzień dobry ||| Hello ||| Guten Tag
+Zverejniť ||| Zveřejnit ||| Opublikuj ||| Publish ||| Veröffentlichen
+Zverejnené. Playlist sa nahráva na {0}. ||| Zveřejněno. Playlist se nahrává na {0}. ||| Opublikowano. Playlista jest wgrywana na {0}. ||| Published. The playlist is being uploaded to {0}. ||| Veröffentlicht. Die Playlist wird auf {0} hochgeladen.
+Zverejnené. Ťuknite na „Nahrať na zariadenia“ a vyberte miesta. ||| Zveřejněno. Klepněte na „Nahrát na zařízení“ a vyberte místa. ||| Opublikowano. Stuknij „Wgraj na urządzenia” i wybierz miejsca. ||| Published. Tap “Upload to devices” and choose the places. ||| Veröffentlicht. Tippen Sie auf „Auf Geräte hochladen“ und wählen Sie die Orte.
+Čaká na schválenie správcom ||| Čeká na schválení správcem ||| Czeka na zatwierdzenie przez administratora ||| Waiting for administrator approval ||| Wartet auf Freigabe durch den Administrator
+Playlist schvaľuje správca DP Riečany. ||| Playlist schvaluje správce DP Riečany. ||| Playlistę zatwierdza administrator DP Riečany. ||| The playlist is approved by the DP Riečany administrator. ||| Die Playlist gibt der Administrator von DP Riečany frei.
+Odoslané na schválenie. Dáme vám vedieť, keď ho správca DP Riečany schváli. ||| Odesláno ke schválení. Dáme vám vědět, až ho správce DP Riečany schválí. ||| Wysłano do zatwierdzenia. Damy znać, gdy administrator DP Riečany ją zatwierdzi. ||| Sent for approval. We will let you know when the DP Riečany administrator approves it. ||| Zur Freigabe gesendet. Wir informieren Sie, sobald der Administrator von DP Riečany sie freigibt.
+Pridané do playlistu „{0}“. Nezabudnite ho zverejniť. ||| Přidáno do playlistu „{0}“. Nezapomeňte ho zveřejnit. ||| Dodano do playlisty „{0}”. Nie zapomnij jej opublikować. ||| Added to playlist “{0}”. Do not forget to publish it. ||| Zur Playlist „{0}“ hinzugefügt. Vergessen Sie nicht, sie zu veröffentlichen.
+Súbor sa používa v playlistoch vypísaných vyššie. Po zmazaní v nich zostane prázdne miesto. ||| Soubor se používá v playlistech uvedených výše. Po smazání v nich zůstane prázdné místo. ||| Plik jest używany w playlistach wymienionych powyżej. Po usunięciu zostanie w nich puste miejsce. ||| The file is used in the playlists listed above. After deleting it, an empty spot will remain in them. ||| Die Datei wird in den oben genannten Playlists verwendet. Nach dem Löschen bleibt dort eine leere Stelle.
+Hlásenia ||| Hlášení ||| Zgłoszenia ||| Alerts ||| Meldungen
+Vyberte jedno alebo viac miest, alebo celú skupinu. ||| Vyberte jedno nebo více míst, nebo celou skupinu. ||| Wybierz jedno lub więcej miejsc albo całą grupę. ||| Choose one or more places, or a whole group. ||| Wählen Sie einen oder mehrere Orte oder eine ganze Gruppe.
+Všetky (#) ||| Vše (#) ||| Wszystkie (#) ||| All (#) ||| Alle (#)
+Prepnúť účet ||| Přepnout účet ||| Przełącz konto ||| Switch account ||| Konto wechseln
+vidí a ovláda všetko ||| vidí a ovládá vše ||| widzi i obsługuje wszystko ||| sees and controls everything ||| sieht und steuert alles
+zverejňuje a schvaľuje ||| zveřejňuje a schvaluje ||| publikuje i zatwierdza ||| publishes and approves ||| veröffentlicht und gibt frei
+len pridelené miesta ||| jen přidělená místa ||| tylko przydzielone miejsca ||| assigned places only ||| nur zugewiesene Orte
+len pridelené plochy ||| jen přidělené plochy ||| tylko przydzielone obszary ||| assigned areas only ||| nur zugewiesene Flächen
+zmeny idú na schválenie ||| změny jdou ke schválení ||| zmiany idą do zatwierdzenia ||| changes go for approval ||| Änderungen gehen zur Freigabe
+zmluvný partner DP Riečany ||| smluvní partner DP Riečany ||| partner umowny DP Riečany ||| contract partner of DP Riečany ||| Vertragspartner von DP Riečany
+Prototyp: aplikácia sa zobrazí tak, ako ju vidí vybraný účet. ||| Prototyp: aplikace se zobrazí tak, jak ji vidí vybraný účet. ||| Prototyp: aplikacja wyświetli się tak, jak widzi ją wybrane konto. ||| Prototype: the app is shown the way the selected account sees it. ||| Prototyp: Die App wird so angezeigt, wie das gewählte Konto sie sieht.
+Prepnuté na účet {0}. ||| Přepnuto na účet {0}. ||| Przełączono na konto {0}. ||| Switched to account {0}. ||| Zu Konto {0} gewechselt.
+Odoslané na schválenie ||| Odesláno ke schválení ||| Wysłane do zatwierdzenia ||| Sent for approval ||| Zur Freigabe gesendet
+Vzhľad, upozornenia a úložisko ||| Vzhled, upozornění a úložiště ||| Wygląd, powiadomienia i pamięć ||| Appearance, notifications and storage ||| Aussehen, Benachrichtigungen und Speicher
+Vzhľad ||| Vzhled ||| Wygląd ||| Appearance ||| Aussehen
+Svetlý ||| Světlý ||| Jasny ||| Light ||| Hell
+Tmavý ||| Tmavý ||| Ciemny ||| Dark ||| Dunkel
+Podľa telefónu ||| Podle telefonu ||| Jak w telefonie ||| Match phone ||| Wie Telefon
+Schválila Jana Kováčová · teraz. Playlist sa nahráva na {0}. ||| Schválila Jana Kováčová · teď. Playlist se nahrává na {0}. ||| Zatwierdziła Jana Kováčová · teraz. Playlista jest wgrywana na {0}. ||| Approved by Jana Kováčová · now. The playlist is being uploaded to {0}. ||| Freigegeben von Jana Kováčová · jetzt. Die Playlist wird auf {0} hochgeladen.
+Vrátila na úpravu Jana Kováčová · teraz. ||| Vrátila k úpravě Jana Kováčová · teď. ||| Zwróciła do poprawy Jana Kováčová · teraz. ||| Returned for changes by Jana Kováčová · now. ||| Zur Überarbeitung zurückgegeben von Jana Kováčová · jetzt.
+Zamietla Jana Kováčová · teraz. ||| Zamítla Jana Kováčová · teď. ||| Odrzuciła Jana Kováčová · teraz. ||| Rejected by Jana Kováčová · now. ||| Abgelehnt von Jana Kováčová · jetzt.
+
+# ===== v33: vynútený tmavý režim Samsung Internet =====
+Pre správne farby vypnite tmavý režim prehliadača ||| Pro správné barvy vypněte tmavý režim prohlížeče ||| Aby kolory były prawidłowe, wyłącz tryb ciemny przeglądarki ||| For the right colors, turn off the browser's dark mode ||| Für korrekte Farben den Dunkelmodus des Browsers ausschalten
+Samsung Internet prefarbuje stránky vlastným tmavým režimom. V prehliadači otvorte ⋮ › Nastavenia › Zobrazenie webových stránok a posúvanie › Tmavý režim a vypnite vynútený tmavý režim pre webový obsah. ||| Samsung Internet přebarvuje stránky vlastním tmavým režimem. V prohlížeči otevřete ⋮ › Nastavení › Zobrazení webových stránek a posouvání › Tmavý režim a vypněte vynucený tmavý režim pro webový obsah. ||| Samsung Internet przebarwia strony własnym trybem ciemnym. W przeglądarce otwórz ⋮ › Ustawienia › Wyświetlanie i przewijanie stron › Tryb ciemny i wyłącz wymuszony tryb ciemny dla treści internetowych. ||| Samsung Internet recolors pages with its own dark mode. In the browser, open ⋮ › Settings › Webpage view and scrolling › Dark mode and turn off Force Dark mode for web content. ||| Samsung Internet färbt Seiten mit einem eigenen Dunkelmodus um. Öffnen Sie im Browser ⋮ › Einstellungen › Webseitenansicht und Scrollen › Dunkelmodus und schalten Sie den erzwungenen Dunkelmodus für Webinhalte aus.
+Rozumiem ||| Rozumím ||| Rozumiem ||| Got it ||| Verstanden
+Samsung Internet prefarbuje stránky vlastným tmavým režimom, preto sa zvolený vzhľad nemusí prejaviť. Vypnite ho v prehliadači: ⋮ › Nastavenia › Zobrazenie webových stránok a posúvanie › Tmavý režim › vynútený tmavý režim pre webový obsah. V starších verziách zapnite ⋮ › Nastavenia › Užitočné funkcie › Labs › Tmavý režim webovej stránky. ||| Samsung Internet přebarvuje stránky vlastním tmavým režimem, proto se zvolený vzhled nemusí projevit. Vypněte ho v prohlížeči: ⋮ › Nastavení › Zobrazení webových stránek a posouvání › Tmavý režim › vynucený tmavý režim pro webový obsah. Ve starších verzích zapněte ⋮ › Nastavení › Užitečné funkce › Labs › Tmavý režim webové stránky. ||| Samsung Internet przebarwia strony własnym trybem ciemnym, dlatego wybrany wygląd może się nie pojawić. Wyłącz go w przeglądarce: ⋮ › Ustawienia › Wyświetlanie i przewijanie stron › Tryb ciemny › wymuszony tryb ciemny dla treści internetowych. W starszych wersjach włącz ⋮ › Ustawienia › Przydatne funkcje › Labs › Tryb ciemny strony internetowej. ||| Samsung Internet recolors pages with its own dark mode, so the chosen appearance may not show. Turn it off in the browser: ⋮ › Settings › Webpage view and scrolling › Dark mode › Force Dark mode for web content. In older versions, turn on ⋮ › Settings › Useful features › Labs › Use website dark theme. ||| Samsung Internet färbt Seiten mit einem eigenen Dunkelmodus um, daher wird das gewählte Erscheinungsbild eventuell nicht angezeigt. Schalten Sie ihn im Browser aus: ⋮ › Einstellungen › Webseitenansicht und Scrollen › Dunkelmodus › erzwungener Dunkelmodus für Webinhalte. In älteren Versionen einschalten: ⋮ › Einstellungen › Nützliche Funktionen › Labs › Dunkelmodus der Website.
+
+# ===== v35: Galéria vo Viac, AI asistent v záložkách =====
+Obrázky, videá a zvuky, nahratie a zmazanie ||| Obrázky, videa a zvuky, nahrání a smazání ||| Obrazy, wideo i dźwięki, przesyłanie i usuwanie ||| Images, videos and sounds, upload and delete ||| Bilder, Videos und Töne, Hochladen und Löschen
+
+# ===== v36: AI asistent ako chat, nastavenie AI vo Viac =====
+Nastavenie AI asistenta ||| Nastavení AI asistenta ||| Ustawienia asystenta AI ||| AI assistant settings ||| Einstellungen des KI-Assistenten
+Dobrý deň, {0}. S čím vám pomôžem? ||| Dobrý den, {0}. S čím vám pomůžu? ||| Dzień dobry, {0}. W czym mogę pomóc? ||| Hello, {0}. How can I help? ||| Guten Tag, {0}. Wobei kann ich helfen?
+Dobrý deň. S čím vám pomôžem? ||| Dobrý den. S čím vám pomůžu? ||| Dzień dobry. W czym mogę pomóc? ||| Hello. How can I help? ||| Guten Tag. Wobei kann ich helfen?
+Napíšem text rýchlej správy, nájdem miesta s hlásením, poviem, čo sa kde prehráva, a ukážem, čo čaká na schválenie. ||| Napíšu text rychlé zprávy, najdu místa s hlášením, řeknu, co se kde přehrává, a ukážu, co čeká na schválení. ||| Napiszę tekst szybkiej wiadomości, znajdę miejsca ze zgłoszeniami, powiem, co gdzie jest odtwarzane, i pokażę, co czeka na zatwierdzenie. ||| I can write a quick message, find places with alerts, tell you what is playing where and show what is waiting for approval. ||| Ich schreibe den Text einer Schnellmeldung, finde Standorte mit Meldungen, sage, was wo läuft, und zeige, was auf Freigabe wartet.
+Prototyp: AI odpovedá z ukážkových údajov aplikácie. ||| Prototyp: AI odpovídá z ukázkových dat aplikace. ||| Prototyp: AI odpowiada na podstawie przykładowych danych aplikacji. ||| Prototype: the AI answers from the app's sample data. ||| Prototyp: Die KI antwortet anhand der Beispieldaten der App.
+Napíš správu o meškaní ||| Napiš zprávu o zpoždění ||| Napisz wiadomość o opóźnieniu ||| Write a message about a delay ||| Schreib eine Meldung zur Verspätung
+Napíš správu o odklone ||| Napiš zprávu o objížďce ||| Napisz wiadomość o objeździe ||| Write a message about a diversion ||| Schreib eine Meldung zur Umleitung
+Napíš správu o výluke ||| Napiš zprávu o výluce ||| Napisz wiadomość o wyłączeniu ruchu ||| Write a message about a service suspension ||| Schreib eine Meldung zur Betriebsunterbrechung
+Napíš správu o zatvorenej zastávke ||| Napiš zprávu o uzavřené zastávce ||| Napisz wiadomość o zamkniętym przystanku ||| Write a message about a closed stop ||| Schreib eine Meldung zur geschlossenen Haltestelle
+Ktoré miesta majú hlásenie? ||| Která místa mají hlášení? ||| Które miejsca mają zgłoszenia? ||| Which places have alerts? ||| Welche Standorte haben Meldungen?
+Čo sa hrá na Hlavnej stanici? ||| Co se hraje na místě Hlavná stanica? ||| Co jest odtwarzane w miejscu Hlavná stanica? ||| What is playing at Hlavná stanica? ||| Was läuft am Standort Hlavná stanica?
+Ktoré playlisty expirovali? ||| Které playlisty expirovaly? ||| Które playlisty wygasły? ||| Which playlists have expired? ||| Welche Playlists sind abgelaufen?
+Čo čaká na schválenie? ||| Co čeká na schválení? ||| Co czeka na zatwierdzenie? ||| What is waiting for approval? ||| Was wartet auf Freigabe?
+Ktoré správy sú zobrazené? ||| Které zprávy jsou zobrazené? ||| Które wiadomości są wyświetlane? ||| Which messages are on display? ||| Welche Meldungen werden angezeigt?
+Návrhy správy o meškaní: ||| Návrhy zprávy o zpoždění: ||| Propozycje wiadomości o opóźnieniu: ||| Message suggestions for a delay: ||| Vorschläge für eine Verspätungsmeldung:
+Návrhy správy o odklone: ||| Návrhy zprávy o objížďce: ||| Propozycje wiadomości o objeździe: ||| Message suggestions for a diversion: ||| Vorschläge für eine Umleitungsmeldung:
+Návrhy správy o výluke: ||| Návrhy zprávy o výluce: ||| Propozycje wiadomości o wyłączeniu ruchu: ||| Message suggestions for a service suspension: ||| Vorschläge für eine Meldung zur Betriebsunterbrechung:
+Návrhy správy o zatvorenej zastávke: ||| Návrhy zprávy o uzavřené zastávce: ||| Propozycje wiadomości o zamkniętym przystanku: ||| Message suggestions for a closed stop: ||| Vorschläge für eine Meldung zur geschlossenen Haltestelle:
+O čom má byť správa? Vyberte situáciu. ||| O čem má být zpráva? Vyberte situaci. ||| Czego ma dotyczyć wiadomość? Wybierz sytuację. ||| What should the message be about? Choose a situation. ||| Worum soll es in der Meldung gehen? Wählen Sie die Situation.
+Návrh textu správy je vypnutý v nastavení AI asistenta. ||| Návrh textu zprávy je vypnutý v nastavení AI asistenta. ||| Propozycja tekstu wiadomości jest wyłączona w ustawieniach asystenta AI. ||| Message text suggestions are turned off in the AI assistant settings. ||| Textvorschläge sind in den Einstellungen des KI-Assistenten ausgeschaltet.
+Otvoriť nastavenie ||| Otevřít nastavení ||| Otwórz ustawienia ||| Open settings ||| Einstellungen öffnen
+Tieto miesta majú hlásenie: ||| Tato místa mají hlášení: ||| Te miejsca mają zgłoszenia: ||| These places have alerts: ||| Diese Standorte haben Meldungen:
+Všetky miesta sú v poriadku. ||| Všechna místa jsou v pořádku. ||| Wszystkie miejsca są w porządku. ||| All places are fine. ||| Alle Standorte sind in Ordnung.
+Expirovaný playlist ||| Expirovaný playlist ||| Wygasła playlista ||| Expired playlist ||| Abgelaufene Playlist
+Zobraziť v Miestach ||| Zobrazit v Místech ||| Pokaż w Miejscach ||| Show in Places ||| In Standorten anzeigen
+Tieto playlisty expirovali: ||| Tyto playlisty expirovaly: ||| Te playlisty wygasły: ||| These playlists have expired: ||| Diese Playlists sind abgelaufen:
+Žiadny playlist neexpiroval. ||| Žádný playlist neexpiroval. ||| Żadna playlista nie wygasła. ||| No playlist has expired. ||| Keine Playlist ist abgelaufen.
+Zobraziť v Playlistoch ||| Zobrazit v Playlistech ||| Pokaż w Playlistach ||| Show in Playlists ||| In Playlists anzeigen
+Na týchto miestach sa teraz prehráva: ||| Na těchto místech se teď přehrává: ||| W tych miejscach jest teraz odtwarzane: ||| Now playing at these places: ||| An diesen Standorten läuft gerade:
+Ktoré miesto myslíte? Napíšte jeho názov, napríklad Hlavná stanica alebo Nemocnica. ||| Které místo myslíte? Napište jeho název, například Hlavná stanica nebo Nemocnica. ||| O które miejsce chodzi? Napisz jego nazwę, na przykład Hlavná stanica albo Nemocnica. ||| Which place do you mean? Type its name, for example Hlavná stanica or Nemocnica. ||| Welchen Standort meinen Sie? Geben Sie den Namen ein, zum Beispiel Hlavná stanica oder Nemocnica.
+Na schválenie čaká: ||| Na schválení čeká: ||| Na zatwierdzenie czeka: ||| Waiting for approval: ||| Wartet auf Freigabe:
+Na schválenie ste odoslali: ||| Ke schválení jste odeslali: ||| Do zatwierdzenia wysłano: ||| You sent for approval: ||| Zur Freigabe gesendet:
+Nič nečaká na schválenie. ||| Nic nečeká na schválení. ||| Nic nie czeka na zatwierdzenie. ||| Nothing is waiting for approval. ||| Nichts wartet auf Freigabe.
+Zmeny zverejňujete priamo, schvaľovanie robí správca. ||| Změny zveřejňujete přímo, schvalování dělá správce. ||| Zmiany publikujesz bezpośrednio, zatwierdzaniem zajmuje się administrator. ||| You publish changes directly; approvals are handled by the administrator. ||| Sie veröffentlichen Änderungen direkt, Freigaben erledigt der Administrator.
+Otvoriť schvaľovanie ||| Otevřít schvalování ||| Otwórz zatwierdzanie ||| Open approvals ||| Freigaben öffnen
+Na displejoch sú teraz tieto správy: ||| Na displejích jsou teď tyto zprávy: ||| Na wyświetlaczach są teraz te wiadomości: ||| These messages are on the displays now: ||| Auf den Displays laufen gerade diese Meldungen:
+Teraz nie je zobrazená žiadna rýchla správa. ||| Teď není zobrazená žádná rychlá zpráva. ||| Teraz nie jest wyświetlana żadna szybka wiadomość. ||| No quick message is on display right now. ||| Gerade wird keine Schnellmeldung angezeigt.
+Viem napísať text rýchlej správy, nájsť miesta s hlásením, povedať, čo sa kde prehráva, a ukázať, čo čaká na schválenie alebo je zobrazené. ||| Umím napsat text rychlé zprávy, najít místa s hlášením, říct, co se kde přehrává, a ukázat, co čeká na schválení nebo je zobrazené. ||| Potrafię napisać tekst szybkiej wiadomości, znaleźć miejsca ze zgłoszeniami, powiedzieć, co gdzie jest odtwarzane, i pokazać, co czeka na zatwierdzenie lub jest wyświetlane. ||| I can write a quick message, find places with alerts, tell you what is playing where and show what is waiting for approval or on display. ||| Ich kann den Text einer Schnellmeldung schreiben, Standorte mit Meldungen finden, sagen, was wo läuft, und zeigen, was auf Freigabe wartet oder angezeigt wird.
+Rado sa stalo. Ak treba, pýtajte sa ďalej. ||| Rádo se stalo. Klidně se ptejte dál. ||| Nie ma za co. Proszę pytać dalej. ||| You're welcome. Ask anytime. ||| Gern geschehen. Fragen Sie ruhig weiter.
+Tomuto zatiaľ nerozumiem. Skúste jednu z otázok nad poľom na písanie. ||| Tomu zatím nerozumím. Zkuste jednu z otázek nad polem pro psaní. ||| Jeszcze tego nie rozumiem. Spróbuj jednego z pytań nad polem tekstowym. ||| I don't understand that yet. Try one of the questions above the text box. ||| Das verstehe ich noch nicht. Versuchen Sie eine der Fragen über dem Eingabefeld.
+AI píše… ||| AI píše… ||| AI pisze… ||| AI is typing… ||| KI schreibt…
+Napíšte otázku alebo požiadavku ||| Napište otázku nebo požadavek ||| Napisz pytanie lub prośbę ||| Type a question or request ||| Frage oder Anliegen eingeben
+Otázka pre AI asistenta ||| Otázka pro AI asistenta ||| Pytanie do asystenta AI ||| Question for the AI assistant ||| Frage an den KI-Assistenten
+Odoslať otázku ||| Odeslat otázku ||| Wyślij pytanie ||| Send question ||| Frage senden
+Nová konverzácia ||| Nová konverzace ||| Nowa rozmowa ||| New conversation ||| Neue Unterhaltung
+Chat s asistentom otvoríte v záložke AI asistent dole. ||| Chat s asistentem otevřete v záložce AI asistent dole. ||| Czat z asystentem otworzysz w zakładce Asystent AI na dole. ||| Open the chat in the AI assistant tab at the bottom. ||| Den Chat öffnen Sie unten im Tab KI-Assistent.
+
+# ===== v38: mobil len upravuje – bez nového playlistu a mazania; sekcie vzoru; vlastný čas =====
+Náhľad playlistu: {0} ||| Náhled playlistu: {0} ||| Podgląd playlisty: {0} ||| Preview playlist: {0} ||| Playlist-Vorschau: {0}
+Odstrániť z playlistu ||| Odebrat z playlistu ||| Usuń z playlisty ||| Remove from playlist ||| Aus Playlist entfernen
+Potvrdiť odstránenie z playlistu ||| Potvrdit odebrání z playlistu ||| Potwierdź usunięcie z playlisty ||| Confirm removing from playlist ||| Entfernen aus Playlist bestätigen
+Potvrdiť odstránenie ||| Potvrdit odebrání ||| Potwierdź usunięcie z playlisty ||| Confirm removal ||| Entfernen bestätigen
+Ťuknite ešte raz a snímka sa odstráni z playlistu. ||| Klepněte ještě jednou a snímek se odebere z playlistu. ||| Dotknij jeszcze raz, a slajd zostanie usunięty z playlisty. ||| Tap once more to remove the slide from the playlist. ||| Tippen Sie noch einmal, um die Folie aus der Playlist zu entfernen.
+Snímka „{0}“ je odstránená z playlistu. V zozname snímok ostáva. ||| Snímek „{0}“ je odebrán z playlistu. V seznamu snímků zůstává. ||| Slajd „{0}” został usunięty z playlisty. Pozostaje na liście slajdów. ||| Slide “{0}” was removed from the playlist. It stays in the slide list. ||| Folie „{0}“ wurde aus der Playlist entfernt. Sie bleibt in der Folienliste.
+Snímka „{0}“ odstránená z playlistu ||| Snímek „{0}“ odebrán z playlistu ||| Slajd „{0}” usunięty z playlisty ||| Slide “{0}” removed from the playlist ||| Folie „{0}“ aus der Playlist entfernt
+Snímka sa nezmaže, ostane v zozname snímok a môžete ju znova pridať. ||| Snímek se nesmaže, zůstane v seznamu snímků a můžete ho znovu přidat. ||| Slajd nie zostanie skasowany – pozostaje na liście slajdów i można go znowu dodać. ||| The slide is not deleted; it stays in the slide list and you can add it again. ||| Die Folie wird nicht gelöscht; sie bleibt in der Folienliste und kann wieder hinzugefügt werden.
+Sekcie podľa vzoru ||| Sekce podle vzoru ||| Sekcje według szablonu ||| Sections from template ||| Bereiche laut Vorlage
+Ťuknite na časť snímky, ktorú chcete upraviť. ||| Klepněte na část snímku, kterou chcete upravit. ||| Dotknij części slajdu, którą chcesz edytować. ||| Tap the part of the slide you want to edit. ||| Tippen Sie auf den Teil der Folie, den Sie bearbeiten möchten.
+Sekcie snímky ||| Sekce snímku ||| Sekcje slajdu ||| Slide sections ||| Folienbereiche
+Sekcia: {0} ||| Sekce: {0} ||| Sekcja: {0} ||| Section: {0} ||| Bereich: {0}
+Upraviť sekciu: {0} ||| Upravit sekci: {0} ||| Edytuj sekcję: {0} ||| Edit section: {0} ||| Bereich bearbeiten: {0}
+Text sekcie ||| Text sekce ||| Tekst sekcji ||| Section text ||| Bereichstext
+Popis na obrázku ||| Popis na obrázku ||| Podpis na obrazie ||| Caption on image ||| Bildunterschrift
+Odchody sa načítajú automaticky zo zdroja dát. ||| Odjezdy se načítají automaticky ze zdroje dat. ||| Odjazdy wczytują się automatycznie ze źródła danych. ||| Departures load automatically from the data source. ||| Abfahrten werden automatisch aus der Datenquelle geladen.
+Rozloženie plochy určuje vzor „{0}“. V mobilnej aplikácii sa vzor nedá zmeniť ani ďalej rozdeliť. ||| Rozložení plochy určuje vzor „{0}“. V mobilní aplikaci se vzor nedá změnit ani dále rozdělit. ||| Układ powierzchni określa szablon „{0}”. W aplikacji mobilnej szablonu nie można zmienić ani dalej podzielić. ||| The layout is set by the template “{0}”. In the mobile app the template cannot be changed or split further. ||| Das Layout bestimmt die Vorlage „{0}“. In der mobilen App lässt sich die Vorlage weder ändern noch weiter aufteilen.
+Obrázok v sekcii „{0}“ je zmenený na „{1}“. ||| Obrázek v sekci „{0}“ je změněn na „{1}“. ||| Obraz w sekcji „{0}” zmieniono na „{1}”. ||| The image in section “{0}” was changed to “{1}”. ||| Das Bild im Bereich „{0}“ wurde zu „{1}“ geändert.
+Hlavička ||| Záhlaví ||| Nagłówek ||| Header ||| Kopfzeile
+Obsah ||| Obsah ||| Treść ||| Content ||| Inhalt
+Menu ||| Menu ||| Menu ||| Menu ||| Menü
+Vlastný čas ||| Vlastní čas ||| Własny czas ||| Custom time ||| Eigene Zeit
+Vyberte začiatok a koniec ||| Vyberte začátek a konec ||| Wybierz początek i koniec ||| Choose start and end ||| Beginn und Ende wählen
+Začiatok ||| Začátek ||| Początek ||| Start ||| Beginn
+Koniec ||| Konec ||| Koniec ||| End ||| Ende
+Dátum začiatku ||| Datum začátku ||| Data początku ||| Start date ||| Startdatum
+Čas začiatku ||| Čas začátku ||| Godzina początku ||| Start time ||| Startzeit
+Dátum konca ||| Datum konce ||| Data końca ||| End date ||| Enddatum
+Čas konca ||| Čas konce ||| Godzina końca ||| End time ||| Endzeit
+Koniec musí byť neskôr ako začiatok. ||| Konec musí být později než začátek. ||| Koniec musi być później niż początek. ||| The end must be later than the start. ||| Das Ende muss nach dem Beginn liegen.
+Koniec už uplynul. Zvoľte neskorší čas. ||| Konec už uplynul. Zvolte pozdější čas. ||| Koniec już minął. Wybierz późniejszy czas. ||| The end has already passed. Choose a later time. ||| Das Ende ist bereits vorbei. Wählen Sie eine spätere Zeit.
+od {0} do {1} ||| od {0} do {1} ||| od {0} do {1} ||| from {0} to {1} ||| von {0} bis {1}
+Odoslané – „{0}“ sa prepne na {1} od {2} do {3}. ||| Odesláno – „{0}“ se přepne na {1} od {2} do {3}. ||| Wysłano – „{0}” przełączy się w {1} od {2} do {3}. ||| Sent – “{0}” will switch at {1} from {2} to {3}. ||| Gesendet – „{0}“ wird an {1} von {2} bis {3} umgeschaltet.
+Použité v playlistoch ({0}) ||| Použito v playlistech ({0}) ||| Używane w playlistach ({0}) ||| Used in playlists ({0}) ||| Verwendet in Playlists ({0})
+Obrázky, videá a zvuky, nahratie nových súborov ||| Obrázky, videa a zvuky, nahrání nových souborů ||| Obrazy, wideo i dźwięki, przesyłanie nowych plików ||| Images, videos and sounds, upload new files ||| Bilder, Videos und Töne, neue Dateien hochladen
+Vzhľad, upozornenia, AI asistent a úložisko ||| Vzhled, upozornění, AI asistent a úložiště ||| Wygląd, powiadomienia, asystent AI i pamięć ||| Appearance, notifications, AI assistant and storage ||| Aussehen, Benachrichtigungen, KI-Assistent und Speicher
+
+# ===== v39: ďalšie zložené vzory – názvy sekcií =====
+Mapa ||| Mapa ||| Mapa ||| Map ||| Karte
+Počasie ||| Počasí ||| Pogoda ||| Weather ||| Wetter
+Pätička ||| Zápatí ||| Stopka ||| Footer ||| Fußzeile
+Reklama ||| Reklama ||| Reklama ||| Advert ||| Werbung
+Servis ||| Servis ||| Serwis ||| Service ||| Service
+Park ||| Park ||| Park ||| Park ||| Park
+Kino ||| Kino ||| Kino ||| Cinema ||| Kino
+Koncert ||| Koncert ||| Koncert ||| Concert ||| Konzert
+Výstava ||| Výstava ||| Wystawa ||| Exhibition ||| Ausstellung
+Pruh ||| Pruh ||| Pasek ||| Strip ||| Streifen
+
+# ===== v39: obsah sekcie a sekcie tretej strany =====
+Čo sa zobrazí v sekcii ||| Co se zobrazí v sekci ||| Co ma się wyświetlać w sekcji ||| What the section shows ||| Was der Bereich zeigt
+Cestovný poriadok ||| Jízdní řád ||| Rozkład jazdy ||| Timetable ||| Fahrplan
+Linka ||| Linka ||| Linia ||| Line ||| Linie
+Linka # ||| Linka # ||| Linia # ||| Line # ||| Linie #
+Linka N# ||| Linka N# ||| Linia N# ||| Line N# ||| Linie N#
+Smer ||| Směr ||| Kierunek ||| Direction ||| Richtung
+Cestovný poriadok sa načíta zo zdroja dát pre zvolenú linku a smer. ||| Jízdní řád se načte ze zdroje dat pro zvolenou linku a směr. ||| Rozkład jazdy wczyta się ze źródła danych dla wybranej linii i kierunku. ||| The timetable loads from the data source for the chosen line and direction. ||| Der Fahrplan wird für die gewählte Linie und Richtung aus der Datenquelle geladen.
+Fotka do sekcie ||| Fotka do sekce ||| Zdjęcie do sekcji ||| Photo for the section ||| Foto für den Bereich
+Fotka „{0}“ je v sekcii „{1}“. ||| Fotka „{0}“ je v sekci „{1}“. ||| Zdjęcie „{0}” jest w sekcji „{1}”. ||| Photo “{0}” is now in section “{1}”. ||| Das Foto „{0}“ ist jetzt im Bereich „{1}“.
+Túto sekciu spravuje tretia strana – {0}. Jej obsah meniť nemôžete. ||| Tuto sekci spravuje třetí strana – {0}. Její obsah měnit nemůžete. ||| Tą sekcją zarządza strona trzecia – {0}. Nie możesz zmieniać jej treści. ||| This section is managed by a third party – {0}. You cannot change its content. ||| Dieser Bereich wird von einem Dritten verwaltet – {0}. Sie können den Inhalt nicht ändern.
+Túto sekciu spravuje DP Riečany. Upravovať môžete len sekcie svojej plochy. ||| Tuto sekci spravuje DP Riečany. Upravovat můžete jen sekce své plochy. ||| Tą sekcją zarządza DP Riečany. Możesz edytować tylko sekcje swojej powierzchni. ||| This section is managed by DP Riečany. You can only edit sections of your own area. ||| Dieser Bereich wird von DP Riečany verwaltet. Sie können nur Bereiche Ihrer eigenen Fläche bearbeiten.
+Vaša plocha. Zmeny pošlete na schválenie. ||| Vaše plocha. Změny pošlete ke schválení. ||| Twoja powierzchnia. Zmiany wyślesz do zatwierdzenia. ||| Your area. Changes are sent for approval. ||| Ihre Fläche. Änderungen werden zur Freigabe gesendet.
+tretia strana: {0} ||| třetí strana: {0} ||| strona trzecia: {0} ||| third party: {0} ||| Dritter: {0}
+Upraviť sekciu: {0} (tretia strana: {1}) ||| Upravit sekci: {0} (třetí strana: {1}) ||| Edytuj sekcję: {0} (strona trzecia: {1}) ||| Edit section: {0} (third party: {1}) ||| Bereich bearbeiten: {0} (Dritter: {1})
+Šrafované sekcie patria tretej strane: {0}. ||| Šrafované sekce patří třetí straně: {0}. ||| Zakreskowane sekcje należą do strony trzeciej: {0}. ||| Hatched sections belong to a third party: {0}. ||| Schraffierte Bereiche gehören einem Dritten: {0}.
+Snímky playlistu ||| Snímky playlistu ||| Slajdy playlisty ||| Playlist slides ||| Playlist-Folien
+
+# ===== v40: obsah sekcie podľa zdrojov dát a zariadenia =====
+Nadpis alebo oznam ||| Nadpis nebo oznámení ||| Nagłówek lub komunikat ||| Heading or notice ||| Überschrift oder Hinweis
+Fotka alebo grafika ||| Fotka nebo grafika ||| Zdjęcie lub grafika ||| Photo or graphic ||| Foto oder Grafik
+Krátke video v slučke ||| Krátké video ve smyčce ||| Krótkie wideo w pętli ||| Short looping video ||| Kurzes Video in Schleife
+Odchody vozidiel ||| Odjezdy vozidel ||| Odjazdy pojazdów ||| Vehicle departures ||| Fahrzeugabfahrten
+Živé odchody zo zastávky ||| Živé odjezdy ze zastávky ||| Odjazdy z przystanku na żywo ||| Live departures from the stop ||| Live-Abfahrten der Haltestelle
+Cestovné poriadky ||| Jízdní řády ||| Rozkłady jazdy ||| Timetables ||| Fahrpläne
+Tabuľka odchodov podľa liniek ||| Tabulka odjezdů podle linek ||| Tabela odjazdów według linii ||| Departure table by line ||| Abfahrtstabelle nach Linien
+Odkaz ||| Odkaz ||| Link ||| Link ||| Link
+Zobrazí webovú stránku ||| Zobrazí webovou stránku ||| Wyświetla stronę internetową ||| Shows a web page ||| Zeigt eine Webseite
+Mapa okolia zastávky ||| Mapa okolí zastávky ||| Mapa okolicy przystanku ||| Map around the stop ||| Karte der Umgebung
+Teplota a predpoveď ||| Teplota a předpověď ||| Temperatura i prognoza ||| Temperature and forecast ||| Temperatur und Vorhersage
+Detail linky ||| Detail linky ||| Szczegóły linii ||| Line detail ||| Liniendetail
+Trasa a zastávky linky ||| Trasa a zastávky linky ||| Trasa i przystanki linii ||| Route and stops of the line ||| Strecke und Haltestellen der Linie
+Info menu ||| Info menu ||| Menu informacyjne ||| Info menu ||| Infomenü
+Dotykové dlaždice s ponukou ||| Dotykové dlaždice s nabídkou ||| Dotykowe kafelki z menu ||| Touch tiles with a menu ||| Touch-Kacheln mit Menü
+Vozidlová trasa ||| Trasa vozidla ||| Trasa pojazdu ||| Vehicle route ||| Fahrzeugroute
+Trasa vozidla z palubného počítača ||| Trasa vozidla z palubního počítače ||| Trasa pojazdu z komputera pokładowego ||| Vehicle route from the on-board computer ||| Fahrzeugroute vom Bordcomputer
+Kalendár ||| Kalendář ||| Kalendarz ||| Calendar ||| Kalender
+Mesiac so sviatkami a udalosťami ||| Měsíc se svátky a událostmi ||| Miesiąc ze świętami i wydarzeniami ||| Month with holidays and events ||| Monat mit Feiertagen und Ereignissen
+Vodné merania ||| Vodní měření ||| Pomiary wodne ||| Water measurements ||| Wassermessungen
+Hladiny a prietoky tokov ||| Hladiny a průtoky toků ||| Poziomy i przepływy rzek ||| River levels and flows ||| Pegel und Abflüsse
+Čas ||| Čas ||| Czas ||| Time ||| Uhrzeit
+Hodiny a dátum ||| Hodiny a datum ||| Zegar i data ||| Clock and date ||| Uhr und Datum
+Mapové podklady ||| Mapové podklady ||| Podkłady mapowe ||| Map data ||| Kartendaten
+Palubný počítač vozidla ||| Palubní počítač vozidla ||| Komputer pokładowy pojazdu ||| Vehicle on-board computer ||| Bordcomputer des Fahrzeugs
+Chýba zdroj dát: {0} ||| Chybí zdroj dat: {0} ||| Brak źródła danych: {0} ||| Data source missing: {0} ||| Datenquelle fehlt: {0}
+Zariadenie nie je dotykové ||| Zařízení není dotykové ||| Urządzenie nie jest dotykowe ||| The device is not touch-enabled ||| Das Gerät hat keinen Touchscreen
+Zariadenie neprehráva video ||| Zařízení nepřehrává video ||| Urządzenie nie odtwarza wideo ||| The device cannot play video ||| Das Gerät spielt kein Video ab
+Zariadenie nemá prehliadač ||| Zařízení nemá prohlížeč ||| Urządzenie nie ma przeglądarki ||| The device has no browser ||| Das Gerät hat keinen Browser
+Len pre displej vo vozidle ||| Jen pro displej ve vozidle ||| Tylko dla wyświetlacza w pojeździe ||| Only for in-vehicle displays ||| Nur für Displays im Fahrzeug
+Ponuka podľa zdrojov dát a zariadenia: {0}. ||| Nabídka podle zdrojů dat a zařízení: {0}. ||| Oferta według źródeł danych i urządzenia: {0}. ||| Options based on data sources and device: {0}. ||| Angebot nach Datenquellen und Gerät: {0}.
+Nedostupné ||| Nedostupné ||| Niedostępne ||| Unavailable ||| Nicht verfügbar
+Zdroje dát a typy zariadení sa nastavujú v desktopovej aplikácii. ||| Zdroje dat a typy zařízení se nastavují v desktopové aplikaci. ||| Źródła danych i typy urządzeń ustawia się w aplikacji desktopowej. ||| Data sources and device types are set in the desktop app. ||| Datenquellen und Gerätetypen werden in der Desktop-App eingestellt.
+Obsah sekcie ||| Obsah sekce ||| Treść sekcji ||| Section content ||| Bereichsinhalt
+Zmeniť obsah sekcie: {0} ||| Změnit obsah sekce: {0} ||| Zmień treść sekcji: {0} ||| Change section content: {0} ||| Bereichsinhalt ändern: {0}
+Zdroj dát: {0} ||| Zdroj dat: {0} ||| Źródło danych: {0} ||| Data source: {0} ||| Datenquelle: {0}
+Prehráva sa v slučke bez zvuku ||| Přehrává se ve smyčce bez zvuku ||| Odtwarzane w pętli bez dźwięku ||| Plays in a loop without sound ||| Läuft in Schleife ohne Ton
+Adresa stránky ||| Adresa stránky ||| Adres strony ||| Page address ||| Seitenadresse
+Stránka sa zobrazí v sekcii a obnoví sa každých 5 minút. ||| Stránka se zobrazí v sekci a obnoví se každých 5 minut. ||| Strona wyświetli się w sekcji i odświeży co 5 minut. ||| The page shows in the section and refreshes every 5 minutes. ||| Die Seite wird im Bereich angezeigt und alle 5 Minuten aktualisiert.
+Okolie zastávky ||| Okolí zastávky ||| Okolica przystanku ||| Area around the stop ||| Umgebung der Haltestelle
+Mapa sa načíta pre polohu miesta. ||| Mapa se načte pro polohu místa. ||| Mapa wczyta się dla położenia miejsca. ||| The map loads for the place's location. ||| Die Karte wird für den Standort geladen.
+Teplota a predpoveď na 3 dni sa načítajú pre polohu miesta. ||| Teplota a předpověď na 3 dny se načtou pro polohu místa. ||| Temperatura i prognoza na 3 dni wczytają się dla położenia miejsca. ||| Temperature and a 3-day forecast load for the place's location. ||| Temperatur und 3-Tage-Vorhersage werden für den Standort geladen.
+Trasa a zastávky sa načítajú z cestovných poriadkov. ||| Trasa a zastávky se načtou z jízdních řádů. ||| Trasa i przystanki wczytają się z rozkładów jazdy. ||| The route and stops load from the timetables. ||| Strecke und Haltestellen werden aus den Fahrplänen geladen.
+Dlaždice (oddelené čiarkou) ||| Dlaždice (oddělené čárkou) ||| Kafelki (oddzielone przecinkiem) ||| Tiles (comma-separated) ||| Kacheln (durch Komma getrennt)
+Ťuknutím na dlaždicu cestujúci otvorí ďalšiu stránku. ||| Klepnutím na dlaždici cestující otevře další stránku. ||| Dotknięcie kafelka otwiera pasażerowi kolejną stronę. ||| Tapping a tile opens another page for passengers. ||| Durch Tippen auf eine Kachel öffnen Fahrgäste eine weitere Seite.
+Zobrazí aktuálny mesiac so sviatkami a udalosťami mesta. ||| Zobrazí aktuální měsíc se svátky a událostmi města. ||| Wyświetla bieżący miesiąc ze świętami i wydarzeniami miasta. ||| Shows the current month with holidays and city events. ||| Zeigt den aktuellen Monat mit Feiertagen und Ereignissen der Stadt.
+Hodiny a dátum podľa času zariadenia. ||| Hodiny a datum podle času zařízení. ||| Zegar i data według czasu urządzenia. ||| Clock and date from the device time. ||| Uhr und Datum nach Gerätezeit.
+Video „{0}“ je v sekcii „{1}“. ||| Video „{0}“ je v sekci „{1}“. ||| Wideo „{0}” jest w sekcji „{1}”. ||| Video “{0}” is now in section “{1}”. ||| Das Video „{0}“ ist jetzt im Bereich „{1}“.
+bez videa ||| bez videa ||| bez wideo ||| no video ||| ohne Video
+Zdroje dát ||| Zdroje dat ||| Źródła danych ||| Data sources ||| Datenquellen
+Pripojený ||| Připojený ||| Połączone ||| Connected ||| Verbunden
+Nepripojený ||| Nepřipojený ||| Niepołączone ||| Not connected ||| Nicht verbunden
+Podľa zdrojov dát sa ponúka obsah sekcií snímky. Pripájajú sa v desktopovej aplikácii. ||| Podle zdrojů dat se nabízí obsah sekcí snímku. Připojují se v desktopové aplikaci. ||| Według źródeł danych oferowana jest treść sekcji slajdu. Podłącza się je w aplikacji desktopowej. ||| Section content is offered based on data sources. They are connected in the desktop app. ||| Der Bereichsinhalt richtet sich nach den Datenquellen. Sie werden in der Desktop-App verbunden.
+# v42 – obrázok v sekcii
+Sekcia zatiaľ nemá obrázok. ||| Sekce zatím nemá obrázek. ||| Sekcja nie ma jeszcze obrazu. ||| This section has no image yet. ||| Dieser Bereich hat noch kein Bild.
+Pridaná fotka sa uloží aj do galérie. ||| Přidaná fotka se uloží i do galerie. ||| Dodane zdjęcie zostanie zapisane także w galerii. ||| An added photo is also saved to the gallery. ||| Ein hinzugefügtes Foto wird auch in der Galerie gespeichert.
+Nová fotka z telefónu ||| Nová fotka z telefonu ||| Nowe zdjęcie z telefonu ||| New photo from phone ||| Neues Foto vom Telefon
+uložená v galérii ||| uložená v galerii ||| zapisane w galerii ||| saved in the gallery ||| in der Galerie gespeichert
+# v43 – kontrola celej aplikácie
+Nezverejnené zmeny ||| Nezveřejněné změny ||| Nieopublikowane zmiany ||| Unpublished changes ||| Unveröffentlichte Änderungen
+Prehrať na mieste ||| Přehrát na místě ||| Odtwórz w miejscu ||| Play at a place ||| Am Standort abspielen
+Zverejnené. Ťuknite na „Prehrať na mieste“ a vyberte miesta. ||| Zveřejněno. Klepněte na „Přehrát na místě“ a vyberte místa. ||| Opublikowano. Stuknij „Odtwórz w miejscu” i wybierz miejsca. ||| Published. Tap “Play at a place” and choose the places. ||| Veröffentlicht. Tippen Sie auf „Am Standort abspielen“ und wählen Sie die Standorte.
+Prepnúť na {0} ||| Přepnout na {0} ||| Przełącz w {0} ||| Switch at {0} ||| An {0} umschalten
+Vyberte playlist ||| Vyberte playlist ||| Wybierz playlistę ||| Choose a playlist ||| Playlist wählen
+Teraz sa prehráva ||| Právě se přehrává ||| Teraz odtwarzana ||| Playing now ||| Läuft gerade
+Pre toto zariadenie nie je iný playlist, na ktorý by sa dalo prepnúť. ||| Pro toto zařízení není jiný playlist, na který by šlo přepnout. ||| Dla tego urządzenia nie ma innej playlisty, na którą można przełączyć. ||| There is no other playlist for this device to switch to. ||| Für dieses Gerät gibt es keine andere Playlist zum Umschalten.
+Playlist sa už prehráva na všetkých miestach s týmto zariadením. ||| Playlist se už přehrává na všech místech s tímto zařízením. ||| Playlista jest już odtwarzana we wszystkich miejscach z tym urządzeniem. ||| The playlist is already playing at every place with this device. ||| Die Playlist läuft bereits an allen Standorten mit diesem Gerät.
+Miesto: ||| Místo: ||| Miejsce: ||| Place: ||| Standort:
+Playlist: ||| Playlist: ||| Playlista: ||| Playlist: ||| Playlist:
+Názov nemôže byť prázdny. ||| Název nemůže být prázdný. ||| Nazwa nie może być pusta. ||| The name cannot be empty. ||| Der Name darf nicht leer sein.
+Text nemôže byť prázdny. ||| Text nemůže být prázdný. ||| Tekst nie może być pusty. ||| The text cannot be empty. ||| Der Text darf nicht leer sein.
+Doplňte názov snímky. ||| Doplňte název snímku. ||| Uzupełnij nazwę slajdu. ||| Enter the slide name. ||| Geben Sie den Foliennamen ein.
+Doplňte text snímky. ||| Doplňte text snímku. ||| Uzupełnij tekst slajdu. ||| Enter the slide text. ||| Geben Sie den Folientext ein.
+Je to jediná snímka playlistu, preto sa nedá odstrániť. Najprv pridajte inú. ||| Je to jediný snímek playlistu, proto ho nelze odebrat. Nejdřív přidejte jiný. ||| To jedyny slajd playlisty, dlatego nie można go usunąć. Najpierw dodaj inny. ||| This is the only slide in the playlist, so it cannot be removed. Add another one first. ||| Dies ist die einzige Folie der Playlist und kann daher nicht entfernt werden. Fügen Sie zuerst eine andere hinzu.
+Je to jediná snímka tohto displeja, preto sa nedá odstrániť. Najprv pridajte inú. ||| Je to jediný snímek tohoto displeje, proto ho nelze odebrat. Nejdřív přidejte jiný. ||| To jedyny slajd tego wyświetlacza, dlatego nie można go usunąć. Najpierw dodaj inny. ||| This is the only slide on this display, so it cannot be removed. Add another one first. ||| Dies ist die einzige Folie dieses Displays und kann daher nicht entfernt werden. Fügen Sie zuerst eine andere hinzu.
+Čas a dátum sa z tohto displeja nedá odstrániť. ||| Čas a datum nelze z tohoto displeje odebrat. ||| Czasu i daty nie można usunąć z tego wyświetlacza. ||| Time and date cannot be removed from this display. ||| Uhrzeit und Datum können von diesem Display nicht entfernt werden.
+Jediná snímka sa nedá odstrániť ||| Jediný snímek nelze odebrat ||| Jedynego slajdu nie można usunąć ||| The only slide cannot be removed ||| Die einzige Folie kann nicht entfernt werden
+Odstrániť z playlistu: {0} ||| Odebrat z playlistu: {0} ||| Usuń z playlisty: {0} ||| Remove from playlist: {0} ||| Aus Playlist entfernen: {0}
+Potvrdiť odstránenie z playlistu: {0} ||| Potvrdit odebrání z playlistu: {0} ||| Potwierdź usunięcie z playlisty: {0} ||| Confirm removing from playlist: {0} ||| Entfernen aus Playlist bestätigen: {0}
+Odstrániť ||| Odebrat ||| Usuń ||| Remove ||| Entfernen
+Musí ostať aspoň jedna linka. ||| Musí zůstat alespoň jedna linka. ||| Musi pozostać co najmniej jedna linia. ||| At least one line must remain. ||| Mindestens eine Linie muss bleiben.
+Komentár pre autora ||| Komentář pro autora ||| Komentarz dla autora ||| Comment for the author ||| Kommentar für den Autor
+Pri vrátení na úpravu a zamietnutí je komentár povinný. ||| Při vrácení k úpravě a zamítnutí je komentář povinný. ||| Przy zwrocie do poprawy i odrzuceniu komentarz jest wymagany. ||| A comment is required when returning for changes or rejecting. ||| Beim Zurückgeben und Ablehnen ist ein Kommentar erforderlich.
+Napíšte autorovi, čo má upraviť alebo prečo zmenu zamietate. ||| Napište autorovi, co má upravit nebo proč změnu zamítáte. ||| Napisz autorowi, co ma poprawić lub dlaczego odrzucasz zmianę. ||| Tell the author what to change or why you are rejecting it. ||| Schreiben Sie dem Autor, was zu ändern ist oder warum Sie ablehnen.
+Použité v hláseniach ({0}) ||| Použito v hlášeních ({0}) ||| Używane w komunikatach ({0}) ||| Used in announcements ({0}) ||| Verwendet in Durchsagen ({0})
+Vybrať video ||| Vybrat video ||| Wybierz wideo ||| Choose video ||| Video wählen
+Fotka do snímky ||| Fotka do snímku ||| Zdjęcie do slajdu ||| Photo for the slide ||| Foto für die Folie
+Nahraté ||| Nahrané ||| Wgrane ||| Uploaded ||| Hochgeladen
+Zrušiť správu: {0} ||| Zrušit zprávu: {0} ||| Anuluj wiadomość: {0} ||| Cancel message: {0} ||| Meldung abbrechen: {0}
+Použiť návrh: {0} ||| Použít návrh: {0} ||| Użyj propozycji: {0} ||| Use suggestion: {0} ||| Vorschlag verwenden: {0}
+Zobraziť miesta ||| Zobrazit místa ||| Pokaż miejsca ||| Show places ||| Standorte anzeigen
+Náhľad: {0} ||| Náhled: {0} ||| Podgląd: {0} ||| Preview: {0} ||| Vorschau: {0}
+Odchody – CIS DP Riečany ||| Odjezdy – CIS DP Riečany ||| Odjazdy – CIS DP Riečany ||| Departures – CIS DP Riečany ||| Abfahrten – CIS DP Riečany
+Cestovné poriadky – GTFS ||| Jízdní řády – GTFS ||| Rozkłady jazdy – GTFS ||| Timetables – GTFS ||| Fahrpläne – GTFS
+Mapové podklady – OpenStreetMap ||| Mapové podklady – OpenStreetMap ||| Podkłady mapowe – OpenStreetMap ||| Map data – OpenStreetMap ||| Kartendaten – OpenStreetMap
+Počasie – SHMÚ ||| Počasí – SHMÚ ||| Pogoda – SHMÚ ||| Weather – SHMÚ ||| Wetter – SHMÚ
+Vodné merania – SHMÚ ||| Vodní měření – SHMÚ ||| Pomiary wody – SHMÚ ||| Water measurements – SHMÚ ||| Wassermessungen – SHMÚ
+# v44 – partner len vlastné sekcie, bez rýchlych správ; zahodenie zmien; video
+Zobraziť playlist ||| Zobrazit playlist ||| Pokaż playlistę ||| View playlist ||| Playlist anzeigen
+Zobraziť playlist: {0} ||| Zobrazit playlist: {0} ||| Pokaż playlistę: {0} ||| View playlist: {0} ||| Playlist anzeigen: {0}
+Váš playlist ||| Váš playlist ||| Twoja playlista ||| Your playlist ||| Ihre Playlist
+Tretia strana: {0} ||| Třetí strana: {0} ||| Strona trzecia: {0} ||| Third party: {0} ||| Dritter: {0}
+vaša sekcia: {0} ||| vaše sekce: {0} ||| Twoja sekcja: {0} ||| your section: {0} ||| Ihr Bereich: {0}
+vaše sekcie: {0} ||| vaše sekce: {0} ||| Twoje sekcje: {0} ||| your sections: {0} ||| Ihre Bereiche: {0}
+Playlist spravuje DP Riečany. Upravovať môžete len svoje sekcie – snímky s vašou sekciou sú označené. ||| Playlist spravuje DP Riečany. Upravovat můžete jen své sekce – snímky s vaší sekcí jsou označené. ||| Playlistą zarządza DP Riečany. Możesz edytować tylko swoje sekcje – slajdy z Twoją sekcją są oznaczone. ||| The playlist is managed by DP Riečany. You can only edit your own sections – slides with your section are marked. ||| Die Playlist wird von DP Riečany verwaltet. Sie können nur Ihre eigenen Bereiche bearbeiten – Folien mit Ihrem Bereich sind markiert.
+Playlist spravuje DP Riečany. Môžete si ho len pozrieť. ||| Playlist spravuje DP Riečany. Můžete si ho jen prohlédnout. ||| Playlistą zarządza DP Riečany. Możesz ją tylko obejrzeć. ||| The playlist is managed by DP Riečany. You can only view it. ||| Die Playlist wird von DP Riečany verwaltet. Sie können sie nur ansehen.
+Zahodiť zmeny ||| Zahodit změny ||| Odrzuć zmiany ||| Discard changes ||| Änderungen verwerfen
+Potvrdiť zahodenie ||| Potvrdit zahození ||| Potwierdź odrzucenie ||| Confirm discard ||| Verwerfen bestätigen
+Ťuknite ešte raz a všetky zmeny sa zahodia. ||| Klepněte ještě jednou a všechny změny se zahodí. ||| Stuknij jeszcze raz, a wszystkie zmiany zostaną odrzucone. ||| Tap once more to discard all changes. ||| Tippen Sie noch einmal, um alle Änderungen zu verwerfen.
+Zmeny sú zahodené. Playlist je taký ako pred úpravami. ||| Změny jsou zahozeny. Playlist je stejný jako před úpravami. ||| Zmiany odrzucono. Playlista jest taka jak przed edycją. ||| Changes discarded. The playlist is as it was before editing. ||| Änderungen verworfen. Die Playlist ist wie vor der Bearbeitung.
+Upravená sekcia „{0}“ v snímke „{1}“ ||| Upravena sekce „{0}“ ve snímku „{1}“ ||| Zmieniono sekcję „{0}” w slajdzie „{1}” ||| Edited section “{0}” in slide “{1}” ||| Bereich „{0}“ in Folie „{1}“ bearbeitet
+Rýchle správy posiela len dopravca. Váš účet ich písať nemôže. ||| Rychlé zprávy posílá jen dopravce. Váš účet je psát nemůže. ||| Szybkie wiadomości wysyła tylko przewoźnik. Twoje konto nie może ich pisać. ||| Quick messages are sent only by the operator. Your account cannot write them. ||| Schnellmeldungen sendet nur der Verkehrsbetrieb. Ihr Konto kann keine schreiben.
+Viem nájsť miesta s hlásením, povedať, čo sa kde prehráva, a ukázať, čo ste odoslali na schválenie alebo čo je zobrazené. ||| Umím najít místa s hlášením, říct, co se kde přehrává, a ukázat, co jste odeslali ke schválení nebo co je zobrazeno. ||| Potrafię znaleźć miejsca ze zgłoszeniem, powiedzieć, co gdzie jest odtwarzane, i pokazać, co wysłano do zatwierdzenia lub co jest wyświetlane. ||| I can find places with alerts, tell you what is playing where and show what you sent for approval or what is on display. ||| Ich kann Standorte mit Meldungen finden, sagen, was wo läuft, und zeigen, was Sie zur Freigabe gesendet haben oder was angezeigt wird.
+Nájdem miesta s hlásením, poviem, čo sa kde prehráva, a ukážem, čo ste odoslali na schválenie. ||| Najdu místa s hlášením, řeknu, co se kde přehrává, a ukážu, co jste odeslali ke schválení. ||| Znajdę miejsca ze zgłoszeniem, powiem, co gdzie jest odtwarzane, i pokażę, co wysłano do zatwierdzenia. ||| I will find places with alerts, tell you what is playing where and show what you sent for approval. ||| Ich finde Standorte mit Meldungen, sage, was wo läuft, und zeige, was Sie zur Freigabe gesendet haben.
+Video je pridané na koniec playlistu. Upravte názov a trvanie. ||| Video je přidáno na konec playlistu. Upravte název a trvání. ||| Wideo dodano na koniec playlisty. Popraw nazwę i czas trwania. ||| The video has been added to the end of the playlist. Edit the name and duration. ||| Das Video wurde am Ende der Playlist hinzugefügt. Bearbeiten Sie Namen und Dauer.
+Video je zmenené na „{0}“. ||| Video je změněno na „{0}“. ||| Wideo zmieniono na „{0}”. ||| The video has been changed to “{0}”. ||| Das Video wurde in „{0}“ geändert.
+Video z galérie ||| Video z galerie ||| Wideo z galerii ||| Video from the gallery ||| Video aus der Galerie
+prehráva sa bez zvuku ||| přehrává se bez zvuku ||| odtwarzane bez dźwięku ||| plays without sound ||| läuft ohne Ton
+Snímka: ||| Snímek: ||| Slajd: ||| Slide: ||| Folie:
+Čo sa hrá na Parkovisku Centrum? ||| Co se hraje na Parkovisku Centrum? ||| Co jest odtwarzane na Parkovisko Centrum? ||| What is playing at Parkovisko Centrum? ||| Was läuft am Parkovisko Centrum?
+# v45 – vlastný čas: kolieska dátumu a času
+Dnes ||| Dnes ||| Dziś ||| Today ||| Heute
+Zajtra ||| Zítra ||| Jutro ||| Tomorrow ||| Morgen
+Deň ||| Den ||| Dzień ||| Day ||| Tag
+Hodina ||| Hodina ||| Godzina ||| Hour ||| Stunde
+Minúta ||| Minuta ||| Minuta ||| Minute ||| Minute
+Ťuknite na Začiatok alebo Koniec a hodnotu nastavte posunutím. ||| Klepněte na Začátek nebo Konec a hodnotu nastavte posunutím. ||| Stuknij Początek lub Koniec i ustaw wartość przesunięciem. ||| Tap Start or End and scroll to set the value. ||| Tippen Sie auf Beginn oder Ende und stellen Sie den Wert durch Scrollen ein.
+# v46 – rýchla správa: vlastný čas od – do
+Naplánované správy ||| Naplánované zprávy ||| Zaplanowane wiadomości ||| Scheduled messages ||| Geplante Meldungen
+Naplánovaná ||| Naplánovaná ||| Zaplanowana ||| Scheduled ||| Geplant
+Naplánovaná správa je zrušená. ||| Naplánovaná zpráva je zrušena. ||| Zaplanowana wiadomość została anulowana. ||| The scheduled message has been cancelled. ||| Die geplante Meldung wurde abgebrochen.
+Správa je naplánovaná na {0} od {1} do {2}. ||| Zpráva je naplánována na {0} od {1} do {2}. ||| Wiadomość zaplanowano dla {0} od {1} do {2}. ||| The message is scheduled for {0} from {1} to {2}. ||| Die Meldung ist für {0} von {1} bis {2} geplant.
+Naplánovať na {0} ||| Naplánovat na {0} ||| Zaplanuj dla {0} ||| Schedule for {0} ||| Für {0} planen
+Opravte začiatok a koniec ||| Opravte začátek a konec ||| Popraw początek i koniec ||| Fix the start and end ||| Beginn und Ende korrigieren
+# v47 – detail správy v histórii (Admin a Director), zrušenie na miestach účtu
+Detail správy ||| Detail zprávy ||| Szczegóły wiadomości ||| Message details ||| Meldungsdetails
+Detail správy: {0} ||| Detail zprávy: {0} ||| Szczegóły wiadomości: {0} ||| Message details: {0} ||| Meldungsdetails: {0}
+Odosielateľ ||| Odesílatel ||| Nadawca ||| Sender ||| Absender
+Odoslané ||| Odesláno ||| Wysłano ||| Sent ||| Gesendet
+Skončila ||| Skončila ||| Zakończona ||| Ended ||| Beendet
+Zrušená ||| Zrušena ||| Anulowana ||| Cancelled ||| Abgebrochen
+Trvanie ||| Trvání ||| Czas trwania ||| Duration ||| Dauer
+Kam bola poslaná ||| Kam byla poslána ||| Dokąd wysłano ||| Where it was sent ||| Wohin sie gesendet wurde
+Kam bola poslaná ({0}) ||| Kam byla poslána ({0}) ||| Dokąd wysłano ({0}) ||| Where it was sent ({0}) ||| Wohin sie gesendet wurde ({0})
+Rýchle správy, ktoré už skončili alebo boli zrušené. Ťuknutím na správu zobrazíte detail – komu išla, kto a kedy ju odoslal. Správu môžete poslať znova – pred odoslaním ju ešte upravíte. ||| Rychlé zprávy, které už skončily nebo byly zrušeny. Klepnutím na zprávu zobrazíte detail – komu šla, kdo a kdy ji odeslal. Zprávu můžete poslat znovu – před odesláním ji ještě upravíte. ||| Szybkie wiadomości, które już się zakończyły lub zostały anulowane. Stuknij wiadomość, aby zobaczyć szczegóły – dokąd trafiła, kto i kiedy ją wysłał. Wiadomość możesz wysłać ponownie – przed wysłaniem jeszcze ją poprawisz. ||| Quick messages that have ended or were cancelled. Tap a message to see its details – where it went, who sent it and when. You can send a message again – you can still edit it before sending. ||| Schnellmeldungen, die bereits beendet oder abgebrochen wurden. Tippen Sie auf eine Meldung für Details – wohin sie ging, wer sie wann gesendet hat. Sie können eine Meldung erneut senden – vor dem Senden lässt sie sich noch bearbeiten.
+Správa je zrušená na vašich miestach ({0}). Na ostatných miestach ostáva. ||| Zpráva je zrušena na vašich místech ({0}). Na ostatních místech zůstává. ||| Wiadomość anulowano w Twoich miejscach ({0}). W pozostałych miejscach pozostaje. ||| The message is cancelled at your places ({0}). It stays at the other places. ||| Die Meldung wurde an Ihren Standorten ({0}) abgebrochen. An den übrigen Standorten bleibt sie.
+
+# ===== v48: detail miesta, skupiny miest, vyžaduje pozornosť, stav doručenia, úprava správy, šablóny s výberom, bez pripojenia, záznam aktivít =====
+miesto je offline|miesta sú offline|miest je offline ||| místo je offline|místa jsou offline|míst je offline ||| miejsce jest offline|miejsca są offline|miejsc jest offline ||| place is offline|places are offline|places are offline ||| Standort ist offline|Standorte sind offline|Standorte sind offline
+miesto má expirovaný playlist|miesta majú expirovaný playlist|miest má expirovaný playlist ||| místo má expirovaný playlist|místa mají expirovaný playlist|míst má expirovaný playlist ||| miejsce ma wygasłą playlistę|miejsca mają wygasłą playlistę|miejsc ma wygasłą playlistę ||| place has an expired playlist|places have an expired playlist|places have an expired playlist ||| Standort hat eine abgelaufene Playlist|Standorte haben eine abgelaufene Playlist|Standorte haben eine abgelaufene Playlist
+playlist čoskoro expiruje|playlisty čoskoro expirujú|playlistov čoskoro expiruje ||| playlist brzy expiruje|playlisty brzy expirují|playlistů brzy expiruje ||| playlista wkrótce wygaśnie|playlisty wkrótce wygasną|playlist wkrótce wygaśnie ||| playlist expires soon|playlists expire soon|playlists expire soon ||| Playlist läuft bald ab|Playlists laufen bald ab|Playlists laufen bald ab
+playlist čaká na nahratie|playlisty čakajú na nahratie|playlistov čaká na nahratie ||| playlist čeká na nahrání|playlisty čekají na nahrání|playlistů čeká na nahrání ||| playlista czeka na wgranie|playlisty czekają na wgranie|playlist czeka na wgranie ||| playlist is waiting to be uploaded|playlists are waiting to be uploaded|playlists are waiting to be uploaded ||| Playlist wartet auf das Hochladen|Playlists warten auf das Hochladen|Playlists warten auf das Hochladen
+playlist je vrátený na úpravu|playlisty sú vrátené na úpravu|playlistov je vrátených na úpravu ||| playlist je vrácen k úpravě|playlisty jsou vráceny k úpravě|playlistů je vráceno k úpravě ||| playlista została zwrócona do poprawy|playlisty zostały zwrócone do poprawy|playlist zostało zwróconych do poprawy ||| playlist was returned for changes|playlists were returned for changes|playlists were returned for changes ||| Playlist wurde zur Überarbeitung zurückgegeben|Playlists wurden zur Überarbeitung zurückgegeben|Playlists wurden zur Überarbeitung zurückgegeben
+hlásenie|hlásenia|hlásení ||| hlášení|hlášení|hlášení ||| zgłoszenie|zgłoszenia|zgłoszeń ||| alert|alerts|alerts ||| Meldung|Meldungen|Meldungen
+zariadenie|zariadenia|zariadení ||| zařízení|zařízení|zařízení ||| urządzenie|urządzenia|urządzeń ||| device|devices|devices ||| Gerät|Geräte|Geräte
+Vyžaduje pozornosť ||| Vyžaduje pozornost ||| Wymaga uwagi ||| Needs attention ||| Erfordert Aufmerksamkeit
+Všetko je v poriadku ||| Vše je v pořádku ||| Wszystko w porządku ||| Everything is fine ||| Alles in Ordnung
+Žiadne miesto ani playlist teraz nevyžaduje zásah. ||| Žádné místo ani playlist teď nevyžaduje zásah. ||| Żadne miejsce ani playlista nie wymaga teraz interwencji. ||| No place or playlist needs action right now. ||| Kein Standort und keine Playlist erfordert derzeit ein Eingreifen.
+Stav doručenia ||| Stav doručení ||| Stan dostarczenia ||| Delivery status ||| Zustellstatus
+Stav doručenia: {0} ||| Stav doručení: {0} ||| Stan dostarczenia: {0} ||| Delivery status: {0} ||| Zustellstatus: {0}
+Rýchla správa ||| Rychlá zpráva ||| Szybka wiadomość ||| Quick message ||| Schnellmeldung
+Prepnutie playlistu ||| Přepnutí playlistu ||| Przełączenie playlisty ||| Playlist switch ||| Playlist-Umschaltung
+Zobrazené ||| Zobrazeno ||| Wyświetlono ||| Displayed ||| Angezeigt
+Odosiela sa… ||| Odesílá se… ||| Wysyłanie… ||| Sending… ||| Wird gesendet…
+Odosiela sa ||| Odesílá se ||| Wysyłanie ||| Sending ||| Wird gesendet
+Čaká – offline ||| Čeká – offline ||| Czeka – offline ||| Waiting – offline ||| Wartet – offline
+Naplánované ||| Naplánováno ||| Zaplanowano ||| Scheduled ||| Geplant
+Doručené ||| Doručeno ||| Dostarczono ||| Delivered ||| Zugestellt
+Miesta (#) ||| Místa (#) ||| Miejsca (#) ||| Places (#) ||| Standorte (#)
+Zobrazené na # z # miest ||| Zobrazeno na # z # míst ||| Wyświetlono w # z # miejsc ||| Displayed at # of # places ||| Angezeigt an # von # Standorten
+Zobrazené na # zo # miest ||| Zobrazeno na # z # míst ||| Wyświetlono w # z # miejsc ||| Displayed at # of # places ||| Angezeigt an # von # Standorten
+Zobrazené na # z # miesta ||| Zobrazeno na # z # místa ||| Wyświetlono w # z # miejsca ||| Displayed at # of # place ||| Angezeigt an # von # Standort
+Nahraté na # z # miest ||| Nahráno na # z # míst ||| Wgrano w # z # miejsc ||| Uploaded to # of # places ||| Hochgeladen auf # von # Standorten
+Nahraté na # zo # miest ||| Nahráno na # z # míst ||| Wgrano w # z # miejsc ||| Uploaded to # of # places ||| Hochgeladen auf # von # Standorten
+Nahraté na # z # miesta ||| Nahráno na # z # místa ||| Wgrano w # z # miejsca ||| Uploaded to # of # place ||| Hochgeladen auf # von # Standort
+Odosiela sa… # z # ||| Odesílá se… # z # ||| Wysyłanie… # z # ||| Sending… # of # ||| Wird gesendet… # von #
+Odosiela sa… # zo # ||| Odesílá se… # z # ||| Wysyłanie… # z # ||| Sending… # of # ||| Wird gesendet… # von #
+Naplánované na {0} ||| Naplánováno na {0} ||| Zaplanowano dla {0} ||| Scheduled for {0} ||| Geplant für {0}
+# offline – čaká na pripojenie ||| # offline – čeká na připojení ||| # offline – czeka na połączenie ||| # offline – waiting for connection ||| # offline – wartet auf Verbindung
+Na offline miesta sa obsah doručí hneď po pripojení zariadenia. ||| Na offline místa se obsah doručí hned po připojení zařízení. ||| Do miejsc offline treść zostanie dostarczona zaraz po połączeniu urządzenia. ||| Offline places receive the content as soon as the device reconnects. ||| Offline-Standorte erhalten den Inhalt, sobald das Gerät wieder verbunden ist.
+Obsah sa na zariadenia pošle v naplánovanom čase. ||| Obsah se na zařízení pošle v naplánovaném čase. ||| Treść zostanie wysłana na urządzenia w zaplanowanym czasie. ||| The content is sent to the devices at the scheduled time. ||| Der Inhalt wird zur geplanten Zeit an die Geräte gesendet.
+Bez pripojenia ||| Bez připojení ||| Brak połączenia ||| No connection ||| Keine Verbindung
+Nič sa neodošle. Rozpísané úpravy ostávajú v telefóne. ||| Nic se neodešle. Rozpracované úpravy zůstávají v telefonu. ||| Nic nie zostanie wysłane. Rozpoczęte zmiany pozostają w telefonie. ||| Nothing will be sent. Unsent changes stay on the phone. ||| Es wird nichts gesendet. Begonnene Änderungen bleiben auf dem Telefon.
+Údaje sú z #. ||| Údaje jsou z #. ||| Dane z godz. #. ||| Data as of #. ||| Daten von # Uhr.
+Ukončiť simuláciu ||| Ukončit simulaci ||| Zakończ symulację ||| End simulation ||| Simulation beenden
+Bez pripojenia. Nič sa neodoslalo – skúste to znova po obnovení signálu. ||| Bez připojení. Nic se neodeslalo – zkuste to znovu po obnovení signálu. ||| Brak połączenia. Nic nie zostało wysłane – spróbuj ponownie po odzyskaniu sygnału. ||| No connection. Nothing was sent – try again when the signal is back. ||| Keine Verbindung. Es wurde nichts gesendet – versuchen Sie es erneut, sobald wieder Empfang besteht.
+Pripojenie je späť. Môžete pokračovať. ||| Připojení je zpět. Můžete pokračovat. ||| Połączenie wróciło. Możesz kontynuować. ||| Connection is back. You can continue. ||| Die Verbindung ist wieder da. Sie können fortfahren.
+Bez pripojenia – nedá sa odoslať ||| Bez připojení – nelze odeslat ||| Brak połączenia – nie można wysłać ||| No connection – cannot send ||| Keine Verbindung – Senden nicht möglich
+Čoskoro expirujú ||| Brzy expirují ||| Wkrótce wygasną ||| Expiring soon ||| Laufen bald ab
+Expiruje o # deň ||| Expiruje za # den ||| Wygasa za # dzień ||| Expires in # day ||| Läuft in # Tag ab
+Expiruje o # dni ||| Expiruje za # dny ||| Wygasa za # dni ||| Expires in # days ||| Läuft in # Tagen ab
+Expiruje o # dní ||| Expiruje za # dní ||| Wygasa za # dni ||| Expires in # days ||| Läuft in # Tagen ab
+Platnosť playlistu skončí o # deň. Potom sa na miestach prestane prehrávať. ||| Platnost playlistu skončí za # den. Potom se na místech přestane přehrávat. ||| Ważność playlisty skończy się za # dzień. Potem przestanie być odtwarzana w miejscach. ||| The playlist expires in # day. After that it stops playing at the places. ||| Die Playlist läuft in # Tag ab. Danach wird sie an den Standorten nicht mehr abgespielt.
+Platnosť playlistu skončí o # dni. Potom sa na miestach prestane prehrávať. ||| Platnost playlistu skončí za # dny. Potom se na místech přestane přehrávat. ||| Ważność playlisty skończy się za # dni. Potem przestanie być odtwarzana w miejscach. ||| The playlist expires in # days. After that it stops playing at the places. ||| Die Playlist läuft in # Tagen ab. Danach wird sie an den Standorten nicht mehr abgespielt.
+Platnosť playlistu skončí o # dní. Potom sa na miestach prestane prehrávať. ||| Platnost playlistu skončí za # dní. Potom se na místech přestane přehrávat. ||| Ważność playlisty skończy się za # dni. Potem przestanie być odtwarzana w miejscach. ||| The playlist expires in # days. After that it stops playing at the places. ||| Die Playlist läuft in # Tagen ab. Danach wird sie an den Standorten nicht mehr abgespielt.
+Po–Ne #–# ||| Po–Ne #–# ||| Pn–Nd #–# ||| Mon–Sun #–# ||| Mo–So #–#
+platnosť do #. #. ||| platnost do #. #. ||| ważna do #.#. ||| valid until #/# ||| gültig bis #.#.
+od #. #. # do #. #. # ||| od #. #. # do #. #. # ||| od #.#. # do #.#. # ||| from #/# # to #/# # ||| von #.#. # bis #.#. #
+do #. #. # ||| do #. #. # ||| do #.#. # ||| until #/# # ||| bis #.#. #
+Vrátiť pôvodný playlist ||| Vrátit původní playlist ||| Przywróć pierwotną playlistę ||| Restore original playlist ||| Ursprüngliche Playlist wiederherstellen
+Miesto zatiaľ nemá zariadenie. Zariadenie sa priraďuje v desktopovej aplikácii. ||| Místo zatím nemá zařízení. Zařízení se přiřazuje v desktopové aplikaci. ||| Miejsce nie ma jeszcze urządzenia. Urządzenie przypisuje się w aplikacji desktopowej. ||| This place has no device yet. Devices are assigned in the desktop app. ||| Der Standort hat noch kein Gerät. Geräte werden in der Desktop-Anwendung zugewiesen.
+Stav zariadenia ||| Stav zařízení ||| Stan urządzenia ||| Device status ||| Gerätestatus
+Skupina ||| Skupina ||| Grupa ||| Group ||| Gruppe
+Zariadenie ||| Zařízení ||| Urządzenie ||| Device ||| Gerät
+Online ||| Online ||| Online ||| Online ||| Online
+Bez skupiny ||| Bez skupiny ||| Bez grupy ||| No group ||| Ohne Gruppe
+Posledný kontakt {0} ||| Poslední kontakt {0} ||| Ostatni kontakt {0} ||| Last contact {0} ||| Letzter Kontakt {0}
+Bez spojenia {0} ||| Bez spojení {0} ||| Bez połączenia {0} ||| No contact {0} ||| Kein Kontakt {0}
+Zariadenie je offline. Zobrazuje naposledy nahratý obsah, zmeny sa doručia po pripojení. ||| Zařízení je offline. Zobrazuje naposledy nahraný obsah, změny se doručí po připojení. ||| Urządzenie jest offline. Wyświetla ostatnio wgraną treść, zmiany zostaną dostarczone po połączeniu. ||| The device is offline. It shows the last uploaded content; changes will be delivered once it reconnects. ||| Das Gerät ist offline. Es zeigt den zuletzt hochgeladenen Inhalt, Änderungen werden nach dem Verbinden zugestellt.
+Na mieste sa teraz nič neprehráva. ||| Na místě se teď nic nepřehrává. ||| W tym miejscu nic nie jest teraz odtwarzane. ||| Nothing is playing at this place right now. ||| An diesem Standort wird derzeit nichts abgespielt.
+Čo príde potom ||| Co přijde potom ||| Co będzie potem ||| What comes next ||| Was danach kommt
+Po skončení dočasného prepnutia sa vráti playlist: ||| Po skončení dočasného přepnutí se vrátí playlist: ||| Po zakończeniu tymczasowego przełączenia wróci playlista: ||| When the temporary switch ends, this playlist returns: ||| Nach Ende der vorübergehenden Umschaltung läuft wieder die Playlist:
+Bez zmeny. Playlist pokračuje podľa plánu. ||| Beze změny. Playlist pokračuje podle plánu. ||| Bez zmian. Playlista jest odtwarzana zgodnie z planem. ||| No change. The playlist continues as scheduled. ||| Keine Änderung. Die Playlist läuft nach Plan weiter.
+Rýchle správy na tomto mieste ||| Rychlé zprávy na tomto místě ||| Szybkie wiadomości w tym miejscu ||| Quick messages at this place ||| Schnellmeldungen an diesem Standort
+Na tomto mieste teraz nie je žiadna rýchla správa. ||| Na tomto místě teď není žádná rychlá zpráva. ||| W tym miejscu nie ma teraz żadnej szybkiej wiadomości. ||| There is no quick message at this place right now. ||| An diesem Standort gibt es derzeit keine Schnellmeldung.
+Poslať správu na toto miesto ||| Poslat zprávu na toto místo ||| Wyślij wiadomość do tego miejsca ||| Send a message to this place ||| Meldung an diesen Standort senden
+Posledné doručenia ||| Poslední doručení ||| Ostatnie dostarczenia ||| Recent deliveries ||| Letzte Zustellungen
+Záznam aktivít ||| Záznam aktivit ||| Dziennik aktywności ||| Activity log ||| Aktivitätsprotokoll
+Kto čo zverejnil, prepol, odoslal alebo schválil ||| Kdo co zveřejnil, přepnul, odeslal nebo schválil ||| Kto co opublikował, przełączył, wysłał lub zatwierdził ||| Who published, switched, sent or approved what ||| Wer was veröffentlicht, umgeschaltet, gesendet oder freigegeben hat
+Kto čo zverejnil, prepol, odoslal alebo schválil. Záznam vidí len Admin a Director. ||| Kdo co zveřejnil, přepnul, odeslal nebo schválil. Záznam vidí jen Admin a Director. ||| Kto co opublikował, przełączył, wysłał lub zatwierdził. Dziennik widzą tylko Admin i Director. ||| Who published, switched, sent or approved what. Only Admin and Director can see the log. ||| Wer was veröffentlicht, umgeschaltet, gesendet oder freigegeben hat. Das Protokoll sehen nur Admin und Director.
+V tomto filtri nie je žiadny záznam. ||| V tomto filtru není žádný záznam. ||| W tym filtrze nie ma żadnego wpisu. ||| No entries in this filter. ||| In diesem Filter gibt es keinen Eintrag.
+Správy ||| Zprávy ||| Wiadomości ||| Messages ||| Meldungen
+Odoslaná rýchla správa ||| Odeslána rychlá zpráva ||| Wysłano szybką wiadomość ||| Quick message sent ||| Schnellmeldung gesendet
+Naplánovaná rýchla správa ||| Naplánována rychlá zpráva ||| Zaplanowano szybką wiadomość ||| Quick message scheduled ||| Schnellmeldung geplant
+Upravená rýchla správa ||| Upravena rychlá zpráva ||| Zmieniono szybką wiadomość ||| Quick message edited ||| Schnellmeldung geändert
+Zrušená rýchla správa ||| Zrušena rychlá zpráva ||| Anulowano szybką wiadomość ||| Quick message cancelled ||| Schnellmeldung abgebrochen
+Zrušená naplánovaná správa ||| Zrušena naplánovaná zpráva ||| Anulowano zaplanowaną wiadomość ||| Scheduled message cancelled ||| Geplante Meldung abgebrochen
+Zverejnený playlist ||| Zveřejněn playlist ||| Opublikowano playlistę ||| Playlist published ||| Playlist veröffentlicht
+Nahratý playlist na zariadenia ||| Playlist nahrán na zařízení ||| Wgrano playlistę na urządzenia ||| Playlist uploaded to devices ||| Playlist auf Geräte hochgeladen
+Predĺžená platnosť playlistu ||| Prodloužena platnost playlistu ||| Przedłużono ważność playlisty ||| Playlist validity extended ||| Gültigkeit der Playlist verlängert
+Prepnutý playlist ||| Přepnut playlist ||| Przełączono playlistę ||| Playlist switched ||| Playlist umgeschaltet
+Vrátený pôvodný playlist ||| Vrácen původní playlist ||| Przywrócono pierwotną playlistę ||| Original playlist restored ||| Ursprüngliche Playlist wiederhergestellt
+Vzaté späť zo schvaľovania ||| Vzato zpět ze schvalování ||| Wycofano z zatwierdzania ||| Withdrawn from approval ||| Aus der Freigabe zurückgezogen
+Schválené zmeny ||| Schváleny změny ||| Zatwierdzono zmiany ||| Changes approved ||| Änderungen freigegeben
+Vrátené na úpravu ||| Vráceno k úpravě ||| Zwrócono do poprawy ||| Returned for changes ||| Zur Überarbeitung zurückgegeben
+Zamietnuté zmeny ||| Zamítnuty změny ||| Odrzucono zmiany ||| Changes rejected ||| Änderungen abgelehnt
+Prototyp ||| Prototyp ||| Prototyp ||| Prototype ||| Prototyp
+Simulovať výpadok pripojenia ||| Simulovat výpadek připojení ||| Symuluj brak połączenia ||| Simulate connection loss ||| Verbindungsausfall simulieren
+Aplikácia sa správa, ako keby telefón stratil signál. ||| Aplikace se chová, jako by telefon ztratil signál. ||| Aplikacja zachowuje się tak, jakby telefon stracił sygnał. ||| The app behaves as if the phone had lost signal. ||| Die App verhält sich, als hätte das Telefon keinen Empfang.
+Upraviť správu ||| Upravit zprávu ||| Edytuj wiadomość ||| Edit message ||| Meldung bearbeiten
+Upraviť správu: {0} ||| Upravit zprávu: {0} ||| Edytuj wiadomość: {0} ||| Edit message: {0} ||| Meldung bearbeiten: {0}
+Správa je práve zobrazená. Po uložení sa na displejoch zmení do pár sekúnd. ||| Zpráva je právě zobrazená. Po uložení se na displejích změní během pár sekund. ||| Wiadomość jest właśnie wyświetlana. Po zapisaniu zmieni się na ekranach w ciągu kilku sekund. ||| The message is on display now. After saving, it changes on the displays within seconds. ||| Die Meldung wird gerade angezeigt. Nach dem Speichern ändert sie sich auf den Displays in wenigen Sekunden.
+Správa je naplánovaná. Zmeny sa použijú pri zobrazení. ||| Zpráva je naplánovaná. Změny se použijí při zobrazení. ||| Wiadomość jest zaplanowana. Zmiany zostaną zastosowane przy wyświetleniu. ||| The message is scheduled. Changes apply when it is displayed. ||| Die Meldung ist geplant. Änderungen gelten bei der Anzeige.
+Skrátiť o 5 minút ||| Zkrátit o 5 minut ||| Skróć o 5 minut ||| Shorten by 5 minutes ||| Um 5 Minuten kürzen
+Predĺžiť o 5 minút ||| Prodloužit o 5 minut ||| Wydłuż o 5 minut ||| Extend by 5 minutes ||| Um 5 Minuten verlängern
+Hodnoty meníte ťuknutím, text správy sa doplní sám. ||| Hodnoty měníte ťuknutím, text zprávy se doplní sám. ||| Wartości zmieniasz dotknięciem, tekst wiadomości uzupełni się sam. ||| Tap to change the values; the message text updates itself. ||| Werte ändern Sie durch Tippen, der Meldungstext passt sich an.
+Uložiť ako šablónu ||| Uložit jako šablonu ||| Zapisz jako szablon ||| Save as template ||| Als Vorlage speichern
+Odstrániť šablónu ||| Odstranit šablonu ||| Usuń szablon ||| Remove template ||| Vorlage entfernen
+Potvrdiť odstránenie šablóny ||| Potvrdit odstranění šablony ||| Potwierdź usunięcie szablonu ||| Confirm removing template ||| Entfernen der Vorlage bestätigen
+Šablóna „{0}“ je uložená. ||| Šablona „{0}“ je uložena. ||| Szablon „{0}” został zapisany. ||| Template “{0}” has been saved. ||| Vorlage „{0}“ wurde gespeichert.
+Šablóna je odstránená. ||| Šablona je odstraněna. ||| Szablon został usunięty. ||| The template has been removed. ||| Die Vorlage wurde entfernt.
+Náhľad na zariadení ||| Náhled na zařízení ||| Podgląd na urządzeniu ||| Preview on device ||| Vorschau auf dem Gerät
+Displej na šírku ||| Displej na šířku ||| Wyświetlacz poziomy ||| Landscape display ||| Display im Querformat
+Displej na výšku ||| Displej na výšku ||| Wyświetlacz pionowy ||| Portrait display ||| Display im Hochformat
+LED tabuľa ||| LED tabule ||| Tablica LED ||| LED display ||| LED-Anzeige
+Na LED tabuli sa poloha nepoužije, správa sa zobrazí cez celú tabuľu. ||| Na LED tabuli se poloha nepoužije, zpráva se zobrazí přes celou tabuli. ||| Na tablicy LED położenie nie ma zastosowania, wiadomość pojawi się na całej tablicy. ||| On LED displays the position is not used; the message fills the whole display. ||| Auf LED-Anzeigen wird die Position nicht verwendet, die Meldung füllt die ganze Anzeige.
+Bez zmeny ||| Beze změny ||| Bez zmian ||| No change ||| Keine Änderung
+Správa ostane zobrazená {0}. ||| Zpráva zůstane zobrazená {0}. ||| Wiadomość pozostanie wyświetlana {0}. ||| The message stays on display {0}. ||| Die Meldung bleibt {0} angezeigt.
+Uložiť zmeny ||| Uložit změny ||| Zapisz zmiany ||| Save changes ||| Änderungen speichern
+Správa je upravená. Na displejoch sa zmení do pár sekúnd. ||| Zpráva je upravena. Na displejích se změní během pár sekund. ||| Wiadomość została zmieniona. Na ekranach zmieni się w ciągu kilku sekund. ||| The message has been edited. It changes on the displays within seconds. ||| Die Meldung wurde geändert. Auf den Displays ändert sie sich in wenigen Sekunden.
+Naplánovaná správa je upravená. ||| Naplánovaná zpráva je upravena. ||| Zaplanowana wiadomość została zmieniona. ||| The scheduled message has been edited. ||| Die geplante Meldung wurde geändert.
+Linka {L} mešká približne {M} minút. Ďakujeme za trpezlivosť. ||| Linka {L} má zpoždění asi {M} minut. Děkujeme za trpělivost. ||| Linia {L} jest opóźniona o około {M} minut. Dziękujemy za cierpliwość. ||| Line {L} is running about {M} minutes late. Thank you for your patience. ||| Linie {L} hat etwa {M} Minuten Verspätung. Vielen Dank für Ihre Geduld.
+Linka {L} je dnes odklonená. Zastávka je dočasne presunutá. ||| Linka {L} je dnes odkloněna. Zastávka je dočasně přesunuta. ||| Linia {L} kursuje dziś objazdem. Przystanek jest tymczasowo przeniesiony. ||| Line {L} is diverted today. The stop has been temporarily moved. ||| Linie {L} wird heute umgeleitet. Die Haltestelle ist vorübergehend verlegt.
+# ===== v49: verzia a automatické načítanie novej verzie =====
+Verzia prototypu ||| Verze prototypu ||| Wersja prototypu ||| Prototype version ||| Prototyp-Version
+Je dostupná nová verzia aplikácie. ||| Je dostupná nová verze aplikace. ||| Dostępna jest nowa wersja aplikacji. ||| A new version of the app is available. ||| Eine neue Version der App ist verfügbar.
+Načítať ||| Načíst ||| Wczytaj ||| Load ||| Laden
+# ===== v50: detail aktivity =====
+Detail aktivity ||| Detail aktivity ||| Szczegóły aktywności ||| Activity details ||| Aktivitätsdetails
+Kto ||| Kdo ||| Kto ||| Who ||| Wer
+Kedy ||| Kdy ||| Kiedy ||| When ||| Wann
+Čo sa zmenilo ||| Co se změnilo ||| Co się zmieniło ||| What changed ||| Was geändert wurde
+Zmeny (#) ||| Změny (#) ||| Zmiany (#) ||| Changes (#) ||| Änderungen (#)
+Komentár ||| Komentář ||| Komentarz ||| Comment ||| Kommentar
+Pôvodný text ||| Původní text ||| Pierwotny tekst ||| Original text ||| Ursprünglicher Text
+Autor zmien ||| Autor změn ||| Autor zmian ||| Author of the changes ||| Autor der Änderungen
+Vrátený playlist ||| Vrácený playlist ||| Przywrócona playlista ||| Restored playlist ||| Wiederhergestellte Playlist
+Dočasný playlist ||| Dočasný playlist ||| Tymczasowa playlista ||| Temporary playlist ||| Vorübergehende Playlist
+Platnosť ||| Platnost ||| Ważność ||| Validity ||| Gültigkeit
+do #. #. ||| do #. #. ||| do #.#. ||| until #/# ||| bis #.#.
+Otvoriť playlist ||| Otevřít playlist ||| Otwórz playlistę ||| Open playlist ||| Playlist öffnen
+Otvoriť miesto ||| Otevřít místo ||| Otwórz miejsce ||| Open place ||| Standort öffnen
+Kto čo zverejnil, prepol, odoslal alebo schválil. Ťuknutím na záznam zobrazíte detail. Záznam vidí len Admin a Director. ||| Kdo co zveřejnil, přepnul, odeslal nebo schválil. Ťuknutím na záznam zobrazíte detail. Záznam vidí jen Admin a Director. ||| Kto co opublikował, przełączył, wysłał lub zatwierdził. Dotknij wpisu, aby zobaczyć szczegóły. Dziennik widzą tylko Admin i Director. ||| Who published, switched, sent or approved what. Tap an entry to see details. Only Admin and Director can see the log. ||| Wer was veröffentlicht, umgeschaltet, gesendet oder freigegeben hat. Tippen Sie auf einen Eintrag, um Details zu sehen. Das Protokoll sehen nur Admin und Director.
+# ===== v51: stav playlistu na mieste – vysvetlenie a nahratie znova =====
+Platnosť playlistu skončila. ||| Platnost playlistu skončila. ||| Ważność playlisty wygasła. ||| The playlist has expired. ||| Die Playlist ist abgelaufen.
+Predĺžte ju v playliste alebo prepnite iný playlist. ||| Prodlužte ji v playlistu nebo přepněte jiný playlist. ||| Przedłuż ją w playliście lub przełącz inną playlistę. ||| Extend it in the playlist or switch to another playlist. ||| Verlängern Sie sie in der Playlist oder schalten Sie auf eine andere Playlist um.
+Na tomto mieste sa playlistu skončila platnosť. ||| Na tomto místě playlistu skončila platnost. ||| W tym miejscu ważność playlisty wygasła. ||| The playlist has expired at this place. ||| An diesem Standort ist die Playlist abgelaufen.
+Nahrajte ho znova alebo prepnite iný playlist. ||| Nahrajte ho znovu nebo přepněte jiný playlist. ||| Wgraj ją ponownie lub przełącz inną playlistę. ||| Upload it again or switch to another playlist. ||| Laden Sie sie erneut hoch oder schalten Sie auf eine andere Playlist um.
+Playlist ešte nie je nahratý na zariadenia. ||| Playlist ještě není nahrán na zařízení. ||| Playlista nie została jeszcze wgrana na urządzenia. ||| The playlist has not been uploaded to the devices yet. ||| Die Playlist wurde noch nicht auf die Geräte hochgeladen.
+Nahrajte ho v playliste. ||| Nahrajte ho v playlistu. ||| Wgraj ją w playliście. ||| Upload it from the playlist. ||| Laden Sie sie in der Playlist hoch.
+Playlist na tomto mieste ešte nie je nahratý. ||| Playlist na tomto místě ještě není nahrán. ||| Playlista nie została jeszcze wgrana w tym miejscu. ||| The playlist has not been uploaded to this place yet. ||| Die Playlist wurde an diesem Standort noch nicht hochgeladen.
+Nahrajte ho znova. ||| Nahrajte ho znovu. ||| Wgraj ją ponownie. ||| Upload it again. ||| Laden Sie sie erneut hoch.
+Nahrať na toto miesto ||| Nahrát na toto místo ||| Wgraj w tym miejscu ||| Upload to this place ||| An diesen Standort hochladen
+# ===== v52: mapa miest, poloha miesta =====
+Zoznam ||| Seznam ||| Lista ||| List ||| Liste
+Zobrazenie miest ||| Zobrazení míst ||| Widok miejsc ||| Places view ||| Standortansicht
+Mapa miest ||| Mapa míst ||| Mapa miejsc ||| Map of places ||| Standortkarte
+Priblížiť ||| Přiblížit ||| Przybliż ||| Zoom in ||| Vergrößern
+priblížiť ||| přiblížit ||| przybliż ||| zoom in ||| vergrößern
+Oddialiť ||| Oddálit ||| Oddal ||| Zoom out ||| Verkleinern
+Celé mesto ||| Celé město ||| Całe miasto ||| Whole city ||| Ganze Stadt
+Hlásenie ||| Hlášení ||| Zgłoszenie ||| Alert ||| Meldung
+Ukážková mapa ||| Ukázková mapa ||| Mapa przykładowa ||| Sample map ||| Beispielkarte
+Žiadne miesto nezodpovedá filtru. ||| Žádné místo neodpovídá filtru. ||| Żadne miejsce nie pasuje do filtra. ||| No place matches the filter. ||| Kein Standort entspricht dem Filter.
+Detail miesta ||| Detail místa ||| Szczegóły miejsca ||| Place details ||| Standortdetails
+Poloha ||| Poloha ||| Położenie ||| Location ||| Lage
+Zobraziť na mape ||| Zobrazit na mapě ||| Pokaż na mapie ||| Show on map ||| Auf Karte anzeigen
+Zobraziť na mape: {0} ||| Zobrazit na mapě: {0} ||| Pokaż na mapie: {0} ||| Show on map: {0} ||| Auf Karte anzeigen: {0}
+Posledná poloha vozidla ||| Poslední poloha vozidla ||| Ostatnie położenie pojazdu ||| Last vehicle position ||| Letzte Fahrzeugposition
+# ===== v53: AI asistent – prílohy z telefónu, + a nový chat =====
+Nový chat ||| Nový chat ||| Nowy czat ||| New chat ||| Neuer Chat
+Pridať do chatu ||| Přidat do chatu ||| Dodaj do czatu ||| Add to chat ||| Zum Chat hinzufügen
+Pridať fotku alebo súbor ||| Přidat fotku nebo soubor ||| Dodaj zdjęcie lub plik ||| Add a photo or file ||| Foto oder Datei hinzufügen
+Fotky a videá ||| Fotky a videa ||| Zdjęcia i filmy ||| Photos and videos ||| Fotos und Videos
+Z fotiek v telefóne ||| Z fotek v telefonu ||| Ze zdjęć w telefonie ||| From the photos on your phone ||| Aus den Fotos auf dem Telefon
+Súbory ||| Soubory ||| Pliki ||| Files ||| Dateien
+Dokument, zvuk alebo iný súbor z telefónu ||| Dokument, zvuk nebo jiný soubor z telefonu ||| Dokument, dźwięk lub inny plik z telefonu ||| A document, sound or other file from your phone ||| Ein Dokument, Ton oder eine andere Datei vom Telefon
+Priložených je už 10 súborov. ||| Přiloženo je už 10 souborů. ||| Załączono już 10 plików. ||| 10 files are already attached. ||| Es sind bereits 10 Dateien angehängt.
+Prototyp: súbory ostávajú len v tomto prehliadači, nikam sa neodosielajú. ||| Prototyp: soubory zůstávají jen v tomto prohlížeči, nikam se neodesílají. ||| Prototyp: pliki zostają tylko w tej przeglądarce, nigdzie nie są wysyłane. ||| Prototype: files stay in this browser only and are not sent anywhere. ||| Prototyp: Die Dateien bleiben nur in diesem Browser und werden nirgends gesendet.
+Napíšte otázku ||| Napište otázku ||| Napisz pytanie ||| Type a question ||| Frage eingeben
+Prílohy ||| Přílohy ||| Załączniki ||| Attachments ||| Anhänge
+Odstrániť prílohu: {0} ||| Odebrat přílohu: {0} ||| Usuń załącznik: {0} ||| Remove attachment: {0} ||| Anhang entfernen: {0}
+Dokument ||| Dokument ||| Dokument ||| Document ||| Dokument
+Nahraj do galérie ||| Nahraj do galerie ||| Wgraj do galerii ||| Upload to the gallery ||| In die Galerie hochladen
+Pridaj do playlistu ||| Přidej do playlistu ||| Dodaj do playlisty ||| Add to a playlist ||| Zu einer Playlist hinzufügen
+Otvoriť galériu ||| Otevřít galerii ||| Otwórz galerię ||| Open the gallery ||| Galerie öffnen
+Napísať správu ||| Napsat zprávu ||| Napisz wiadomość ||| Write a message ||| Meldung schreiben
+Čo mám s prílohou urobiť? ||| Co mám s přílohou udělat? ||| Co mam zrobić z załącznikiem? ||| What should I do with the attachment? ||| Was soll ich mit dem Anhang machen?
+Čo mám s prílohami urobiť? ||| Co mám s přílohami udělat? ||| Co mam zrobić z załącznikami? ||| What should I do with the attachments? ||| Was soll ich mit den Anhängen machen?
+Súbor som dostal. ||| Soubor jsem dostal. ||| Otrzymałem plik. ||| I received the file. ||| Ich habe die Datei erhalten.
+Súbory som dostal. ||| Soubory jsem dostal. ||| Otrzymałem pliki. ||| I received the files. ||| Ich habe die Dateien erhalten.
+Obsah dokumentov prototyp nečíta. V aplikácii z nich AI navrhne text rýchlej správy. ||| Obsah dokumentů prototyp nečte. V aplikaci z nich AI navrhne text rychlé zprávy. ||| Prototyp nie czyta treści dokumentów. W aplikacji AI zaproponuje na ich podstawie tekst szybkiej wiadomości. ||| The prototype does not read documents. In the app, the AI will draft a quick message from them. ||| Der Prototyp liest keine Dokumente. In der App schlägt die KI daraus den Text einer Schnellmeldung vor.
+Galéria prijíma obrázky, videá a zvuky. Obsah dokumentov prototyp nečíta. ||| Galerie přijímá obrázky, videa a zvuky. Obsah dokumentů prototyp nečte. ||| Galeria przyjmuje obrazy, filmy i dźwięki. Prototyp nie czyta treści dokumentów. ||| The gallery accepts images, videos and sounds. The prototype does not read documents. ||| Die Galerie nimmt Bilder, Videos und Töne an. Der Prototyp liest keine Dokumente.
+Galéria prijíma obrázky, videá a zvuky. Dokumenty do nej nenahrám. ||| Galerie přijímá obrázky, videa a zvuky. Dokumenty do ní nenahraji. ||| Galeria przyjmuje obrazy, filmy i dźwięki. Dokumentów do niej nie wgram. ||| The gallery accepts images, videos and sounds. I will not upload documents to it. ||| Die Galerie nimmt Bilder, Videos und Töne an. Dokumente lade ich nicht hoch.
+Tieto súbory už sú v galérii. ||| Tyto soubory už jsou v galerii. ||| Te pliki są już w galerii. ||| These files are already in the gallery. ||| Diese Dateien sind bereits in der Galerie.
+Nahral som do galérie, priečinok Z telefónu: ||| Nahrál jsem do galerie, složka Z telefonu: ||| Wgrałem do galerii, folder Z telefonu: ||| Uploaded to the gallery, folder From phone: ||| In die Galerie hochgeladen, Ordner Vom Telefon:
+Dokumenty galéria neprijíma, tie som vynechal. ||| Dokumenty galerie nepřijímá, ty jsem vynechal. ||| Galeria nie przyjmuje dokumentów, pominąłem je. ||| The gallery does not accept documents, so I skipped them. ||| Die Galerie nimmt keine Dokumente an, diese habe ich ausgelassen.
+Do playlistu sa dajú pridať len fotky a videá. ||| Do playlistu lze přidat jen fotky a videa. ||| Do playlisty można dodać tylko zdjęcia i filmy. ||| Only photos and videos can be added to a playlist. ||| Zu einer Playlist lassen sich nur Fotos und Videos hinzufügen.
+Nemáte playlist pre zariadenie, ktoré prehráva video. ||| Nemáte playlist pro zařízení, které přehrává video. ||| Nie masz playlisty dla urządzenia, które odtwarza wideo. ||| You have no playlist for a device that plays video. ||| Sie haben keine Playlist für ein Gerät, das Video abspielt.
+Nemáte playlist pre displej, do ktorého by sa dala pridať fotka. ||| Nemáte playlist pro displej, do kterého by šlo přidat fotku. ||| Nie masz playlisty dla wyświetlacza, do której można dodać zdjęcie. ||| You have no display playlist that a photo can be added to. ||| Sie haben keine Display-Playlist, zu der sich ein Foto hinzufügen lässt.
+Do ktorého playlistu? Snímky pridám na koniec. ||| Do kterého playlistu? Snímky přidám na konec. ||| Do której playlisty? Slajdy dodam na koniec. ||| Which playlist? I will add the slides at the end. ||| In welche Playlist? Ich füge die Folien am Ende hinzu.
+Do playlistu pridám len fotky a videá. ||| Do playlistu přidám jen fotky a videa. ||| Do playlisty dodam tylko zdjęcia i filmy. ||| I will add only photos and videos to the playlist. ||| Zur Playlist füge ich nur Fotos und Videos hinzu.
+Pridané do playlistu: ||| Přidáno do playlistu: ||| Dodano do playlisty: ||| Added to the playlist: ||| Zur Playlist hinzugefügt:
+Snímky sú na konci playlistu. Playlist ešte treba zverejniť. ||| Snímky jsou na konci playlistu. Playlist je ještě potřeba zveřejnit. ||| Slajdy są na końcu playlisty. Playlistę trzeba jeszcze opublikować. ||| The slides are at the end of the playlist. The playlist still needs to be published. ||| Die Folien sind am Ende der Playlist. Die Playlist muss noch veröffentlicht werden.
+Snímky sú na konci playlistu. Playlist ešte treba odoslať na schválenie. ||| Snímky jsou na konci playlistu. Playlist je ještě potřeba odeslat ke schválení. ||| Slajdy są na końcu playlisty. Playlistę trzeba jeszcze wysłać do zatwierdzenia. ||| The slides are at the end of the playlist. The playlist still needs to be sent for approval. ||| Die Folien sind am Ende der Playlist. Die Playlist muss noch zur Freigabe gesendet werden.
+Pridať do playlistu: {0} ||| Přidat do playlistu: {0} ||| Dodaj do playlisty: {0} ||| Add to playlist: {0} ||| Zur Playlist hinzufügen: {0}
+Súbor „{0}“ je väčší ako 100 MB. ||| Soubor „{0}“ je větší než 100 MB. ||| Plik „{0}” jest większy niż 100 MB. ||| The file “{0}” is larger than 100 MB. ||| Die Datei „{0}“ ist größer als 100 MB.
+Naraz sa dá priložiť najviac 10 súborov. ||| Najednou lze přiložit nejvýše 10 souborů. ||| Naraz można załączyć najwyżej 10 plików. ||| You can attach up to 10 files at once. ||| Es lassen sich höchstens 10 Dateien gleichzeitig anhängen.
+# ===== Info4: prepínanie verzií =====
+Verzia aplikácie ||| Verze aplikace ||| Wersja aplikacji ||| App version ||| App-Version
+Verzia aplikácie, vzhľad, upozornenia, AI asistent a úložisko ||| Verze aplikace, vzhled, upozornění, AI asistent a úložiště ||| Wersja aplikacji, wygląd, powiadomienia, asystent AI i pamięć ||| App version, appearance, notifications, AI assistant and storage ||| App-Version, Aussehen, Benachrichtigungen, KI-Assistent und Speicher
+Info4 obsahuje pôvodnú mobilnú aplikáciu a Info3 (s dátami a rolami desktopu). Medzi verziami sa údaje nezdieľajú, zdieľa sa len vzhľad. ||| Info4 obsahuje původní mobilní aplikaci a Info3 (s daty a rolemi desktopu). Mezi verzemi se údaje nesdílejí, sdílí se jen vzhled. ||| Info4 zawiera pierwotną aplikację mobilną i Info3 (z danymi i rolami wersji desktopowej). Dane nie są współdzielone między wersjami, wspólny jest tylko wygląd. ||| Info4 contains the original mobile app and Info3 (with desktop data and roles). Data is not shared between the versions, only the appearance is. ||| Info4 enthält die ursprüngliche mobile App und Info3 (mit Daten und Rollen der Desktop-Version). Daten werden zwischen den Versionen nicht geteilt, nur das Aussehen.
+Pôvodná ||| Původní ||| Pierwotna ||| Original ||| Original

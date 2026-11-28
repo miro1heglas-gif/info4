@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="wz-build" content="20261128-0120">
+<meta name="theme-color" content="#000000">
+<meta name="application-name" content="Info4">
+<meta name="apple-mobile-web-app-title" content="Info4">
+<link rel="icon" href="app/ikony/ikona.svg" type="image/svg+xml">
+<link rel="icon" href="app/ikony/ikona-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="app/ikony/apple-touch-icon.png">
+<link rel="manifest" href="app/manifest.json">
+<title>Info4 – mobilná aplikácia Info Designer</title>
+<script>
+  /* v telefóne sa hneď otvorí aplikácia (na počítači a tablete ostáva táto úvodná stránka s ukážkou v rámčeku telefónu); #nahlad to vypne */
+  (function () { try { var s = Math.min(screen.width, screen.height); if (s < 600 && !/nahlad/.test(location.hash)) location.replace('app/'); } catch (e) { } })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap">
+<style>
+:root { --bg: #F3F3F3; --panel: #fff; --ink: #1A2020; --ink2: #4E4E4E; --ink3: #686868; --line: #DCE3E3; --teal: #009999; --tealf: #008080; --tealh: #006666; --tealt: #D5EEE8; --coal: #231F20; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.45 'Source Sans 3', 'Segoe UI', Arial, sans-serif; }
+.top { background: #000; color: #fff; position: relative; }
+.top::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--teal); }
+.top .in { max-width: 1180px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; gap: 14px; }
+.top img { width: 48px; height: 48px; }
+.top h1 { margin: 0; font-size: 24px; font-weight: 800; line-height: 1.1; }
+.top p { margin: 2px 0 0; color: #B9C6C6; font-size: 14px; }
+.top .go { margin-left: auto; background: var(--tealf); color: #fff; text-decoration: none; font-weight: 700; padding: 10px 16px; border-radius: 10px; white-space: nowrap; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 48px; display: grid; grid-template-columns: 438px 1fr; gap: 40px; align-items: start; }
+.phone { position: sticky; top: 20px; width: 414px; height: 868px; padding: 12px; border-radius: 44px; background: #121616; box-shadow: 0 18px 40px rgba(0,0,0,.25); }
+.phone iframe { width: 390px; height: 844px; border: 0; border-radius: 32px; background: #fff; display: block; }
+.bar { display: flex; justify-content: space-between; align-items: center; margin: 12px 4px 0; font-size: 14px; color: var(--ink3); width: 414px; }
+.bar a { color: var(--tealf); font-weight: 700; text-decoration: none; }
+h2 { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tealh); margin: 26px 0 8px; }
+h2:first-child { margin-top: 0; }
+.card { background: var(--panel); border-radius: 12px; box-shadow: 0 1px 3px rgba(35,31,32,.14), 0 1px 2px rgba(35,31,32,.08); padding: 16px 18px; }
+.card p { margin: 0 0 8px; } .card p:last-child { margin-bottom: 0; }
+.modes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.modes .card { border-top: 3px solid var(--teal); }
+.modes h3 { margin: 0 0 6px; font-size: 17px; }
+ul { margin: 0; padding-left: 20px; color: var(--ink2); }
+li + li { margin-top: 3px; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+td, th { text-align: left; padding: 8px 10px; border-bottom: 1px solid #EDF0F0; vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink3); }
+td b { font-weight: 700; }
+.muted { color: var(--ink3); font-size: 14px; }
+code { background: #E8EEEE; padding: 1px 5px; border-radius: 5px; font-size: 14px; }
+@media (max-width: 960px) { .wrap { grid-template-columns: 1fr; } .phone, .bar { margin-left: auto; margin-right: auto; position: static; } .modes { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><img src="app/ikony/ikona.svg" alt=""><div><h1>Info4</h1><p>Mobilná aplikácia Info Designer · Wertyz · pôvodná aplikácia a Info3 s prepínaním</p></div><a class="go" href="app/">Otvoriť aplikáciu</a></div></header>
+<main class="wrap">
+  <div>
+    <div class="phone"><iframe id="ph" src="app/" title="Info4 v telefóne"></iframe></div>
+    <div class="bar"><span>Telefón 390 × 844 px · <a href="#" data-app="povodna">Pôvodná</a> · <a href="#" data-app="info3">Info3</a></span><a href="app/" target="_blank" rel="noopener">Na celú obrazovku ↗</a></div>
+  </div>
+  <div>
+    <h2>Čo je Info4</h2>
+    <div class="card"><p>Info4 je mobilná aplikácia modulu Info Designer platformy Wertyz, v ktorej sú dve verzie: <b>pôvodná mobilná aplikácia</b> (verzia 55) a <b>Info3</b>. Používateľ si verziu vyberie pri prvom spustení a kedykoľvek ju prepne v nastaveniach.</p><p>Slúži na porovnanie: rovnaké úlohy sa dajú vyskúšať v pôvodnej aplikácii aj v Info3 a rozhodnúť, ktoré ovládanie je lepšie.</p><p class="muted">Ide o prototyp: údaje sú ukážkové a držia sa len v prehliadači, po obnovení stránky sa vrátia na začiatok. Odoslanie na zariadenia aj stav doručenia sú simulované.</p></div>
+
+    <h2>Dve verzie</h2>
+    <div class="modes">
+      <div class="card"><h3>Pôvodná</h3><p class="muted">Pôvodná mobilná aplikácia, verzia 55, bez zmeny</p><ul><li>Spodná lišta: Domov, Playlisty, Miesta, AI asistent, Viac</li><li>Vlastné ukážkové údaje (DP Riečany) a účty Admin, Director, Worker, Partner</li><li>Úprava sekcií snímky ťuknutím, mapa vymysleného mesta</li><li>Päť jazykov: slovenčina, čeština, poľština, angličtina, nemčina</li></ul></div>
+      <div class="card"><h3>Info3</h3><p class="muted">Kompromis s desktopom Info Designer B</p><ul><li>Spodná lišta: Domov, Playlisty, Miesta, Viac; AI v hlavičke každej obrazovky</li><li>Dáta, roly a oprávnenia desktopu (5 rolí + partner), mapa Slovenska</li><li>Prepnutie playlistu na čas, stav doručenia, záznam aktivít</li><li>Telefón na prevádzku, tvorba obsahu v počítači</li></ul></div>
+    </div>
+
+    <h2>Prepínanie</h2>
+    <div class="card"><ul><li><b>Prvé spustenie:</b> aplikácia sa opýta, ktorú verziu chcete používať.</li><li><b>Potom:</b> v oboch verziách <b>Viac › Nastavenia › Verzia aplikácie</b> (Pôvodná / Info3). V Info3 aj cez hľadanie „Prepnúť na pôvodnú aplikáciu“.</li><li><b>Pamäť:</b> aplikácia si voľbu zapamätá a nabudúce otvorí rovnakú verziu.</li><li><b>Údaje:</b> medzi verziami sa nezdieľajú (každá má svoje ukážkové údaje a účty), zdieľa sa len vzhľad – svetlý, tmavý alebo podľa telefónu.</li><li><b>Priama adresa:</b> <code>app/#povodna</code> alebo <code>app/#info3</code> otvorí danú verziu.</li></ul></div>
+
+    <h2>Ukážkové účty</h2>
+    <div class="card" style="padding:6px 8px"><table><thead><tr><th>Verzia</th><th>Účty (Viac › Prepnúť účet)</th></tr></thead><tbody>
+      <tr><td><b>Pôvodná</b></td><td>Admin a Director zverejňujú a schvaľujú · Worker zverejňuje na pridelených miestach a píše rýchle správy · Partner upravuje svoj playlist a svoje sekcie, zmeny posiela na schválenie</td></tr>
+      <tr><td><b>Info3</b></td><td>Administrátor · Moderátor · Editor (14 miest) · Dispečer (6 miest) · Pozorovateľ (3 miesta) · Partner Mesto Riečany – roly a oprávnenia ako v desktope</td></tr>
+    </tbody></table></div>
+
+    <h2>Do telefónu</h2>
+    <div class="card"><p>Otvorte adresu tejto stránky v telefóne – sama sa prepne do aplikácie. Ikonu na plochu pridáte takto:</p><ul><li><b>Android</b> (Chrome, Edge, Samsung Internet): ponuka ⋮ › Pridať na plochu alebo Inštalovať aplikáciu.</li><li><b>iPhone</b> (Safari): Zdieľať › Pridať na plochu.</li></ul><p class="muted" style="margin-top:8px">Aplikácia si pri otvorení sama skontroluje, či je na serveri novšia verzia, a načíta ju.</p></div>
+
+    <h2>Verzia</h2>
+    <div class="card"><p>Info4 <span id="ver">1 · 28. 11. 2026 01:20</span></p><p class="muted">Pôvodná aplikácia verzia 55 (26. 11. 2026) · Info3 nad desktopom Info Designer B v53. Zdrojové súbory sú v priečinku <code>zdroje/</code>, zostavenie <code>python3 zdroje/build.py</code>.</p></div>
+  </div>
+</main>
+<script>
+  /* odkazy pod telefónom prepnú verziu v rámčeku */
+  [].forEach.call(document.querySelectorAll('[data-app]'), function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var f = document.getElementById('ph'); try { f.contentWindow.location.hash = a.getAttribute('data-app'); } catch (x) { f.src = 'app/#' + a.getAttribute('data-app'); } }); });
+</script>
+</body>
+</html>
