@@ -1,7 +1,7 @@
 {
   "name": "Info4",
   "short_name": "Info4",
-  "description": "Info4 – mobilná aplikácia Info Designer (Wertyz): pôvodná mobilná aplikácia a Info3 s prepínaním v nastaveniach.",
+  "description": "Info4 – mobilná aplikácia Info Designer (Wertyz): pôvodná mobilná aplikácia, Info2 a Info3 s prepínaním režimu v nastaveniach.",
   "lang": "sk",
   "start_url": "./",
   "scope": "./",

@@ -18,6 +18,11 @@
 <title>Info Designer – mobilná aplikácia</title>
 <script>
 window.WZ_I4 = true;
+window.WZ_MODES = [["povodna", "Pôvodná", "Pôvodná mobilná aplikácia, verzia 55"], ["info2-jednoduchy", "Info2 · jednoduchý", "Dáta desktopu, rýchle úkony v teréne"], ["info2-uplny", "Info2 · úplný", "Dáta desktopu, všetko ako v počítači"], ["info3", "Info3", "Prevádzka v telefóne, tvorba v počítači"]];
+window.WZ_NOTE = function (v) {
+  try { localStorage.setItem('wz_info4_app', v); } catch (e) { }
+  if (window.parent && window.parent !== window) { try { window.parent.postMessage({ wzApp: v, here: true }, '*'); } catch (e) { } }
+};
 window.WZ_SWITCH = function (v) {
   try { localStorage.setItem('wz_info4_app', v); } catch (e) { }
   if (window.parent && window.parent !== window) { try { window.parent.postMessage({ wzApp: v }, '*'); return; } catch (e) { } }
@@ -847,12 +852,12 @@ textarea.inp{height:auto;padding:12px 14px;resize:none;line-height:1.35}
 
     <sc-if value="{{ s_set }}" hint-placeholder-val="{{ false }}">
       <div class="sc">
+        <div class="h2">Režim aplikácie</div>
+        <div class="list" role="radiogroup" aria-label="Režim aplikácie"><sc-for list="{{ appOpts }}" as="t" hint-placeholder-count="4"><button class="row" role="radio" aria-checked="{{ t.on }}" onClick="{{ t.pick }}"><span style="flex: 1; min-width: 0"><span class="nm">{{ t.label }}</span><span class="mut sm" style="display: block">{{ t.sub }}</span></span><sc-if value="{{ t.on }}" hint-placeholder-val="{{ false }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; color: var(--act)"><path d="{{ ic.tick }}"></path></svg></sc-if></button></sc-for></div>
+        <div class="mut sm">Info4 obsahuje pôvodnú mobilnú aplikáciu, Info2 a Info3. Medzi nimi sa údaje nezdieľajú, zdieľa sa len vzhľad.</div>
         <div class="h2">Vzhľad</div>
         <div class="seg" role="group" aria-label="Vzhľad"><sc-for list="{{ themeOpts }}" as="t" hint-placeholder-count="3"><button aria-pressed="{{ t.on }}" onClick="{{ t.pick }}">{{ t.label }}</button></sc-for></div>
         <sc-if value="{{ fdSet }}" hint-placeholder-val="{{ false }}"><div class="note" role="note"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="{{ ic.info }}"></path></svg><span>Samsung Internet prefarbuje stránky vlastným tmavým režimom, preto sa zvolený vzhľad nemusí prejaviť. Vypnite ho v prehliadači: ⋮ › Nastavenia › Zobrazenie webových stránok a posúvanie › Tmavý režim › vynútený tmavý režim pre webový obsah. V starších verziách zapnite ⋮ › Nastavenia › Užitočné funkcie › Labs › Tmavý režim webovej stránky.</span></div></sc-if>
-        <div class="h2">Verzia aplikácie</div>
-        <div class="seg" role="group" aria-label="Verzia aplikácie"><sc-for list="{{ appOpts }}" as="t" hint-placeholder-count="2"><button aria-pressed="{{ t.on }}" onClick="{{ t.pick }}">{{ t.label }}</button></sc-for></div>
-        <div class="mut sm">Info4 obsahuje pôvodnú mobilnú aplikáciu a Info3 (s dátami a rolami desktopu). Medzi verziami sa údaje nezdieľajú, zdieľa sa len vzhľad.</div>
         <div class="h2">Upozornenia v telefóne</div>
         <div class="list"><sc-for list="{{ notifRows }}" as="x" hint-placeholder-count="5">
           <div class="row"><span style="flex: 1; min-width: 0"><span class="nm">{{ x.title }}</span><span class="mut sm" style="display: block">{{ x.sub }}</span></span><button class="sw" role="switch" aria-checked="{{ x.on }}" aria-label="{{ x.title }}" onClick="{{ x.toggle }}"></button></div>
@@ -2115,7 +2120,7 @@ class Component extends DCLogic {
       : ACC.partner ? [{ d: IC.check, title: 'Odoslané na schválenie', sub: myPend ? myPend + ' ' + plural(myPend, ['playlist čaká', 'playlisty čakajú', 'playlistov čaká']) + ' na schválenie' : 'Nič nečaká na schválenie', hasBadge: false, badge: '', open: () => nav('apv', { apvTab: 'pending' }) }] : []).concat([
       { d: IC.image, title: 'Galéria', sub: 'Obrázky, videá a zvuky, nahratie nových súborov', hasBadge: false, badge: '', open: () => nav('gal') },
     ]).concat(canHist ? [{ d: IC.msg, title: 'História správ', sub: 'Skončené a zrušené rýchle správy, poslať znova', hasBadge: false, badge: '', open: () => nav('hist') }, { d: IC.clock, title: 'Záznam aktivít', sub: 'Kto čo zverejnil, prepol, odoslal alebo schválil', hasBadge: false, badge: '', open: () => nav('act', { actF: 'all' }) }] : []).concat([
-      { d: IC.gear, title: 'Nastavenia', sub: 'Verzia aplikácie, vzhľad, upozornenia, AI asistent a úložisko', hasBadge: false, badge: '', open: () => nav('set') },
+      { d: IC.gear, title: 'Nastavenia', sub: 'Režim aplikácie, vzhľad, upozornenia, AI asistent a úložisko', hasBadge: false, badge: '', open: () => nav('set') },
       { d: IC.globe, title: 'Jazyk: ' + (WL ? WL.name() : 'Slovenčina'), sub: 'Jazyk aplikácie', hasBadge: false, badge: '', open: () => set({ sheet: 'lang' }) }
     ]);
     const pvDev = pvPl.dev;
@@ -2355,7 +2360,7 @@ class Component extends DCLogic {
       ic: IC, meName: ACC.name, meIni: ACC.ini, meRole: ACC.role + ' · ' + (ACC.partner ? 'zmluvný partner DP Riečany' : ME.org), homeHi: ACC.first ? 'Dobrý deň, ' + ACC.first : 'Dobrý deň', canSwPl: ACC.pub && pl.st !== 'expirovany' && pl.slides.length > 0,
       themeAttr: s.theme === 'dark' || s.theme === 'auto' ? s.theme : 'light',
       fdHome: s.fdark && !s.fdOk, fdSet: s.fdark || s.samsung, fdHide: () => { set({ fdOk: true }); try { localStorage.setItem('wz_m_fdark_ok', '1'); } catch (e) {} },
-      appOpts: [['povodna', 'Pôvodná'], ['info3', 'Info3']].map((t) => ({ label: t[1], on: t[0] === 'povodna', pick: () => { if (t[0] !== 'povodna' && window.WZ_SWITCH) window.WZ_SWITCH(t[0]); } })),
+      appOpts: (window.WZ_MODES || [['povodna', 'Pôvodná', '']]).map((t) => ({ label: t[1], sub: t[2], on: t[0] === 'povodna', pick: () => { if (t[0] !== 'povodna' && window.WZ_SWITCH) window.WZ_SWITCH(t[0]); } })),
       themeOpts: [['light', 'Svetlý'], ['dark', 'Tmavý'], ['auto', 'Podľa telefónu']].map((t) => ({ label: t[1], on: s.theme === t[0], pick: () => { set({ theme: t[0] }); try { localStorage.setItem('wz_m_theme', t[0]); } catch (e) {} } })), homeDate: ((d) => DOWN[d.getDay()] + ' ' + d.getDate() + '. ' + MONG[d.getMonth()])(new Date()) + ' · DP Riečany',
       hdS: 'background:' + (dark ? 'var(--hddk)' : 'var(--sf)') + ';color:' + (dark ? '#fff' : 'var(--tx)') + ';' + (dark ? '' : 'border-bottom:1px solid var(--ln)'),
       subS: 'color:' + (dark ? '#B4C6C6' : 'var(--mut)'),

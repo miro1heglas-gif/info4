@@ -29,7 +29,7 @@
     sheet: null, cfm: null, search: false, ai: [], apv: [], pend: null, off: false, notif: { apv: true, msg: true, deliv: true }
   });
   window.M = M; window.MSCR = SCR; M.reg = reg; M.TABS = TABS;
-  M.I4 = !!window.WZ_I4; /* Info4: Info3 vedľa pôvodnej mobilnej aplikácie, prepínač vo Viac › Nastavenia */
+  M.I4 = !!window.WZ_I4; /* Info4: Info3 vedľa pôvodnej mobilnej aplikácie, prepínač vo Viac › Nastavenia › Režim aplikácie */
   M.switchApp = (v) => { if (v !== 'info3' && window.WZ_SWITCH) window.WZ_SWITCH(v); };
   M.APP = window.WZ_APP || 'Info3'; M.VERS = window.WZ_VER || 'I3'; M.BUILD = window.WZ_BUILD || '';
   /* Režim aplikácie: 'simple' = Jednoduchý (rozsah pôvodnej mobilnej aplikácie), 'full' = Úplný (všetko ako desktop). Oprávnenia vždy určuje rola, režim len skrýva. */

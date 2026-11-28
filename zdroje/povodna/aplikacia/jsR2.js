@@ -344,7 +344,7 @@
       : ACC.partner ? [{ d: IC.check, title: 'Odoslané na schválenie', sub: myPend ? myPend + ' ' + plural(myPend, ['playlist čaká', 'playlisty čakajú', 'playlistov čaká']) + ' na schválenie' : 'Nič nečaká na schválenie', hasBadge: false, badge: '', open: () => nav('apv', { apvTab: 'pending' }) }] : []).concat([
       { d: IC.image, title: 'Galéria', sub: 'Obrázky, videá a zvuky, nahratie nových súborov', hasBadge: false, badge: '', open: () => nav('gal') },
     ]).concat(canHist ? [{ d: IC.msg, title: 'História správ', sub: 'Skončené a zrušené rýchle správy, poslať znova', hasBadge: false, badge: '', open: () => nav('hist') }, { d: IC.clock, title: 'Záznam aktivít', sub: 'Kto čo zverejnil, prepol, odoslal alebo schválil', hasBadge: false, badge: '', open: () => nav('act', { actF: 'all' }) }] : []).concat([
-      { d: IC.gear, title: 'Nastavenia', sub: 'Verzia aplikácie, vzhľad, upozornenia, AI asistent a úložisko', hasBadge: false, badge: '', open: () => nav('set') },
+      { d: IC.gear, title: 'Nastavenia', sub: 'Režim aplikácie, vzhľad, upozornenia, AI asistent a úložisko', hasBadge: false, badge: '', open: () => nav('set') },
       { d: IC.globe, title: 'Jazyk: ' + (WL ? WL.name() : 'Slovenčina'), sub: 'Jazyk aplikácie', hasBadge: false, badge: '', open: () => set({ sheet: 'lang' }) }
     ]);
     const pvDev = pvPl.dev;
@@ -584,7 +584,7 @@
       ic: IC, meName: ACC.name, meIni: ACC.ini, meRole: ACC.role + ' · ' + (ACC.partner ? 'zmluvný partner DP Riečany' : ME.org), homeHi: ACC.first ? 'Dobrý deň, ' + ACC.first : 'Dobrý deň', canSwPl: ACC.pub && pl.st !== 'expirovany' && pl.slides.length > 0,
       themeAttr: s.theme === 'dark' || s.theme === 'auto' ? s.theme : 'light',
       fdHome: s.fdark && !s.fdOk, fdSet: s.fdark || s.samsung, fdHide: () => { set({ fdOk: true }); try { localStorage.setItem('wz_m_fdark_ok', '1'); } catch (e) {} },
-      appOpts: [['povodna', 'Pôvodná'], ['info3', 'Info3']].map((t) => ({ label: t[1], on: t[0] === 'povodna', pick: () => { if (t[0] !== 'povodna' && window.WZ_SWITCH) window.WZ_SWITCH(t[0]); } })),
+      appOpts: (window.WZ_MODES || [['povodna', 'Pôvodná', '']]).map((t) => ({ label: t[1], sub: t[2], on: t[0] === 'povodna', pick: () => { if (t[0] !== 'povodna' && window.WZ_SWITCH) window.WZ_SWITCH(t[0]); } })),
       themeOpts: [['light', 'Svetlý'], ['dark', 'Tmavý'], ['auto', 'Podľa telefónu']].map((t) => ({ label: t[1], on: s.theme === t[0], pick: () => { set({ theme: t[0] }); try { localStorage.setItem('wz_m_theme', t[0]); } catch (e) {} } })), homeDate: ((d) => DOWN[d.getDay()] + ' ' + d.getDate() + '. ' + MONG[d.getMonth()])(new Date()) + ' · DP Riečany',
       hdS: 'background:' + (dark ? 'var(--hddk)' : 'var(--sf)') + ';color:' + (dark ? '#fff' : 'var(--tx)') + ';' + (dark ? '' : 'border-bottom:1px solid var(--ln)'),
       subS: 'color:' + (dark ? '#B4C6C6' : 'var(--mut)'),

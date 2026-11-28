@@ -225,12 +225,12 @@
 
     <sc-if value="{{ s_set }}" hint-placeholder-val="{{ false }}">
       <div class="sc">
+        <div class="h2">Režim aplikácie</div>
+        <div class="list" role="radiogroup" aria-label="Režim aplikácie"><sc-for list="{{ appOpts }}" as="t" hint-placeholder-count="4"><button class="row" role="radio" aria-checked="{{ t.on }}" onClick="{{ t.pick }}"><span style="flex: 1; min-width: 0"><span class="nm">{{ t.label }}</span><span class="mut sm" style="display: block">{{ t.sub }}</span></span><sc-if value="{{ t.on }}" hint-placeholder-val="{{ false }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; color: var(--act)"><path d="{{ ic.tick }}"></path></svg></sc-if></button></sc-for></div>
+        <div class="mut sm">Info4 obsahuje pôvodnú mobilnú aplikáciu, Info2 a Info3. Medzi nimi sa údaje nezdieľajú, zdieľa sa len vzhľad.</div>
         <div class="h2">Vzhľad</div>
         <div class="seg" role="group" aria-label="Vzhľad"><sc-for list="{{ themeOpts }}" as="t" hint-placeholder-count="3"><button aria-pressed="{{ t.on }}" onClick="{{ t.pick }}">{{ t.label }}</button></sc-for></div>
         <sc-if value="{{ fdSet }}" hint-placeholder-val="{{ false }}"><div class="note" role="note"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="{{ ic.info }}"></path></svg><span>Samsung Internet prefarbuje stránky vlastným tmavým režimom, preto sa zvolený vzhľad nemusí prejaviť. Vypnite ho v prehliadači: ⋮ › Nastavenia › Zobrazenie webových stránok a posúvanie › Tmavý režim › vynútený tmavý režim pre webový obsah. V starších verziách zapnite ⋮ › Nastavenia › Užitočné funkcie › Labs › Tmavý režim webovej stránky.</span></div></sc-if>
-        <div class="h2">Verzia aplikácie</div>
-        <div class="seg" role="group" aria-label="Verzia aplikácie"><sc-for list="{{ appOpts }}" as="t" hint-placeholder-count="2"><button aria-pressed="{{ t.on }}" onClick="{{ t.pick }}">{{ t.label }}</button></sc-for></div>
-        <div class="mut sm">Info4 obsahuje pôvodnú mobilnú aplikáciu a Info3 (s dátami a rolami desktopu). Medzi verziami sa údaje nezdieľajú, zdieľa sa len vzhľad.</div>
         <div class="h2">Upozornenia v telefóne</div>
         <div class="list"><sc-for list="{{ notifRows }}" as="x" hint-placeholder-count="5">
           <div class="row"><span style="flex: 1; min-width: 0"><span class="nm">{{ x.title }}</span><span class="mut sm" style="display: block">{{ x.sub }}</span></span><button class="sw" role="switch" aria-checked="{{ x.on }}" aria-label="{{ x.title }}" onClick="{{ x.toggle }}"></button></div>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#000000">
-<meta name="wz-build" content="20261128-0120">
+<meta name="wz-build" content="20261128-0150">
 <link rel="icon" href="../ikony/ikona.svg" type="image/svg+xml">
 <title>Info3 · Info4</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -753,12 +753,17 @@ small { font-size: 12px; }
 <div id="app"></div>
 <script>
 window.WZ_I4 = true;
+window.WZ_MODES = [["povodna", "Pôvodná", "Pôvodná mobilná aplikácia, verzia 55"], ["info2-jednoduchy", "Info2 · jednoduchý", "Dáta desktopu, rýchle úkony v teréne"], ["info2-uplny", "Info2 · úplný", "Dáta desktopu, všetko ako v počítači"], ["info3", "Info3", "Prevádzka v telefóne, tvorba v počítači"]];
+window.WZ_NOTE = function (v) {
+  try { localStorage.setItem('wz_info4_app', v); } catch (e) { }
+  if (window.parent && window.parent !== window) { try { window.parent.postMessage({ wzApp: v, here: true }, '*'); } catch (e) { } }
+};
 window.WZ_SWITCH = function (v) {
   try { localStorage.setItem('wz_info4_app', v); } catch (e) { }
   if (window.parent && window.parent !== window) { try { window.parent.postMessage({ wzApp: v }, '*'); return; } catch (e) { } }
   location.href = '../#' + v;
 };
-window.WZ_APP = 'Info3'; window.WZ_VER = '1 (Info4)'; window.WZ_BUILD = '20261128-0120'; window.WZ_THEME_KEY = 'wz_m_theme';
+window.WZ_APP = 'Info3'; window.WZ_VER = '1 (Info4)'; window.WZ_BUILD = '20261128-0150'; window.WZ_THEME_KEY = 'wz_m_theme';
 </script>
 <script>
 /**
@@ -8758,7 +8763,7 @@ window.MGEO = { B: [[16.85, 48.38], [16.95, 48.62], [17.2, 48.88], [17.55, 49.02
     sheet: null, cfm: null, search: false, ai: [], apv: [], pend: null, off: false, notif: { apv: true, msg: true, deliv: true }
   });
   window.M = M; window.MSCR = SCR; M.reg = reg; M.TABS = TABS;
-  M.I4 = !!window.WZ_I4; /* Info4: Info3 vedľa pôvodnej mobilnej aplikácie, prepínač vo Viac › Nastavenia */
+  M.I4 = !!window.WZ_I4; /* Info4: Info3 vedľa pôvodnej mobilnej aplikácie, prepínač vo Viac › Nastavenia › Režim aplikácie */
   M.switchApp = (v) => { if (v !== 'info3' && window.WZ_SWITCH) window.WZ_SWITCH(v); };
   M.APP = window.WZ_APP || 'Info3'; M.VERS = window.WZ_VER || 'I3'; M.BUILD = window.WZ_BUILD || '';
   /* Režim aplikácie: 'simple' = Jednoduchý (rozsah pôvodnej mobilnej aplikácie), 'full' = Úplný (všetko ako desktop). Oprávnenia vždy určuje rola, režim len skrýva. */
@@ -10150,7 +10155,7 @@ window.MGEO = { B: [[16.85, 48.38], [16.95, 48.62], [17.2, 48.88], [17.55, 49.02
     <m-li v-if="!M.isP()" ic="grid" t="Skupiny miest" s="Prepnúť playlist alebo poslať správu celej skupine" @click="M.go('groups')"></m-li>
     <m-li v-if="!M.isP()" ic="speaker" t="Hlásenia" s="Zapnúť alebo vypnúť hlásenia pri udalostiach" @click="M.go('snd')"></m-li>
     <m-li ic="spark" t="AI asistent" s="Aj v hlavičke každej obrazovky · pozná, kde práve ste" @click="M.openAi()"></m-li></div>
-  <m-sl label="Nastavenia"></m-sl><div class="list"><m-li ic="cog" t="Nastavenia" :s="(M.I4?'Verzia: Info3 · ':'')+'Vzhľad: '+({light:'svetlý',dark:'tmavý',auto:'podľa telefónu'})[M.theme]+' · upozornenia'+(setOk?' · stav systému':'')" @click="M.go('set')"></m-li></div>
+  <m-sl label="Nastavenia"></m-sl><div class="list"><m-li ic="cog" t="Nastavenia" :s="(M.I4?'Režim: Info3 · ':'')+'Vzhľad: '+({light:'svetlý',dark:'tmavý',auto:'podľa telefónu'})[M.theme]+' · upozornenia'+(setOk?' · stav systému':'')" @click="M.go('set')"></m-li></div>
   <m-sl label="Pomoc"></m-sl>
   <div class="list"><m-li ic="help" t="Ako to funguje" s="Pojmy a rady k aplikácii" @click="M.go('how')"></m-li></div>
   <m-sl label="Prototyp"></m-sl>
@@ -10282,7 +10287,7 @@ window.MGEO = { B: [[16.85, 48.38], [16.95, 48.62], [17.2, 48.88], [17.55, 49.02
         if (t.includes('zariadenia')) o.push(['zariadenia', 'Zariadenia', 'monitor', '', 'Displeje, tabule a reproduktory · reštart', off ? off + ' offline' : '']); return o; } },
     template: `<div class="pg">
   <m-sl label="Aplikácia"></m-sl>
-  <div class="card pad" v-if="M.I4"><p class="h3">Verzia aplikácie</p><p class="xs muted" style="margin:2px 0 10px">Info4 obsahuje pôvodnú mobilnú aplikáciu a Info3 (s dátami a rolami desktopu). Medzi verziami sa údaje nezdieľajú, zdieľa sa len vzhľad.</p><div class="seg" role="radiogroup" aria-label="Verzia aplikácie"><button v-for="t in [['povodna','Pôvodná'],['info3','Info3']]" :key="t[0]" type="button" role="radio" :aria-checked="String(t[0]==='info3')" :class="{on:t[0]==='info3'}" @click="M.switchApp(t[0])">{{ t[1] }}</button></div></div>
+  <div class="card pad" v-if="M.I4"><p class="h3">Režim aplikácie</p><p class="xs muted" style="margin:2px 0 10px">Info4 obsahuje pôvodnú mobilnú aplikáciu, Info2 a Info3. Medzi nimi sa údaje nezdieľajú, zdieľa sa len vzhľad.</p><m-i4 cur="info3"></m-i4></div>
   <div class="card pad"><p class="h3">Vzhľad</p><p class="xs muted" style="margin:2px 0 10px">Podľa telefónu sa prepne sám, keď má telefón zapnutý tmavý režim.</p><div class="seg mode-seg c3" role="radiogroup" aria-label="Vzhľad"><button v-for="t in [['light','Svetlý','sun'],['dark','Tmavý','moon'],['auto','Podľa telefónu','phone']]" :key="t[0]" type="button" role="radio" :aria-checked="String(M.theme===t[0])" :class="{on:M.theme===t[0]}" @click="M.setTheme(t[0])"><ic :n="t[2]" :s="18"></ic>{{ t[1] }}</button></div></div>
   <div class="list mt"><m-sw v-model="M.notif.apv" t="Upozorniť na schvaľovanie" s="Keď niečo čaká na vaše schválenie alebo vám zmeny vrátia."></m-sw><m-sw v-model="M.notif.msg" t="Upozorniť na koniec správy" s="Pred koncom platnosti rýchlej správy, ktorú ste poslali."></m-sw><m-sw v-model="M.notif.deliv" t="Upozorniť na nezverejnený obsah" s="Keď miesto čaká na obsah alebo mu expiruje playlist."></m-sw></div>
   <template v-if="sys.length"><m-sl label="Stav systému"></m-sl><div class="list"><m-li v-for="s in sys" :key="s[0]" :ic="s[2]" :t="s[1]" :s="s[4]" @click="M.go('set-'+(s[0]==='zdroje'?'src':s[0]))"><template #r><span class="pill r" v-if="s[5]">{{ s[5] }}</span></template></m-li></div></template>
@@ -10362,7 +10367,7 @@ window.MGEO = { B: [[16.85, 48.38], [16.95, 48.62], [17.2, 48.88], [17.55, 49.02
   C['m-search'] = {
     data() { return { q: '' }; }, mounted() { this.$nextTick(() => this.$refs.i && this.$refs.i.focus()); },
     computed: {
-      acts() { const a = [['Poslať rýchlu správu', 'msg', () => M.open('spravy', 'msgform', {}), A.can('msg')], ['Zverejniť obsah', 'send', () => M.open('home', 'pub', {}), A.can('publish')], ['Nový playlist', 'layers', () => M.open('obsah', 'plnew', {}), A.can('plCreate') && M.full()], ['Nová snímka', 'image', () => M.open('obsah', 'slnew', {}), A.can('slide') && M.full()], ['Snímka z fotky', 'camera', () => M.open('obsah', 'slnew', { photo: 1 }), A.can('slide') && M.full()], ['Nové rozloženie', 'layout', () => M.open('obsah', 'patnew', {}), A.can('pattern') && M.full()], ['Vzhľad: svetlý / tmavý', 'moon', () => M.open('viac', 'set'), true], ['Prepnúť na pôvodnú aplikáciu', 'swap', () => { M.search = false; M.switchApp('povodna'); }, M.I4], ['Teraz sa zobrazuje', 'tv', () => M.open('home', 'now'), true], ['Stav doručenia', 'send', () => M.open('viac', 'dlvs'), !M.isP()], ['Záznam aktivít', 'list', () => M.open('viac', 'log'), A.can('share')], ['Správy', 'msg', () => M.open('viac', 'spravy'), !M.isP()], ['Miesta offline', 'wifioff', () => M.goPlaces('off'), !M.isP()], ['Miesta s problémom', 'alert', () => M.goPlaces('problem'), true], ['Schvaľovanie', 'check', () => M.open('viac', 'apv'), M.bell() !== null], ['Hlásenia', 'speaker', () => M.open('viac', 'snd'), !M.isP()], ['Nastavenia', 'cog', () => M.open('viac', 'set'), true], ['AI asistent', 'spark', () => { M.search = false; M.openAi(); }, true], ['Prepnúť účet', 'swap', () => { M.search = false; M.sh('sh-acc', {}, 'Prepnúť účet'); }, true]]; return a.filter((x) => x[3] && M.match(this.q, x[0])); },
+      acts() { const a = [['Poslať rýchlu správu', 'msg', () => M.open('spravy', 'msgform', {}), A.can('msg')], ['Zverejniť obsah', 'send', () => M.open('home', 'pub', {}), A.can('publish')], ['Nový playlist', 'layers', () => M.open('obsah', 'plnew', {}), A.can('plCreate') && M.full()], ['Nová snímka', 'image', () => M.open('obsah', 'slnew', {}), A.can('slide') && M.full()], ['Snímka z fotky', 'camera', () => M.open('obsah', 'slnew', { photo: 1 }), A.can('slide') && M.full()], ['Nové rozloženie', 'layout', () => M.open('obsah', 'patnew', {}), A.can('pattern') && M.full()], ['Vzhľad: svetlý / tmavý', 'moon', () => M.open('viac', 'set'), true], ['Prepnúť na pôvodnú aplikáciu', 'swap', () => { M.search = false; M.switchApp('povodna'); }, M.I4], ['Prepnúť na Info2', 'swap', () => { M.search = false; M.switchApp('info2-jednoduchy'); }, M.I4], ['Teraz sa zobrazuje', 'tv', () => M.open('home', 'now'), true], ['Stav doručenia', 'send', () => M.open('viac', 'dlvs'), !M.isP()], ['Záznam aktivít', 'list', () => M.open('viac', 'log'), A.can('share')], ['Správy', 'msg', () => M.open('viac', 'spravy'), !M.isP()], ['Miesta offline', 'wifioff', () => M.goPlaces('off'), !M.isP()], ['Miesta s problémom', 'alert', () => M.goPlaces('problem'), true], ['Schvaľovanie', 'check', () => M.open('viac', 'apv'), M.bell() !== null], ['Hlásenia', 'speaker', () => M.open('viac', 'snd'), !M.isP()], ['Nastavenia', 'cog', () => M.open('viac', 'set'), true], ['AI asistent', 'spark', () => { M.search = false; M.openAi(); }, true], ['Prepnúť účet', 'swap', () => { M.search = false; M.sh('sh-acc', {}, 'Prepnúť účet'); }, true]]; return a.filter((x) => x[3] && M.match(this.q, x[0])); },
       pl() { if (this.q.trim().length < 2) return []; return S.places.filter((p) => M.match(this.q, p.name, p.snr)).slice(0, 6); },
       pls() { if (this.q.trim().length < 2) return []; return S.playlists.filter((x) => !x.del && A.plOk(x) && M.match(this.q, x.name)).slice(0, 5); },
       sls() { if (this.q.trim().length < 2) return []; return S.slides.filter((x) => !x.del && A.slOk(x) && M.match(this.q, x.name)).slice(0, 5); },
@@ -10390,6 +10395,18 @@ window.MGEO = { B: [[16.85, 48.38], [16.95, 48.62], [17.2, 48.88], [17.55, 49.02
     M.seedApv(); M.seedOps();
     try { history.replaceState({ m: 0 }, ''); } catch (e) { }
     app.mount('#app');
+  };
+})();
+
+/* Info4 – spoločné pre Info2 a Info3: výber režimu aplikácie (Pôvodná, Info2 jednoduchý, Info2 úplný, Info3).
+   Zoznam režimov (window.WZ_MODES) a prepnutie (window.WZ_SWITCH) dopĺňa zdroje/build.py, rovnaké sú aj v pôvodnej aplikácii. */
+(function () {
+  if (!window.WZ_I4) return;
+  const { C } = window.MAPP;
+  C['m-i4'] = {
+    props: { cur: String },
+    computed: { W() { return window.WZ_MODES || []; } },
+    template: `<div class="list"><m-opt v-for="t in W" :key="t[0]" :on="t[0]===cur" :t="t[1]" :s="t[2]" @pick="t[0]!==cur&&M.switchApp(t[0])"></m-opt></div>`
   };
 })();
 

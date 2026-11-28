@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<meta name="wz-build" content="20261128-0120">
+<meta name="wz-build" content="20261128-0150">
 <meta name="theme-color" content="#000000">
 <meta name="application-name" content="Info4">
 <meta name="apple-mobile-web-app-title" content="Info4">
@@ -54,36 +54,39 @@ code { background: #E8EEEE; padding: 1px 5px; border-radius: 5px; font-size: 14p
 </style>
 </head>
 <body>
-<header class="top"><div class="in"><img src="app/ikony/ikona.svg" alt=""><div><h1>Info4</h1><p>Mobilná aplikácia Info Designer · Wertyz · pôvodná aplikácia a Info3 s prepínaním</p></div><a class="go" href="app/">Otvoriť aplikáciu</a></div></header>
+<header class="top"><div class="in"><img src="app/ikony/ikona.svg" alt=""><div><h1>Info4</h1><p>Mobilná aplikácia Info Designer · Wertyz · pôvodná aplikácia, Info2 a Info3 s prepínaním</p></div><a class="go" href="app/">Otvoriť aplikáciu</a></div></header>
 <main class="wrap">
   <div>
     <div class="phone"><iframe id="ph" src="app/" title="Info4 v telefóne"></iframe></div>
-    <div class="bar"><span>Telefón 390 × 844 px · <a href="#" data-app="povodna">Pôvodná</a> · <a href="#" data-app="info3">Info3</a></span><a href="app/" target="_blank" rel="noopener">Na celú obrazovku ↗</a></div>
+    <div class="bar"><span>Telefón 390 × 844 px · <a href="#" data-app="povodna">Pôvodná</a> · <a href="#" data-app="info2-jednoduchy">Info2</a> · <a href="#" data-app="info3">Info3</a></span><a href="app/" target="_blank" rel="noopener">Na celú obrazovku ↗</a></div>
   </div>
   <div>
     <h2>Čo je Info4</h2>
-    <div class="card"><p>Info4 je mobilná aplikácia modulu Info Designer platformy Wertyz, v ktorej sú dve verzie: <b>pôvodná mobilná aplikácia</b> (verzia 55) a <b>Info3</b>. Používateľ si verziu vyberie pri prvom spustení a kedykoľvek ju prepne v nastaveniach.</p><p>Slúži na porovnanie: rovnaké úlohy sa dajú vyskúšať v pôvodnej aplikácii aj v Info3 a rozhodnúť, ktoré ovládanie je lepšie.</p><p class="muted">Ide o prototyp: údaje sú ukážkové a držia sa len v prehliadači, po obnovení stránky sa vrátia na začiatok. Odoslanie na zariadenia aj stav doručenia sú simulované.</p></div>
+    <div class="card"><p>Info4 je mobilná aplikácia modulu Info Designer platformy Wertyz, v ktorej sú všetky doterajšie verzie mobilnej aplikácie: <b>pôvodná mobilná aplikácia</b> (verzia 55), <b>Info2</b> v jednoduchom aj úplnom režime a <b>Info3</b>. Režim si používateľ vyberie pri prvom spustení a kedykoľvek ho prepne v nastaveniach.</p><p>Slúži na porovnanie: rovnaké úlohy sa dajú vyskúšať vo všetkých verziách a rozhodnúť, ktoré ovládanie je najlepšie.</p><p class="muted">Ide o prototyp: údaje sú ukážkové a držia sa len v prehliadači, po obnovení stránky sa vrátia na začiatok. Odoslanie na zariadenia aj stav doručenia sú simulované.</p></div>
 
-    <h2>Dve verzie</h2>
-    <div class="modes">
-      <div class="card"><h3>Pôvodná</h3><p class="muted">Pôvodná mobilná aplikácia, verzia 55, bez zmeny</p><ul><li>Spodná lišta: Domov, Playlisty, Miesta, AI asistent, Viac</li><li>Vlastné ukážkové údaje (DP Riečany) a účty Admin, Director, Worker, Partner</li><li>Úprava sekcií snímky ťuknutím, mapa vymysleného mesta</li><li>Päť jazykov: slovenčina, čeština, poľština, angličtina, nemčina</li></ul></div>
-      <div class="card"><h3>Info3</h3><p class="muted">Kompromis s desktopom Info Designer B</p><ul><li>Spodná lišta: Domov, Playlisty, Miesta, Viac; AI v hlavičke každej obrazovky</li><li>Dáta, roly a oprávnenia desktopu (5 rolí + partner), mapa Slovenska</li><li>Prepnutie playlistu na čas, stav doručenia, záznam aktivít</li><li>Telefón na prevádzku, tvorba obsahu v počítači</li></ul></div>
-    </div>
+    <h2>Režimy aplikácie</h2>
+    <div class="card" style="padding:6px 8px"><table><thead><tr><th>Režim</th><th>Čo to je</th><th>Spodná lišta</th></tr></thead><tbody>
+      <tr><td><b>Pôvodná</b></td><td>pôvodná mobilná aplikácia v55 bez zmeny; vlastné ukážkové údaje (DP Riečany) a účty Admin, Director, Worker, Partner; päť jazykov; úprava sekcií snímky ťuknutím</td><td>Domov, Playlisty, Miesta, AI asistent, Viac</td></tr>
+      <tr><td><b>Info2 · jednoduchý</b></td><td>mobil nad dátami, rolami a oprávneniami desktopu Info Designer B; rýchle úkony v teréne: rýchla správa, úprava a zverejnenie playlistov, miesta a mapa Slovenska</td><td>Domov, Playlisty, Miesta, Viac</td></tr>
+      <tr><td><b>Info2 · úplný</b></td><td>to isté nad desktopom, ale všetko ako v počítači: tvorba a mazanie playlistov, snímok a rozložení, skupiny, zvuky, nastavenia systému</td><td>Domov, Obsah, Miesta, Správy, Viac</td></tr>
+      <tr><td><b>Info3</b></td><td>kompromis medzi pôvodnou a Info2 nad desktopom: Domov ako v pôvodnej, prepnutie playlistu na čas, stav doručenia, záznam aktivít; tvorba obsahu v počítači</td><td>Domov, Playlisty, Miesta, Viac</td></tr>
+    </tbody></table></div>
+    <p class="muted">Vo všetkých režimoch je AI asistent a svetlý aj tmavý vzhľad. V Info2 a Info3 rozhoduje o tom, čo smiete, rola z desktopu.</p>
 
     <h2>Prepínanie</h2>
-    <div class="card"><ul><li><b>Prvé spustenie:</b> aplikácia sa opýta, ktorú verziu chcete používať.</li><li><b>Potom:</b> v oboch verziách <b>Viac › Nastavenia › Verzia aplikácie</b> (Pôvodná / Info3). V Info3 aj cez hľadanie „Prepnúť na pôvodnú aplikáciu“.</li><li><b>Pamäť:</b> aplikácia si voľbu zapamätá a nabudúce otvorí rovnakú verziu.</li><li><b>Údaje:</b> medzi verziami sa nezdieľajú (každá má svoje ukážkové údaje a účty), zdieľa sa len vzhľad – svetlý, tmavý alebo podľa telefónu.</li><li><b>Priama adresa:</b> <code>app/#povodna</code> alebo <code>app/#info3</code> otvorí danú verziu.</li></ul></div>
+    <div class="card"><ul><li><b>Prvé spustenie:</b> aplikácia sa opýta, ktorý režim chcete používať.</li><li><b>Potom:</b> v každej verzii ako prvé nastavenie <b>Viac › Nastavenia › Režim aplikácie</b> so všetkými štyrmi režimami. V Info2 a Info3 aj cez hľadanie („Prepnúť na …“).</li><li><b>Pamäť:</b> aplikácia si režim zapamätá a nabudúce ho otvorí.</li><li><b>Údaje:</b> pôvodná aplikácia, Info2 a Info3 majú každá svoje ukážkové údaje; Info2 jednoduchý a úplný zdieľajú tie isté. Spoločný je vzhľad – svetlý, tmavý alebo podľa telefónu.</li><li><b>Priama adresa:</b> <code>app/#povodna</code>, <code>app/#info2-jednoduchy</code>, <code>app/#info2-uplny</code>, <code>app/#info3</code>.</li></ul></div>
 
     <h2>Ukážkové účty</h2>
-    <div class="card" style="padding:6px 8px"><table><thead><tr><th>Verzia</th><th>Účty (Viac › Prepnúť účet)</th></tr></thead><tbody>
+    <div class="card" style="padding:6px 8px"><table><thead><tr><th>Režim</th><th>Účty (Viac › Prepnúť účet)</th></tr></thead><tbody>
       <tr><td><b>Pôvodná</b></td><td>Admin a Director zverejňujú a schvaľujú · Worker zverejňuje na pridelených miestach a píše rýchle správy · Partner upravuje svoj playlist a svoje sekcie, zmeny posiela na schválenie</td></tr>
-      <tr><td><b>Info3</b></td><td>Administrátor · Moderátor · Editor (14 miest) · Dispečer (6 miest) · Pozorovateľ (3 miesta) · Partner Mesto Riečany – roly a oprávnenia ako v desktope</td></tr>
+      <tr><td><b>Info2, Info3</b></td><td>Administrátor · Moderátor · Editor (14 miest) · Dispečer (6 miest) · Pozorovateľ (3 miesta) · Partner Mesto Riečany – roly a oprávnenia ako v desktope</td></tr>
     </tbody></table></div>
 
     <h2>Do telefónu</h2>
     <div class="card"><p>Otvorte adresu tejto stránky v telefóne – sama sa prepne do aplikácie. Ikonu na plochu pridáte takto:</p><ul><li><b>Android</b> (Chrome, Edge, Samsung Internet): ponuka ⋮ › Pridať na plochu alebo Inštalovať aplikáciu.</li><li><b>iPhone</b> (Safari): Zdieľať › Pridať na plochu.</li></ul><p class="muted" style="margin-top:8px">Aplikácia si pri otvorení sama skontroluje, či je na serveri novšia verzia, a načíta ju.</p></div>
 
     <h2>Verzia</h2>
-    <div class="card"><p>Info4 <span id="ver">1 · 28. 11. 2026 01:20</span></p><p class="muted">Pôvodná aplikácia verzia 55 (26. 11. 2026) · Info3 nad desktopom Info Designer B v53. Zdrojové súbory sú v priečinku <code>zdroje/</code>, zostavenie <code>python3 zdroje/build.py</code>.</p></div>
+    <div class="card"><p>Info4 <span id="ver">1 · 28. 11. 2026 01:50</span></p><p class="muted">Pôvodná aplikácia verzia 55 (26. 11. 2026) · Info2 a Info3 nad desktopom Info Designer B v53. Zdrojové súbory sú v priečinku <code>zdroje/</code>, zostavenie <code>python3 zdroje/build.py</code>.</p></div>
   </div>
 </main>
 <script>
